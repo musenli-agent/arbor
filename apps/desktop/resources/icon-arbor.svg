@@ -1,13 +1,35 @@
 <svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1024" height="1024" rx="230" fill="#173B33"/>
-  <g stroke="#FFFFFF" stroke-width="46" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M512 796V535"/>
-    <path d="M512 535L512 312"/>
-    <path d="M512 535L322 634"/>
-    <path d="M512 535L702 634"/>
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="120" y1="60" x2="900" y2="980">
+      <stop offset="0%" stop-color="#12453B"/>
+      <stop offset="50%" stop-color="#0A2624"/>
+      <stop offset="100%" stop-color="#061820"/>
+    </linearGradient>
+    <radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="512" cy="470" r="430">
+      <stop offset="0%" stop-color="#3CEFC4" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#2AA2FF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#2AA2FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="512" y1="250" x2="512" y2="830">
+      <stop offset="0%" stop-color="#E8FFF8"/>
+      <stop offset="42%" stop-color="#6CF2DA"/>
+      <stop offset="78%" stop-color="#2BC7F5"/>
+      <stop offset="100%" stop-color="#2E86FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="230" fill="url(#halo)"/>
+  <g fill="url(#fg)">
+    <circle cx="512" cy="424" r="168"/>
+    <circle cx="354" cy="512" r="128"/>
+    <circle cx="670" cy="512" r="128"/>
+    <circle cx="512" cy="540" r="142"/>
+    <rect x="470" y="520" width="84" height="296" rx="42"/>
   </g>
-  <circle cx="512" cy="535" r="32" fill="#FFFFFF"/>
-  <circle cx="512" cy="278" r="100" fill="#FFFFFF"/>
-  <circle cx="296" cy="644" r="84" fill="#FFFFFF"/>
-  <circle cx="728" cy="644" r="84" fill="#FFFFFF"/>
+  <g stroke="#0A2624" stroke-width="40" stroke-linecap="round">
+    <path d="M512 612V528"/>
+    <path d="M512 528L446 462"/>
+    <path d="M512 528V444"/>
+    <path d="M512 528L578 462"/>
+  </g>
 </svg>
