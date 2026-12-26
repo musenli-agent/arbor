@@ -16,6 +16,7 @@ import {
   readClientBuildRecord,
 } from '../client-build-environment.ts'
 import { ON_DEMAND_BUNDLES } from '../../packages/util/official-bundles/src/bundles.ts'
+import { isVendorOrNativePackage } from '../arbor-package-scope.ts'
 
 /**
  * Dependency sections a consumer must publish after, because npm resolves them
@@ -132,7 +133,7 @@ export abstract class ReleaseFamily {
       const name = requireString(manifest, 'name', normalized)
       const version = requireString(manifest, 'version', normalized)
       if (name === WORKSPACE_ROOT_PACKAGE) throw new Error(`${normalized} selected the workspace root`)
-      if (!name.startsWith('@musenli/arbor-')) throw new Error(`${normalized} must name an @musenli/arbor package`)
+      if (name !== '@musenli/arbor' && !name.startsWith('@musenli/arbor-')) throw new Error(`${normalized} must name an @musenli/arbor package`)
       if (seen.has(name)) throw new Error(`${name} appears twice in release family ${this.id}`)
       seen.add(name)
       members.push({
@@ -425,6 +426,7 @@ class DshFamily extends ReleaseFamily {
       if (dependencies === null || typeof dependencies !== 'object' || Array.isArray(dependencies)) continue
       for (const [name, range] of Object.entries(dependencies)) {
         if (name !== '@musenli/arbor' && !name.startsWith('@musenli/arbor-')) continue
+        if (isVendorOrNativePackage(name)) continue
         if (range !== member.version) {
           throw new Error(`${member.name}: packed ${section}.${name} must equal ${member.version}, got ${String(range)}`)
         }

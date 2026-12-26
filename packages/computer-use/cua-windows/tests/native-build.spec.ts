@@ -10,7 +10,7 @@ async function fixture(source: boolean, architecture: NativeArchitecture = 'x64'
   const root = await mkdtemp(join(tmpdir(), 'cua-native-build-'))
   onTestFinished(() => rm(root, { recursive: true, force: true }))
   const packageRoot = source ? join(root, 'packages', 'computer-use', 'cua-windows')
-    : join(root, ...(asar ? ['app.asar'] : []), 'node_modules', '@musenli/arbor', 'arbor-cua-windows')
+    : join(root, ...(asar ? ['app.asar'] : []), 'node_modules', '@musenli', 'arbor-cua-windows')
   const executable = nativeExecutablePath(packageRoot, architecture)
   const local = join(packageRoot, 'native', 'bin', 'local', 'arbor-cua-windows.exe')
   const otherArchitecture = nativeExecutablePath(packageRoot, architecture === 'x64' ? 'arm64' : 'x64')

@@ -146,7 +146,7 @@ function fixture(name = '@musenli/arbor-core'): {
   // and the long directory name for a Windows tmpdir spelled with an 8.3 short name.
   const root = realpathSync.native(mkdtempSync(join(tmpdir(), 'arbor-profile-resolution-')))
   roots.push(root)
-  const installDir = join(root, 'global', 'node_modules', '@musenli/arbor', 'arbor')
+  const installDir = join(root, 'global', 'node_modules', '@musenli', 'arbor')
   const installed = join(installDir, 'node_modules', name)
   const installAnchor = pkg(installDir, '@musenli/arbor', 0, { [name]: '*' })
   pkg(installed, name, 1)
@@ -900,7 +900,7 @@ describe('runtime resolution', { concurrent: false }, () => {
   it('keeps a local legacy main outside its package directory ahead of the resolution', async () => {
     const f = fixture()
     const local = join(f.profile.dir, 'node_modules', '@musenli/arbor-core')
-    const outside = join(f.profile.dir, 'node_modules', '@musenli/arbor', 'outside.cjs')
+    const outside = join(f.profile.dir, 'node_modules', '@musenli', 'outside.cjs')
     file(join(local, 'package.json'), JSON.stringify({ name: '@musenli/arbor-core', main: '../outside.cjs' }))
     file(outside, 'module.exports = { marker: 2 }\n')
     const require = createRequire(join(f.profile.dir, 'entry.cjs'))
@@ -1117,7 +1117,7 @@ describe('runtime resolution', { concurrent: false }, () => {
     file(join(f.profile.dir, 'package.json'), JSON.stringify({
       name: 'arbor-profile-web', private: true, dependencies: { '@musenli/arbor-core': '*' },
     }))
-    const target = join(f.root, 'old-dsh', 'node_modules', '@musenli/arbor', 'arbor-core')
+    const target = join(f.root, 'old-dsh', 'node_modules', '@musenli', 'arbor-core')
     pkg(target, '@musenli/arbor-core', 9)
     const owned = join(f.profile.dir, '.arbor-module-fallback', 'node_modules', '@musenli/arbor-core')
     const projected = join(f.profile.dir, 'node_modules', '@musenli/arbor-core')
@@ -2093,7 +2093,7 @@ describe('runtime resolution', { concurrent: false }, () => {
     const f = fixture()
     const installDir = dirname(f.installAnchor)
     pkg(installDir, '@musenli/arbor', 0, { '@musenli/arbor-core': '*', '@musenli/arbor-util': '*' })
-    pkg(join(installDir, 'node_modules', '@musenli/arbor', 'arbor-util'), '@musenli/arbor-util', 2)
+    pkg(join(installDir, 'node_modules', '@musenli', 'arbor-util'), '@musenli/arbor-util', 2)
     const linkedRoot = join(f.root, 'work', 'my-plugin')
     const writeManifest = (peers: Record<string, string> | undefined): void => {
       file(join(linkedRoot, 'package.json'), JSON.stringify({
@@ -2112,9 +2112,9 @@ describe('runtime resolution', { concurrent: false }, () => {
     file(join(linkedRoot, 'index.cjs'), 'module.exports = { marker: 30 }\n')
     // The devDependency copy a type checker needs, the plugin's own third-party version, and a arbor package
     // declared as a plain dependency.
-    pkg(join(linkedRoot, 'node_modules', '@musenli/arbor', 'arbor-core'), '@musenli/arbor-core', 21)
+    pkg(join(linkedRoot, 'node_modules', '@musenli', 'arbor-core'), '@musenli/arbor-core', 21)
     pkg(join(linkedRoot, 'node_modules', 'zod'), 'zod', 22)
-    pkg(join(linkedRoot, 'node_modules', '@musenli/arbor', 'arbor-util'), '@musenli/arbor-util', 23)
+    pkg(join(linkedRoot, 'node_modules', '@musenli', 'arbor-util'), '@musenli/arbor-util', 23)
     pkg(join(f.root, 'work', 'node_modules', 'left-pad'), 'left-pad', 24)
     // A transitive dependency in pnpm's isolated layout, with a sibling of its own.
     const helper = join(linkedRoot, 'node_modules', '.pnpm', 'helper@1.0.0', 'node_modules', 'helper')
@@ -2574,7 +2574,7 @@ describe('runtime resolution', { concurrent: false }, () => {
     expect(resolveFrom('zod', `${parent}?t=1`)).toBe(pathToFileURL(join(linkedRoot, 'node_modules', 'zod', 'index.js')).href)
     // Plain dependencies keep the plugin's own copies, including a arbor package declared as one.
     await expectResolution('zod', join(linkedRoot, 'node_modules', 'zod'), 22)
-    await expectResolution('@musenli/arbor-util', join(linkedRoot, 'node_modules', '@musenli/arbor', 'arbor-util'), 23)
+    await expectResolution('@musenli/arbor-util', join(linkedRoot, 'node_modules', '@musenli', 'arbor-util'), 23)
     // An undeclared name without an entry follows the real ancestor chain.
     await expectResolution('left-pad', join(f.root, 'work', 'node_modules', 'left-pad'), 24)
     // Package imports and self-references keep their Node semantics inside the linked package.
@@ -2596,10 +2596,10 @@ describe('runtime resolution', { concurrent: false }, () => {
   it('continues above a linked plugin after a CommonJS subpath miss in an occupied peer', async () => {
     const { f, linkedRoot } = linkedPluginFixture()
     file(join(f.installed, 'package.json'), JSON.stringify({ name: '@musenli/arbor-core', version: '1.0.0', main: './index.cjs' }))
-    const above = join(f.root, 'work', 'node_modules', '@musenli/arbor', 'arbor-core')
+    const above = join(f.root, 'work', 'node_modules', '@musenli', 'arbor-core')
     file(join(above, 'package.json'), JSON.stringify({ name: '@musenli/arbor-core', version: '3.0.0' }))
     file(join(above, 'sub.cjs'), 'module.exports = { marker: 3 }\n')
-    file(join(linkedRoot, 'node_modules', '@musenli/arbor', 'arbor-core', 'sub.cjs'), 'module.exports = { marker: 21 }\n')
+    file(join(linkedRoot, 'node_modules', '@musenli', 'arbor-core', 'sub.cjs'), 'module.exports = { marker: 21 }\n')
     const registration = installRuntimeInterception(await resolutionOf(f))
     registrations.push(registration)
     const require = createRequire(join(linkedRoot, 'entry.cjs'))
@@ -2640,7 +2640,7 @@ describe('runtime resolution', { concurrent: false }, () => {
     const { f, linkedRoot, writeManifest } = linkedPluginFixture({})
     const registration = installRuntimeInterception(await resolutionOf(f))
     registrations.push(registration)
-    const devCopy = join(linkedRoot, 'node_modules', '@musenli/arbor', 'arbor-core')
+    const devCopy = join(linkedRoot, 'node_modules', '@musenli', 'arbor-core')
     const require = createRequire(join(linkedRoot, 'entry.cjs'))
     const parent = pathToFileURL(join(linkedRoot, 'entry.mjs')).href
     expect(require.resolve('@musenli/arbor-core')).toBe(join(devCopy, 'index.cjs'))

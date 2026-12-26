@@ -72,7 +72,7 @@ function world() {
   roots.push(root)
   const installDir = join(root, 'install')
   const installAnchor = pkg(installDir, '@musenli/arbor', 0, { dependencies: { '@musenli/arbor-base': '*' } })
-  const baseDir = join(installDir, 'node_modules', '@musenli/arbor', 'arbor-base')
+  const baseDir = join(installDir, 'node_modules', '@musenli', 'arbor-base')
   pkg(baseDir, '@musenli/arbor-base', 1, { dependencies: { storage: '*' } })
   const installedStorage = join(installDir, 'node_modules', 'storage')
   pkg(installedStorage, 'storage', 1)

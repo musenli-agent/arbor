@@ -271,7 +271,7 @@ it.each([false, true])('unpacks platform ripgrep executables with external sourc
 
 it.each([false, true])('keeps the complete Office engine outside ASAR with external source=%s', async (external) => {
   const input = await fixture(external)
-  const engine = join('node_modules', '@musenli/arbor', 'libreoffice-kit-win32-x64')
+  const engine = join('node_modules', '@deepseek-ai', 'libreoffice-kit-win32-x64')
   const files = ['package.json', 'prebuilds.json', 'bin/dsoffice', 'program/registry/main.xcd']
   for (const file of files) {
     const path = join(input.source, engine, file)
@@ -286,7 +286,7 @@ it.each([false, true])('keeps the complete Office engine outside ASAR with exter
   await config.beforePack(input.context)
   await packageFixture(input)
   const archive = await readAsar(join(input.resources, 'app.asar'))
-  expect(archive.getFile(join('arbor', 'node_modules', '@musenli/arbor', 'libreoffice-kit-wasm', 'package.json')).unpacked).not.toBe(true)
+  expect(archive.getFile(join('arbor', 'node_modules', '@deepseek-ai', 'libreoffice-kit-wasm', 'package.json')).unpacked).not.toBe(true)
   for (const name of ['@deepseek-ai/libreoffice-kit', 'office-codec']) {
     expect(archive.getFile(join('arbor', 'node_modules', name, 'cli.js')).unpacked).toBe(true)
   }
@@ -298,7 +298,7 @@ it.each([false, true])('keeps the complete Office engine outside ASAR with exter
 
 it.each([false, true])('keeps the complete Windows Computer Use helper outside ASAR with external source=%s', async (external) => {
   const input = await fixture(external)
-  const provider = join('node_modules', '@musenli/arbor', 'arbor-cua-windows')
+  const provider = join('node_modules', '@musenli', 'arbor-cua-windows')
   // A publish directory pairs its executable with configuration that the general executable rule does not match.
   const helper = ['arbor-cua-windows.exe', 'arbor-cua-windows.exe.config', 'CuaProtocol.dll', 'zh-Hans/System.CommandLine.resources.dll']
     .map(file => join('native', 'bin', 'win-x64', file))

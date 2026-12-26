@@ -25,7 +25,7 @@ function hostWith(
 ) {
   const runtime = mkdtempSync(join(tmpdir(), 'arbor-shared-texture-channel-'))
   roots.push(runtime)
-  const packageRoot = join(runtime, 'node_modules', '@musenli/arbor', 'arbor-desktop-host')
+  const packageRoot = join(runtime, 'node_modules', '@musenli', 'arbor-desktop-host')
   mkdirSync(join(packageRoot, 'lib'), { recursive: true })
   writeFileSync(join(packageRoot, 'package.json'), '{"name":"@musenli/arbor-desktop-host","type":"module"}\n')
   writeFileSync(join(packageRoot, 'lib', 'index.js'), source)

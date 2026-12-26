@@ -85,7 +85,7 @@ describe('plugin compatibility', () => {
   it('ignores unrelated names and dependency fields', () => {
     expect(check({
       '@musenli/arbor-cordis': 'broken', '@musenli/arbor-cordis-plugin-loader': '^99',
-      '@other/arbor': '^99', '@musenli/arbor-dshx': '^99', arbor: '^99',
+      '@other/arbor': '^99', '@musenli/dshx': '^99', arbor: '^99',
       constructor: '^99', hasOwnProperty: '^99', ['__proto__']: '^99',
     })).toBeUndefined()
     expect(evaluatePluginCompatibility({ dependencies: { '@musenli/arbor': '^99' } }, {}, runtime)).toBeUndefined()

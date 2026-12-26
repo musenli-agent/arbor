@@ -92,7 +92,7 @@ process.send({ type: 'starting', runId: 'c254ab28-97c9-4382-95e6-2db9c66f98c8' }
 function projectWithHost(source = HTTP_HOST): string {
   const project = mkdtempSync(join(tmpdir(), 'arbor-desktop-host-test-'))
   roots.push(project)
-  const packageRoot = join(project, 'node_modules', '@musenli/arbor', 'arbor-desktop-host')
+  const packageRoot = join(project, 'node_modules', '@musenli', 'arbor-desktop-host')
   mkdirSync(join(packageRoot, 'lib'), { recursive: true })
   writeFileSync(join(packageRoot, 'package.json'), '{"name":"@musenli/arbor-desktop-host","type":"module"}\n')
   writeFileSync(join(packageRoot, 'lib', 'index.js'), source)

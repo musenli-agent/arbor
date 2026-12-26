@@ -40,7 +40,7 @@ it('renders volatile Config without secrets or ordinary fields and updates it in
   onTestFinished(() => rm(installed, { recursive: true, force: true }))
   await cp(FIXTURE, installed, { recursive: true })
   await mkdir(join(installed, 'node_modules', '@musenli/arbor'), { recursive: true })
-  await symlink(SCHEMASTERY, join(installed, 'node_modules', '@musenli/arbor', 'schemastery'), 'junction')
+  await symlink(SCHEMASTERY, join(installed, 'node_modules', '@musenli', 'arbor-schemastery'), 'junction')
   const scaffold = await launchWebScaffold({ profile: { packages: [{ dir: installed, enabled: true }] } })
   onTestFinished(() => scaffold.close())
   const browser = await chromium.launch()

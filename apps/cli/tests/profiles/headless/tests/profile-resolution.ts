@@ -137,7 +137,7 @@ export function testProfileResolution(mode: ExampleMode): void {
         })
       }
       const staleTools = join(root, 'stale-tools')
-      const staleToolsLink = join(sharedModules, '@musenli/arbor', 'arbor-tools')
+      const staleToolsLink = join(sharedModules, '@musenli', 'arbor-tools')
       await writePackage(staleTools, { name: '@musenli/arbor-tools', version: '0.0.0', exports }, {
         'index.mjs': "export default class Tools {}\nthrow new Error('STALE_ARBOR_TOOLS')",
         'index.cjs': "throw new Error('STALE_ARBOR_TOOLS')",
@@ -162,11 +162,11 @@ export function testProfileResolution(mode: ExampleMode): void {
       for (const [target, link] of [
         [staleTools, staleToolsLink],
         [sourceDir, join(profileDir, 'node_modules', sourceProbeName)],
-        [staleTools, join(sourcePackageDir, 'node_modules', '@musenli/arbor', 'arbor-tools')],
+        [staleTools, join(sourcePackageDir, 'node_modules', '@musenli', 'arbor-tools')],
         ...layout === 'npm-link' ? [
           [externalDir, sharedExternal],
           [pluginDir, installedPlugin],
-          [staleTools, join(pluginDir, 'node_modules', '@musenli/arbor', 'arbor-tools')],
+          [staleTools, join(pluginDir, 'node_modules', '@musenli', 'arbor-tools')],
           [externalDir, join(pluginDir, 'node_modules', externalName)],
         ] as const : [],
       ] as const) {

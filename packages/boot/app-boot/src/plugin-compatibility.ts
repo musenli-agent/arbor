@@ -4,6 +4,34 @@ import fs from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import semver from 'semver'
 
+/** Vendored Cordis packages that keep their own release line. */
+const VENDORED_FRAMEWORK_PACKAGES: ReadonlySet<string> = new Set([
+  '@musenli/arbor-cordis-plugin-im-core',
+  '@musenli/arbor-cordis-plugin-im-adapter-lark',
+  '@musenli/arbor-cordis-plugin-im-adapter-qq',
+  '@musenli/arbor-cordis-plugin-im-adapter-telegram',
+  '@musenli/arbor-cordis-plugin-im-markdown',
+  '@musenli/arbor-satori-element',
+  '@musenli/arbor-cordis-element',
+  '@musenli/arbor-cordis-plugin-http',
+  '@musenli/arbor-cordis-fetch-file',
+  '@musenli/arbor-cordis',
+  '@musenli/arbor-cosmokit',
+  '@musenli/arbor-schemastery',
+  '@musenli/arbor-cordis-plugin-loader',
+  '@musenli/arbor-cordis-plugin-include',
+  '@musenli/arbor-cordis-plugin-group',
+  '@musenli/arbor-cordis-plugin-timer',
+  '@musenli/arbor-cordis-plugin-hmr',
+  '@musenli/arbor-cordis-plugin-logger-console',
+])
+
+/** Whether a peer package follows the core Arbor runtime version line. */
+function isRuntimeFamilyPackage(name: string): boolean {
+  if (name !== '@musenli/arbor' && !name.startsWith('@musenli/arbor-')) return false
+  return !VENDORED_FRAMEWORK_PACKAGES.has(name) && !name.startsWith('@musenli/arbor-node-addon-system')
+}
+
 /** Unmet arbor requirements and the exact plugin/runtime exemption decision. */
 export interface PluginCompatibility {
   name: string
@@ -66,7 +94,7 @@ function unmetRequirements(fields: Record<string, unknown>, runtimeVersion: stri
     if (typeof range !== 'string') {
       throw new Error(`Plugin manifest peerDependencies[${JSON.stringify(name)}] must be a string`)
     }
-    if (name !== '@musenli/arbor' && !name.startsWith('@musenli/arbor-')) continue
+    if (!isRuntimeFamilyPackage(name)) continue
     const requirement = ['workspace:^', 'workspace:~', 'workspace:*'].includes(range) ? runtimeVersion : range
     if (!satisfies(runtimeVersion, requirement)) unmet[name] = range
   }

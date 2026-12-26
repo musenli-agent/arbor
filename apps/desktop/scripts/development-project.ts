@@ -152,10 +152,10 @@ export function prepareDevelopmentProject(options: DevelopmentProjectOptions): s
     ...mirrorDependencyLinks(options.dependencyDir, destinationModules),
     ...mirrorWorkspaceDependencies([options.cliDir, options.hostDir], destinationModules),
   ]
-  const dshLink = join(destinationModules, '@musenli/arbor', 'arbor')
+  const dshLink = join(destinationModules, '@musenli', 'arbor')
   removeOwnedPath(dshLink)
   linkDirectory(options.cliDir, dshLink)
-  const hostLink = join(destinationModules, '@musenli/arbor', 'arbor-desktop-host')
+  const hostLink = join(destinationModules, '@musenli', 'arbor-desktop-host')
   removeOwnedPath(hostLink)
   linkDirectory(options.hostDir, hostLink)
   const sharedPackages = [...new Set([...names, '@musenli/arbor', '@musenli/arbor-desktop-host'])].flatMap((name) => {
