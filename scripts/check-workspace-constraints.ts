@@ -737,9 +737,9 @@ export function checkWorkspaceProtocol(manifests: readonly WorkspaceManifest[]):
     for (const section of dependencySections) {
       for (const [name, range] of Object.entries(manifest[section] ?? {})) {
         if (!members.has(name)) continue
-        const expected = isVendorOrNativePackage(name)
-          ? 'workspace:~'
-          : name === '@musenli/arbor' || name.startsWith('@musenli/arbor-') ? 'workspace:*' : undefined
+        let expected: string | undefined
+        if (isVendorOrNativePackage(name)) expected = 'workspace:~'
+        else if (name === '@musenli/arbor' || name.startsWith('@musenli/arbor-')) expected = 'workspace:*'
         if (expected !== undefined ? range === expected : range.startsWith('workspace:')) continue
         errors.push(`${manifest.name ?? dir}: ${section}.${name} must use ${expected ?? 'the workspace: protocol'}, got ${range}`)
       }
