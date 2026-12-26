@@ -1,35 +1,24 @@
 <svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="120" y1="60" x2="900" y2="980">
-      <stop offset="0%" stop-color="#12453B"/>
-      <stop offset="50%" stop-color="#0A2624"/>
-      <stop offset="100%" stop-color="#061820"/>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="110" y1="50" x2="910" y2="980">
+      <stop offset="0%" stop-color="#123F38"/>
+      <stop offset="48%" stop-color="#0A2422"/>
+      <stop offset="100%" stop-color="#05141C"/>
     </linearGradient>
-    <radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="512" cy="470" r="430">
-      <stop offset="0%" stop-color="#3CEFC4" stop-opacity="0.32"/>
-      <stop offset="55%" stop-color="#2AA2FF" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#2AA2FF" stop-opacity="0"/>
+    <radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="512" cy="480" r="440">
+      <stop offset="0%" stop-color="#3CEFC4" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#2B9CFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2B9CFF" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="512" y1="250" x2="512" y2="830">
-      <stop offset="0%" stop-color="#E8FFF8"/>
-      <stop offset="42%" stop-color="#6CF2DA"/>
-      <stop offset="78%" stop-color="#2BC7F5"/>
-      <stop offset="100%" stop-color="#2E86FF"/>
+    <linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="240" y1="220" x2="800" y2="820">
+      <stop offset="0%" stop-color="#F0FFFA"/>
+      <stop offset="42%" stop-color="#6FF3DC"/>
+      <stop offset="78%" stop-color="#2BC9F5"/>
+      <stop offset="100%" stop-color="#2D7CFF"/>
     </linearGradient>
   </defs>
-  <rect width="1024" height="1024" rx="230" fill="url(#bg)"/>
-  <rect width="1024" height="1024" rx="230" fill="url(#halo)"/>
-  <g fill="url(#fg)">
-    <circle cx="512" cy="424" r="168"/>
-    <circle cx="354" cy="512" r="128"/>
-    <circle cx="670" cy="512" r="128"/>
-    <circle cx="512" cy="540" r="142"/>
-    <rect x="470" y="520" width="84" height="296" rx="42"/>
-  </g>
-  <g stroke="#0A2624" stroke-width="40" stroke-linecap="round">
-    <path d="M512 612V528"/>
-    <path d="M512 528L446 462"/>
-    <path d="M512 528V444"/>
-    <path d="M512 528L578 462"/>
-  </g>
+  <rect width="1024" height="1024" rx="232" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="232" fill="url(#halo)"/>
+  <path d="M512 262 L762 512 L512 762 L262 512 Z" fill="none" stroke="url(#fg)" stroke-width="112" stroke-linejoin="round"/>
+  <path d="M512 398 L626 512 L512 626 L398 512 Z" fill="url(#fg)" stroke="url(#fg)" stroke-width="44" stroke-linejoin="round"/>
 </svg>
