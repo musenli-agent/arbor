@@ -1,0 +1,63 @@
+{
+  "name": "@musenli/arbor-tool-skill",
+  "description": "Model-facing skill loading tool for the Arbor",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/skill/tool-skill"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-skill": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-working-directory": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-skill": "workspace:*",
+    "@musenli/arbor-skill-filesystem": "workspace:*",
+    "@musenli/arbor-exec-host-policy": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tool-testkit": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-working-directory": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*"
+  }
+}

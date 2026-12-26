@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/sandbox/sandbox-local/README.md
+/:
+  en: f172767891b86bf4
+  zh: e66e1cc8c96cc259
+/musenli-arbor-sandbox-local:
+  en: 3d889b006e497bdc
+  zh: baa5f480860aa1f3
+/musenli-arbor-sandbox-local/summary:
+  en: 61ba92a716cbe192
+  zh: e89e45aa9e62264b
+/musenli-arbor-sandbox-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-sandbox-local/use-this-package:
+  en: 3759ad594d0a27fb
+  zh: 722010d952b9f87f
+/musenli-arbor-sandbox-local/use-this-package/when-to-choose-it:
+  en: 722ad601000b13c7
+  zh: d2723f3743fe160b
+/musenli-arbor-sandbox-local/use-this-package/minimal-configuration:
+  en: a9ca0ff178c0ccff
+  zh: 1c780d955cdf41f3
+/musenli-arbor-sandbox-local/use-this-package/confined-execution-and-enforcement:
+  en: 01ce6bf628fb869f
+  zh: f5c014e68b41854f
+/musenli-arbor-sandbox-local/use-this-package/failures-and-recovery:
+  en: 3859a87c6122a1bf
+  zh: 55d7be15527f0347
+/musenli-arbor-sandbox-local/understand-the-implementation:
+  en: 15db6ec303151ccc
+  zh: 91f62c1f64192f92
+/musenli-arbor-sandbox-local/understand-the-implementation/runner-selection:
+  en: f0c44248c2ca6acc
+  zh: 554e9f706671d222
+/musenli-arbor-sandbox-local/understand-the-implementation/platform-profiles:
+  en: f00bc596fe1a26ce
+  zh: 50c27b640a4d9abb
+/musenli-arbor-sandbox-local/understand-the-implementation/denial-and-runner-failure-dialects:
+  en: 6103cae5477039a1
+  zh: f741fd9d19cba9c7
+/musenli-arbor-sandbox-local/understand-the-implementation/source-map:
+  en: 4ca30c5995344f9a
+  zh: 6d9c1440b5be57f0
+/musenli-arbor-sandbox-local/further-exploration:
+  en: d4fd4fe5902144cc
+  zh: 1a468208560e4d52
+/musenli-arbor-sandbox-local/model-experience:
+  en: de55c102e462aac8
+  zh: cd5c97e63143eb31
+/musenli-arbor-sandbox-local/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: 469589ac12cdadab
+/musenli-arbor-sandbox-local/known-limitations-and-deferred-work:
+  en: c4fd6fc8acb85d78
+  zh: a0c552115e072418
+/musenli-arbor-sandbox-local/known-limitations-and-deferred-work/dev-note:
+  en: 620ffac670e74f75
+  zh: 34ec391f8636389f
+/musenli-arbor-sandbox-local/known-limitations-and-deferred-work/dev-note/future-environment-coherent-groups:
+  en: 30806aba33067e06
+  zh: 5c417e89d32a8eac

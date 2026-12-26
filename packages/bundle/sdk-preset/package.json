@@ -1,0 +1,98 @@
+{
+  "name": "@musenli/arbor-sdk-preset",
+  "description": "The arbor SDK preset profile bundle: the Web agent presets over the SDK application",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/bundle/sdk-preset"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./presets/*.patch.yml": "./presets/*.patch.yml",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "presets/standard.patch.yml",
+    "presets/chat.patch.yml",
+    "presets/ptc.patch.yml",
+    "presets/minimal.patch.yml",
+    "presets/cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "arbor": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./presets/standard.patch.yml",
+        "./presets/chat.patch.yml",
+        "./presets/ptc.patch.yml",
+        "./presets/minimal.patch.yml",
+        "./presets/cordis.patch.yml"
+      ]
+    }
+  },
+  "dependencies": {
+    "@musenli/arbor-agent-instructions": "workspace:*",
+    "@musenli/arbor-agent-preset": "workspace:*",
+    "@musenli/arbor-command-compact": "workspace:*",
+    "@musenli/arbor-command-goal": "workspace:*",
+    "@musenli/arbor-compaction-basic": "workspace:*",
+    "@musenli/arbor-compaction-tool-result-pruner": "workspace:*",
+    "@musenli/arbor-latest-reminder": "workspace:*",
+    "@musenli/arbor-persona": "workspace:*",
+    "@musenli/arbor-plan-mode": "workspace:*",
+    "@musenli/arbor-plugin-manager": "workspace:*",
+    "@musenli/arbor-plugin-market": "workspace:*",
+    "@musenli/arbor-progress-updates": "workspace:*",
+    "@musenli/arbor-skill-filesystem": "workspace:*",
+    "@musenli/arbor-terminal": "workspace:*",
+    "@musenli/arbor-terminal-bash": "workspace:*",
+    "@musenli/arbor-time-context": "workspace:*",
+    "@musenli/arbor-tool-ask-user": "workspace:*",
+    "@musenli/arbor-tool-bash": "workspace:*",
+    "@musenli/arbor-tool-bash-persistent": "workspace:*",
+    "@musenli/arbor-tool-cordis": "workspace:*",
+    "@musenli/arbor-tool-document": "workspace:*",
+    "@musenli/arbor-tool-fs": "workspace:*",
+    "@musenli/arbor-tool-fs-search": "workspace:*",
+    "@musenli/arbor-tool-goal": "workspace:*",
+    "@musenli/arbor-tool-jobs": "workspace:*",
+    "@musenli/arbor-tool-present": "workspace:*",
+    "@musenli/arbor-tool-pwsh": "workspace:*",
+    "@musenli/arbor-tool-pwsh-persistent": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tool-registry-ptc": "workspace:*",
+    "@musenli/arbor-tool-schedule": "workspace:*",
+    "@musenli/arbor-tool-skill": "workspace:*",
+    "@musenli/arbor-tool-subagent": "workspace:*",
+    "@musenli/arbor-tool-subagent-control": "workspace:*",
+    "@musenli/arbor-tool-todo": "workspace:*",
+    "@musenli/arbor-tool-web": "workspace:*",
+    "@musenli/arbor-working-directory-context": "workspace:*"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-cordis": "workspace:~"
+  }
+}

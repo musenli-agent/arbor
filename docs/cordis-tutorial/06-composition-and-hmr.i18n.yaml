@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for 06-composition-and-hmr.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cordis-tutorial/06-composition-and-hmr.md
+/6-composition-and-hmr:
+  en: 60cddf6df7b588a8
+  zh: b450c5c879967ed3
+/6-composition-and-hmr/entries-are-more-than-a-name:
+  en: 79c81e3b02f93214
+  zh: 35090ceb8f8b1c63
+/6-composition-and-hmr/hot-module-replacement:
+  en: 3ead69b3677615bf
+  zh: f40fda8d464ac404
+/6-composition-and-hmr/diagnosing-a-plugin-that-never-loads:
+  en: 559adc7248b2f609
+  zh: ae13a55e4639e5aa

@@ -1,0 +1,17 @@
+- insert:
+    - id: worktree
+      name: '@musenli/arbor-experimental-worktree'
+    - id: tool-worktree
+      name: '@musenli/arbor-experimental-tool-worktree'
+    - id: worktree-ui
+      name: '@musenli/arbor-client-ui-worktree'
+    - id: forge
+      name: '@musenli/arbor-experimental-forge'
+    - id: forge-github
+      name: '@musenli/arbor-experimental-forge-github'
+    - id: forge-gitlab
+      name: '@musenli/arbor-forge-gitlab'
+    - id: forge-session
+      name: '@musenli/arbor-experimental-forge-session'
+    - id: forge-panel
+      name: '@musenli/arbor-experimental-client-ui-forge'

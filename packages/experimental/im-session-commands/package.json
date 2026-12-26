@@ -1,0 +1,56 @@
+{
+  "name": "@musenli/arbor-im-session-commands",
+  "description": "Slash-command handling at the head of the arbor-im message waterfall",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/im-session-commands"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-commands": "workspace:*",
+    "@musenli/arbor-im": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-storage-domain": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-cordis-plugin-im-core": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-commands": "workspace:*",
+    "@musenli/arbor-im": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-storage": "workspace:*",
+    "@musenli/arbor-storage-domain": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~",
+    "zod": "4.6.6"
+  }
+}

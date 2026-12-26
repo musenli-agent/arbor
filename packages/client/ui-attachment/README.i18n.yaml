@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-attachment/README.md
+/:
+  en: 414cbe20f39f7a82
+  zh: f56ebf03129a29b8
+/musenli-arbor-client-ui-attachment:
+  en: 5389c00528037606
+  zh: 549b5499693cb5a9
+/musenli-arbor-client-ui-attachment/summary:
+  en: f36aa7a85597dd66
+  zh: f7e87849791fe89a
+/musenli-arbor-client-ui-attachment/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-attachment/use-this-package:
+  en: 03cc6abc2dcf0fcf
+  zh: ca0cbb412fc62596
+/musenli-arbor-client-ui-attachment/use-this-package/draft-attachments:
+  en: 8246cb3c470e3fc5
+  zh: 7028cf466a832b99
+/musenli-arbor-client-ui-attachment/use-this-package/message-images-and-the-lightbox:
+  en: 87875d6f1b0190ad
+  zh: 7b2d35f0d74828e1
+/musenli-arbor-client-ui-attachment/use-this-package/drop-overlay:
+  en: 43251210ae297499
+  zh: cbef14e1494ed382
+/musenli-arbor-client-ui-attachment/understand-the-implementation:
+  en: ef2b61569746833b
+  zh: 7c7a40dc61b6c263
+/musenli-arbor-client-ui-attachment/further-exploration:
+  en: 64e664bac80fd169
+  zh: 3271b094d653f697
+/musenli-arbor-client-ui-attachment/model-experience:
+  en: 25566605d7b38667
+  zh: 927d3ea272893296
+/musenli-arbor-client-ui-attachment/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/musenli-arbor-client-ui-attachment/known-limitations-and-deferred-work:
+  en: 9a16cb4f174464cf
+  zh: 3de4b8288a74c594
+/musenli-arbor-client-ui-attachment/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

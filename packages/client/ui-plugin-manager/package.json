@@ -1,0 +1,112 @@
+{
+  "name": "@musenli/arbor-client-ui-plugin-manager",
+  "description": "Plugin management for the arbor web client: the sidebar Plugins panel installs, enables, disables, retries, and composes installed plugin packages",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/client/ui-plugin-manager"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./assets/*": "./lib/assets/*"
+  },
+  "arbor": {
+    "client": {
+      "inject": [
+        "@musenli/arbor-api-remotes",
+        "@musenli/arbor-client-locale",
+        "@musenli/arbor-client-modules",
+        "@musenli/arbor-client-ui-conversation",
+        "@musenli/arbor-client-ui-input-trigger",
+        "@musenli/arbor-client-ui-layout",
+        "@musenli/arbor-client-ui-responsive",
+        "@musenli/arbor-client-ui-sidebar",
+        "@musenli/arbor-client-ui-theme"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-api-remote-access": "workspace:*",
+    "@musenli/arbor-api-remotes": "workspace:*",
+    "@musenli/arbor-client-locale": "workspace:*",
+    "@musenli/arbor-client-modules": "workspace:*",
+    "@musenli/arbor-client-store": "workspace:*",
+    "@musenli/arbor-client-test-runtime": "workspace:*",
+    "@musenli/arbor-client-ui-conversation": "workspace:*",
+    "@musenli/arbor-client-ui-input-trigger": "workspace:*",
+    "@musenli/arbor-client-ui-layout": "workspace:*",
+    "@musenli/arbor-client-ui-primitives": "workspace:*",
+    "@musenli/arbor-client-ui-renderer": "workspace:*",
+    "@musenli/arbor-client-ui-responsive": "workspace:*",
+    "@musenli/arbor-client-ui-sidebar": "workspace:*",
+    "@musenli/arbor-client-ui-slots": "workspace:*",
+    "@musenli/arbor-client-ui-theme": "workspace:*",
+    "@musenli/arbor-official-bundles": "workspace:*",
+    "@musenli/arbor-package-manifest": "workspace:*",
+    "@testing-library/react": "^16.3.3",
+    "clsx": "^2.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@musenli/arbor-util-crypto": "workspace:*",
+    "@musenli/arbor-client-ui-settings": "workspace:*",
+    "@musenli/arbor-plugin-manager": "workspace:*",
+    "@musenli/arbor-client-product-analytics": "workspace:*",
+    "@musenli/arbor-util-text-search": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/assets",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "dependencies": {
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~",
+    "zod": "4.6.6",
+    "@musenli/arbor-typert-protocol": "workspace:*"
+  }
+}

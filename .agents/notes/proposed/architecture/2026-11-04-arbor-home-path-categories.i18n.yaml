@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for 2026-11-04-arbor-home-path-categories.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/architecture/2026-11-04-arbor-home-path-categories.md
+/agent-note-harness-home-path-categories:
+  en: 8f472a1226863457
+  zh: 81a7885e0f818150
+/agent-note-harness-home-path-categories/problem:
+  en: 06b730c01c0149e9
+  zh: 11a548d858fa9cb1
+/agent-note-harness-home-path-categories/proposal:
+  en: d02176fbaec58159
+  zh: 12c509bb77263a94
+/agent-note-harness-home-path-categories/proposal/path-helper:
+  en: 69dd88c4f5b3569c
+  zh: d0085addbf69f195
+/agent-note-harness-home-path-categories/proposal/conventional-top-level-entries:
+  en: 7e1047f479113ef0
+  zh: 6302a488c59804fe
+/agent-note-harness-home-path-categories/proposal/other-existing-entries:
+  en: 7f20105ca5cc3fd9
+  zh: c8c8bb59b0d0dac2
+/agent-note-harness-home-path-categories/proposal/outside-the-home:
+  en: 94bcc5cfd46c38e4
+  zh: 47d03e620db4839a
+/agent-note-harness-home-path-categories/alternatives-considered:
+  en: c0d77d8ca550a03e
+  zh: e5507ff453f3c08b
+/agent-note-harness-home-path-categories/acceptance-criteria:
+  en: f8aede4b2fd9eb30
+  zh: ded53bc33937c742
+/agent-note-harness-home-path-categories/risks:
+  en: aa70b3a0243a1853
+  zh: 64c74b62d3a42472

@@ -1,0 +1,20 @@
+# TypeScript SDK snapshot-record patch over `arbor --profile sdk-preset`.
+# The agent preset declarations stay as shipped: the scenario's private Arbor
+# and agents homes hold no skill, so default skill discovery finds none.
+
+- id: llm-deepseek
+  name: '@musenli/arbor-llm-deepseek-api-key'
+  config:
+    thinking: enabled
+    reasoningEffort: max
+
+- id: session-persistence-jsonl
+  name: '@musenli/arbor-session-persistence-jsonl'
+  config:
+    root: !!js dshHomePath('sessions')
+    compression: !!js "process.env.ARBOR_SNAPSHOT === undefined ? 'zstd' : 'none'"
+
+# The process-local clock is deterministic; native timers remain live.
+- insert:
+    - id: snapshot-clock
+      name: './clock.mjs'

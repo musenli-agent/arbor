@@ -1,0 +1,67 @@
+{
+  "name": "@musenli/arbor-hooks-claude-code",
+  "description": "Bridge plugin: run a Claude Code hooks.json / settings hook config on the Arbor interception seams",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/hooks-claude-code"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-hook-protocol": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-working-directory": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-shell": "workspace:*",
+    "@musenli/arbor-bash-local": "workspace:*",
+    "@musenli/arbor-subprocess-local": "workspace:*",
+    "@musenli/arbor-hook-protocol": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-persistence-jsonl": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-tool-testkit": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-working-directory": "workspace:*",
+    "@musenli/arbor-fs-local": "workspace:*"
+  }
+}

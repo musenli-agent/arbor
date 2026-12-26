@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/context/file-reference-local/README.md
+/:
+  en: 1416be50915cb608
+  zh: a4279b8173a8ede9
+/musenli-arbor-file-reference-local:
+  en: 943b79ed83b20c0c
+  zh: aff1d725b5c2d13d
+/musenli-arbor-file-reference-local/summary:
+  en: 8b52be1df54afa18
+  zh: c1dee419b2edf564
+/musenli-arbor-file-reference-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-file-reference-local/use-this-package:
+  en: 4760808842436102
+  zh: eb308cfe2f6a819d
+/musenli-arbor-file-reference-local/use-this-package/enabling-the-provider:
+  en: 62b9ce096fa4a94e
+  zh: 53081797c34d64eb
+/musenli-arbor-file-reference-local/use-this-package/what-you-get:
+  en: f74a8087c7d46e5a
+  zh: af19c91b1d9a38ab
+/musenli-arbor-file-reference-local/use-this-package/configuration:
+  en: 977d19768aebbfd4
+  zh: 35b735eac4619c6d
+/musenli-arbor-file-reference-local/understand-the-implementation:
+  en: e047061055178783
+  zh: da3309d34d65e965
+/musenli-arbor-file-reference-local/understand-the-implementation/design-concept:
+  en: e1c39f2c8deea1de
+  zh: b73ca7f9992a5a45
+/musenli-arbor-file-reference-local/understand-the-implementation/source-map:
+  en: 856cd060f4302169
+  zh: 9ad517200d0b23f7
+/musenli-arbor-file-reference-local/understand-the-implementation/main-flow:
+  en: bb338cacc1ef8c01
+  zh: d7ad96a5646f5444
+/musenli-arbor-file-reference-local/further-exploration:
+  en: c98686d377813ade
+  zh: 814e7058614908be
+/musenli-arbor-file-reference-local/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-file-reference-local/model-experience/file-reference-guidance:
+  en: def6db96da0ca05a
+  zh: 9d7c20bfb2e501f5
+/musenli-arbor-file-reference-local/model-experience/file-reference-guidance/what-the-model-sees:
+  en: 811573772410e948
+  zh: c81dc83ee74faf10
+/musenli-arbor-file-reference-local/model-experience/file-reference-guidance/what-the-model-sees/file-reference-instruction:
+  en: 840f6256a44e78ba
+  zh: ebc00f948c48b635
+/musenli-arbor-file-reference-local/model-experience/file-reference-guidance/token-effect:
+  en: 20d21d457db0b8cb
+  zh: 36b148874c19399d
+/musenli-arbor-file-reference-local/model-experience/file-reference-guidance/kv-cache-effect:
+  en: 3c596e6a7c7dad4a
+  zh: 68d713ddf1dd01c0
+/musenli-arbor-file-reference-local/known-limitations-and-deferred-work:
+  en: 5567712712200e78
+  zh: b1f02f4f73e68352
+/musenli-arbor-file-reference-local/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,95 @@
+{
+  "name": "@musenli/arbor-cua-mcp",
+  "description": "Computer Use as an MCP stdio server: a arbor profile bundle that exposes cua_run_code to external agent harnesses",
+  "version": "0.4.0-alpha.1",
+  "icon": "./icon.svg",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/computer-use/cua-mcp"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "arbor": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-app-boot": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-agent-preset": "workspace:*",
+    "@musenli/arbor-agent-preset-registry": "workspace:*",
+    "@musenli/arbor-attachment-local": "workspace:*",
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-cmdline": "workspace:*",
+    "@musenli/arbor-computer-use": "workspace:*",
+    "@musenli/arbor-cua": "workspace:*",
+    "@musenli/arbor-fs-sandbox": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-sandbox-local": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*",
+    "@musenli/arbor-session-persistence-jsonl": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-storage": "workspace:*",
+    "@musenli/arbor-storage-domain": "workspace:*",
+    "@musenli/arbor-storage-json": "workspace:*",
+    "@musenli/arbor-subprocess-local": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-user-approval": "workspace:*",
+    "@musenli/arbor-user-questions": "workspace:*",
+    "@musenli/arbor-working-directory": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~",
+    "@modelcontextprotocol/server": "2.2.0",
+    "commander": "^15.0.0"
+  },
+  "optionalDependencies": {
+    "@musenli/arbor-cua-macos": "workspace:*",
+    "@musenli/arbor-cua-windows": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-app-boot": "workspace:*",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-fs-local": "workspace:*",
+    "@musenli/arbor-ptc-runtime-node": "workspace:*",
+    "@modelcontextprotocol/client": "2.2.0"
+  }
+}

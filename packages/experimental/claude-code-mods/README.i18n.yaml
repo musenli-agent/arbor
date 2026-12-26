@@ -1,0 +1,85 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/claude-code-mods/README.md
+/:
+  en: c79b480d808b10ce
+  zh: c49a7504bf68e7d2
+/musenli-arbor-experimental-claude-code-mods:
+  en: 0c7ed8c3f57f238d
+  zh: 2c25d281bc5a4984
+/musenli-arbor-experimental-claude-code-mods/summary:
+  en: e410970e3e7c49b0
+  zh: eaba5b7c2a7de687
+/musenli-arbor-experimental-claude-code-mods/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-experimental-claude-code-mods/use-this-package:
+  en: 9a7c4c00994a2eef
+  zh: 4c8361cf11c5a97b
+/musenli-arbor-experimental-claude-code-mods/use-this-package/which-events-your-mod-receives:
+  en: d2d735b07524c08a
+  zh: 6b90dc578d61ab22
+/musenli-arbor-experimental-claude-code-mods/use-this-package/the-band-above-the-prompt:
+  en: 2b04be6b58e61a74
+  zh: f4854198d8999d11
+/musenli-arbor-experimental-claude-code-mods/use-this-package/which-members-your-mod-can-call:
+  en: b82c103fd9782b23
+  zh: 6ea836db8178eac4
+/musenli-arbor-experimental-claude-code-mods/use-this-package/test-a-mod:
+  en: dcaedb6b3562903f
+  zh: 3d6d9bdcde447a77
+/musenli-arbor-experimental-claude-code-mods/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: cfcb757213648bd9
+/musenli-arbor-experimental-claude-code-mods/understand-the-implementation/loading:
+  en: 7b48e62da7d73a85
+  zh: a7f8e46cecb726cf
+/musenli-arbor-experimental-claude-code-mods/understand-the-implementation/the-chain:
+  en: 655859f9ac0f0d25
+  zh: 19ed5070afcb5841
+/musenli-arbor-experimental-claude-code-mods/understand-the-implementation/mapping-onto-the-harness:
+  en: 955ed36f58b0a5c4
+  zh: 65b2f0ddc1154be4
+/musenli-arbor-experimental-claude-code-mods/understand-the-implementation/source-map:
+  en: a141066b146cef7c
+  zh: fe91851f05c008c4
+/musenli-arbor-experimental-claude-code-mods/further-exploration:
+  en: 861dd0cc07b49d4c
+  zh: 8fd0f408b5b48ca9
+/musenli-arbor-experimental-claude-code-mods/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts:
+  en: 2e9d6b50a26a5e10
+  zh: d884e62e639cad69
+/musenli-arbor-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts/what-the-model-sees:
+  en: 275cfc20e5c6f272
+  zh: 2f3d324d9776e75e
+/musenli-arbor-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts/what-the-model-sees/framing-of-a-prompt-a-mod-submits:
+  en: f521d5aba5ab7027
+  zh: 5aa721441103f9a7
+/musenli-arbor-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts/token-effect:
+  en: 04a7869d92d45eb8
+  zh: 8ddbd20f844dba65
+/musenli-arbor-experimental-claude-code-mods/model-experience/prompt-context-and-submitted-prompts/kv-cache-effect:
+  en: 75b19101cbd036ff
+  zh: 193106a75b280c73
+/musenli-arbor-experimental-claude-code-mods/model-experience/tool-outcomes-a-mod-decides:
+  en: fe8166c6d3eb962a
+  zh: 5f8fe74778a78166
+/musenli-arbor-experimental-claude-code-mods/model-experience/tool-outcomes-a-mod-decides/what-the-model-sees:
+  en: 71a9604f6d265e08
+  zh: f085a2c072047676
+/musenli-arbor-experimental-claude-code-mods/model-experience/tool-outcomes-a-mod-decides/token-effect:
+  en: cbf27f737c6254e6
+  zh: 333cbb22f97f8955
+/musenli-arbor-experimental-claude-code-mods/model-experience/tool-outcomes-a-mod-decides/kv-cache-effect:
+  en: ca31263f47f654d9
+  zh: 17d55e6641705627
+/musenli-arbor-experimental-claude-code-mods/known-limitations-and-deferred-work:
+  en: fd982a8e06e13a21
+  zh: 877802c6d010f879
+/musenli-arbor-experimental-claude-code-mods/known-limitations-and-deferred-work/dev-note:
+  en: 4d1e26f4cc9c3c1c
+  zh: d80209b56c56b11c

@@ -1,0 +1,97 @@
+{
+  "name": "@musenli/arbor-headless",
+  "description": "The arbor one-shot bundle: a direct core Agent/Session runner over arbor-base with no Host, HTTP, or browser layer",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/bundle/headless"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./startup": {
+      "types": "./lib/types/startup.d.ts",
+      "default": "./lib/startup.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/startup.js",
+    "cordis.patch.yml",
+    "lib/json-stream-*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "arbor": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@musenli/arbor-agent-preset-registry": "workspace:*",
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-cmdline": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~",
+    "commander": "^15.0.0"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-default-model": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-query": "workspace:*",
+    "@musenli/arbor-fs": "workspace:*",
+    "@musenli/arbor-permission-presets": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-user-approval": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-default-model": "workspace:*",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-query": "workspace:*",
+    "@musenli/arbor-fs": "workspace:*",
+    "@musenli/arbor-permission-presets": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-user-approval": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@musenli/arbor-permission-presets": {
+      "optional": true
+    },
+    "@musenli/arbor-sandbox-policy": {
+      "optional": true
+    },
+    "@musenli/arbor-subagent": {
+      "optional": true
+    }
+  }
+}

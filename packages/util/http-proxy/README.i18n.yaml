@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/http-proxy/README.md
+/:
+  en: 117b4d191f773a9c
+  zh: 0b9e150f6cd23b04
+/musenli-arbor-http-proxy:
+  en: 1f1a88d0517cecc3
+  zh: aa0ed30d9a596994
+/musenli-arbor-http-proxy/summary:
+  en: c3b1b32ab36f5f97
+  zh: 143b744ab361f0d4
+/musenli-arbor-http-proxy/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-http-proxy/use-this-package:
+  en: dd128c778ee98c6e
+  zh: debd36a2ab9f2f0d
+/musenli-arbor-http-proxy/use-this-package/writing-a-new-outbound-call:
+  en: 240e713b0128cc98
+  zh: 9519a53790f5d49a
+/musenli-arbor-http-proxy/use-this-package/what-the-policy-reads:
+  en: d10499e5c38ebc82
+  zh: 3d5eaf7359fd7ffe
+/musenli-arbor-http-proxy/use-this-package/failures:
+  en: 4248bc9a662680ed
+  zh: 4150ade9f1aa9287
+/musenli-arbor-http-proxy/understand-the-implementation:
+  en: ee4615a04fa6503d
+  zh: ee2c5fb2204a43cf
+/musenli-arbor-http-proxy/understand-the-implementation/design-philosophy:
+  en: 852dbc78d2e33ea1
+  zh: 75c09b8e0b40f014
+/musenli-arbor-http-proxy/understand-the-implementation/source-map:
+  en: 5b4db22bf563515b
+  zh: 0d5e116b95387654
+/musenli-arbor-http-proxy/understand-the-implementation/bypass-matching:
+  en: e9ad6c2e8ee2fc21
+  zh: c10de6995cf594bc
+/musenli-arbor-http-proxy/further-exploration:
+  en: 1ea0a68de8654226
+  zh: c8bc6306695e2d9a
+/musenli-arbor-http-proxy/model-experience:
+  en: e0af6a1073934d5a
+  zh: d8bf9c77b54ed5ae
+/musenli-arbor-http-proxy/model-experience/kv-cache-effect:
+  en: 7f12ca92e7722f98
+  zh: 97fa75de6a3f6a3f
+/musenli-arbor-http-proxy/known-limitations-and-deferred-work:
+  en: 4753944f39ec5e4f
+  zh: 8a9da3885f3069e6
+/musenli-arbor-http-proxy/known-limitations-and-deferred-work/dev-note:
+  en: 8f915ac6f4fc1525
+  zh: 29b06e0aae5a30ec

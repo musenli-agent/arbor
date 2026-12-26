@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for todo.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/todo.md
+/todo:
+  en: 7ef212cfd45cdc4b
+  zh: 78295bbcb92b7869
+/todo/todoitem-one-list-entry:
+  en: 3580467f183af02a
+  zh: e3fc7208b0c2ee59
+/todo/durable-event:
+  en: 07f3812307efb880
+  zh: 1bd17cdbf6f10207
+/todo/advisory-update-reminders:
+  en: 3f046b2bcfb070c4
+  zh: 3ca88b22332be180

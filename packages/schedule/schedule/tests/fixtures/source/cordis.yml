@@ -1,0 +1,25 @@
+- name: '@musenli/arbor-llm'
+- name: '@musenli/arbor-session-store'
+- name: '@musenli/arbor-session-data-persisted'
+- name: '@musenli/arbor-session-projection'
+- name: '@musenli/arbor-agent'
+- name: '@musenli/arbor-system-prompt'
+- name: '@musenli/arbor-tools'
+- name: '@musenli/arbor-tool-registry-native'
+- name: '@musenli/arbor-session-persistence-jsonl'
+  config:
+    root: ./sessions
+    compression: none
+- name: '@musenli/arbor-agent-loop'
+- name: '@musenli/arbor-storage'
+- name: '@musenli/arbor-storage-json'
+  config:
+    root: ./storage
+- name: '@musenli/arbor-storage-domain'
+  config:
+    backend: json
+- id: schedule
+  name: ./schedule-provider.ts
+- name: ./world.ts
+- id: source-owner
+  name: ./source-owner.ts

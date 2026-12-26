@@ -1,0 +1,13 @@
+# Bilingual-pair consistency record for attachment.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/attachment.md
+/durable-attachments:
+  en: f2843f35c73b82e3
+  zh: 5d2c365769ee3789
+/durable-attachments/identity-and-verified-metadata:
+  en: 3e14f535f7587b0c
+  zh: cbbd513a5dff5fed
+/durable-attachments/commit-and-verified-read-payloads:
+  en: 072d74a77fe7fe25
+  zh: 11ff9d7b18bf677e

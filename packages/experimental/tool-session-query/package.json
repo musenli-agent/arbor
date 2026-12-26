@@ -1,0 +1,70 @@
+{
+  "name": "@musenli/arbor-tool-session-query",
+  "description": "Workspace-authorized model-facing session history search, trace, and event read tools",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/tool-session-query"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-query": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-persistence": "workspace:*",
+    "@musenli/arbor-session-persistence-jsonl": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-session-query": "workspace:*",
+    "@musenli/arbor-session-query-sqlite": "workspace:*",
+    "@musenli/arbor-session-title": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-tool-call-timeout-policy": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tool-testkit": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*"
+  }
+}

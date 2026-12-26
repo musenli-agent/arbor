@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/fs/fs-local/README.md
+/:
+  en: ce32f58ec51489e8
+  zh: d12c4665bd72e452
+/musenli-arbor-fs-local:
+  en: 40db75660e3412f0
+  zh: a2b92e7af13aa599
+/musenli-arbor-fs-local/summary:
+  en: 7b70a2f91aa28690
+  zh: 18889a53942730bc
+/musenli-arbor-fs-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-fs-local/use-this-package:
+  en: adcc1eedf1c9477d
+  zh: 1c58a6316e0db5d7
+/musenli-arbor-fs-local/use-this-package/when-to-choose-it:
+  en: a8a8568f8996abd1
+  zh: 00ca7279cb8a134a
+/musenli-arbor-fs-local/use-this-package/minimal-configuration:
+  en: 3380a0eb9c51d2a5
+  zh: 6ccc41e9cdb22cd6
+/musenli-arbor-fs-local/use-this-package/what-you-can-do:
+  en: 93786339834676cf
+  zh: e7332df816620323
+/musenli-arbor-fs-local/understand-the-implementation:
+  en: 6ffc93e09381bd3d
+  zh: 57c3192c26a080ef
+/musenli-arbor-fs-local/understand-the-implementation/design-concept:
+  en: 197876fc5f05cdc3
+  zh: a6e7a9eb921d394b
+/musenli-arbor-fs-local/understand-the-implementation/source-map:
+  en: 34b9c35e129bc770
+  zh: a60a756d7a8d5216
+/musenli-arbor-fs-local/understand-the-implementation/write-path:
+  en: eefa5c3b69af4614
+  zh: d5ac6b2e14efe268
+/musenli-arbor-fs-local/understand-the-implementation/edit-path:
+  en: 1e130ab16c931821
+  zh: b3690b8e13292027
+/musenli-arbor-fs-local/understand-the-implementation/ownership-and-invariants:
+  en: aa35c0f538b6210e
+  zh: 4a585e617f5bfffa
+/musenli-arbor-fs-local/further-exploration:
+  en: 09cc02201aa831ab
+  zh: 2ad90f37719d82b1
+/musenli-arbor-fs-local/model-experience:
+  en: 29e3286323732e5f
+  zh: fec8aef2eed0cc58
+/musenli-arbor-fs-local/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 0857e9b4dd363e0a
+/musenli-arbor-fs-local/known-limitations-and-deferred-work:
+  en: 653e3d81d6a5f82d
+  zh: 633f47afeb0da9ba
+/musenli-arbor-fs-local/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

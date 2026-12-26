@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-alpha.1/ssh-helper-launch/guide.md
+/:
+  en: ece09d74b8b3da0e
+  zh: 4762937e93aa8bf0
+/ssh-helper-and-ptc-launch-configuration:
+  en: dc7971563ed828db
+  zh: b2380465c8b9cf19
+/ssh-helper-and-ptc-launch-configuration/change:
+  en: 900d7dd1f38903c0
+  zh: 66c0fd3d26f95c78
+/ssh-helper-and-ptc-launch-configuration/migration:
+  en: a05a82825cbc5b03
+  zh: 85b640d99274e42c

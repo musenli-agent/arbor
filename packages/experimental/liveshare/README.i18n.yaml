@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/liveshare/README.md
+/:
+  en: 8d3f9e10a0560432
+  zh: cd02d6e842f29c9d
+/musenli-arbor-experimental-liveshare:
+  en: 0d4efac960f61a50
+  zh: 6e6b26a503f17c24
+/musenli-arbor-experimental-liveshare/summary:
+  en: e9ad44a8c809cb01
+  zh: 7daecb0c6a5de25b
+/musenli-arbor-experimental-liveshare/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 405b30feaf48c087
+/musenli-arbor-experimental-liveshare/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/musenli-arbor-experimental-liveshare/use-this-package/profile-and-build-requirements:
+  en: e7b179308dd525af
+  zh: 00913284ff30ebfc
+/musenli-arbor-experimental-liveshare/use-this-package/default-visibility-and-enabling:
+  en: c0dd831ea6a759b7
+  zh: cea2b2bdc5d3de9e
+/musenli-arbor-experimental-liveshare/use-this-package/owner-configuration:
+  en: e7b45d402cd36228
+  zh: 2e59892667abd47a
+/musenli-arbor-experimental-liveshare/use-this-package/sign-in-and-manage-shares:
+  en: a489236c575b8bf5
+  zh: 3d480efd5226bea3
+/musenli-arbor-experimental-liveshare/use-this-package/session-tiers:
+  en: 6ee261d874cd86e7
+  zh: cc3f8ccaa11c332f
+/musenli-arbor-experimental-liveshare/understand-the-implementation:
+  en: dff3cfaa35ef9681
+  zh: 51441bd4c32f029a
+/musenli-arbor-experimental-liveshare/further-exploration:
+  en: 171da387ab09be3d
+  zh: b1b9acd472490017
+/musenli-arbor-experimental-liveshare/model-experience:
+  en: 3b248c02220df02d
+  zh: 9d752fb049a04e83
+/musenli-arbor-experimental-liveshare/model-experience/kv-cache-effect:
+  en: 22a9da7d4b23a015
+  zh: 5700901ba5f655c8
+/musenli-arbor-experimental-liveshare/known-limitations-and-deferred-work:
+  en: fae5b32473d25e46
+  zh: 2d3fb451b16792d5
+/musenli-arbor-experimental-liveshare/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

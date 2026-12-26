@@ -1,0 +1,5 @@
+- id: frame-forwarding
+  inject: []
+- insert:
+    - id: office-preview
+      name: '@musenli/arbor-client-ui-office-frame-forwarding'

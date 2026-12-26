@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for computer-use.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/computer-use.md
+/computer-use:
+  en: 1be2270f5cd991f3
+  zh: 4b7fe907b37c778e
+/computer-use/serve-computer-use-to-another-harness:
+  en: 23336341a78d8441
+  zh: d93cccc2a6a66afa
+/computer-use/choose-a-provider:
+  en: 2f6770ce9a804b1e
+  zh: 09ad45093cee9b93
+/computer-use/lifetime-and-desktop-sharing:
+  en: ca4ce902cf36f26d
+  zh: 87a3226717eec6c2
+/computer-use/results-and-platform-requirements:
+  en: 43b82e762dda27af
+  zh: 7b8ba0f996bd0c82

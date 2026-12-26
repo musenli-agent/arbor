@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for arbor-v0.1.0-rc.8.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/persistence-changes/releases/arbor-v0.1.0-rc.8.md
+/:
+  en: 99f334204fb46732
+  zh: 9b038b666ef7f827
+/persistence-release-arbor-v0-1-0-rc-8:
+  en: 99c02e2176a4a598
+  zh: 2576f5d849227ae5
+/persistence-release-arbor-v0-1-0-rc-8/summary:
+  en: 383af4927f199bc3
+  zh: fe5b6f453a844bc8
+/persistence-release-arbor-v0-1-0-rc-8/table-of-contents:
+  en: 0ff4a6f3c6af323f
+  zh: f5c7bd70cc1585c7
+/persistence-release-arbor-v0-1-0-rc-8/release-evidence:
+  en: 31ee47b9e2a5ab00
+  zh: e5ec25ef2482c23e
+/persistence-release-arbor-v0-1-0-rc-8/declaration:
+  en: af9cea43334ee692
+  zh: c6c8bd0d6a17718a
+/persistence-release-arbor-v0-1-0-rc-8/structural-changes:
+  en: 1909dc1b62eef347
+  zh: 010e53d396fc675c
+/persistence-release-arbor-v0-1-0-rc-8/verification:
+  en: 8ccca317964523b1
+  zh: 2c8b3e70a3320778
+/persistence-release-arbor-v0-1-0-rc-8/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

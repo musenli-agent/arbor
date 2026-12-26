@@ -1,0 +1,77 @@
+{
+  "name": "@musenli/arbor-sdk-app",
+  "description": "The arbor SDK profile bundle: stdio JSON-RPC serving and process lifecycle over arbor-base",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/bundle/sdk-app"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "arbor": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@musenli/arbor-action-cards": "workspace:*",
+    "@musenli/arbor-agent-preset": "workspace:*",
+    "@musenli/arbor-cmdline": "workspace:*",
+    "@musenli/arbor-creation-recommendations": "workspace:*",
+    "@musenli/arbor-office-kit": "workspace:*",
+    "@musenli/arbor-plugin-recommendations": "workspace:*",
+    "@musenli/arbor-progress-updates": "workspace:*",
+    "@musenli/arbor-sdk-jsonrpc-server": "workspace:*",
+    "@musenli/arbor-tool-document": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~",
+    "commander": "^15.0.0",
+    "@musenli/arbor-skill-office": "workspace:*",
+    "@musenli/arbor-tool-workspace-dependencies": "workspace:*",
+    "@musenli/arbor-client-connection": "workspace:*",
+    "@musenli/arbor-client-file-upload": "workspace:*",
+    "@musenli/arbor-workspace": "workspace:*",
+    "@musenli/arbor-schedule": "workspace:*",
+    "@musenli/arbor-time-context": "workspace:*",
+    "@musenli/arbor-tool-schedule": "workspace:*",
+    "@musenli/arbor-tool-ask-user": "workspace:*",
+    "@musenli/arbor-tool-present": "workspace:*",
+    "@musenli/arbor-file-reference": "workspace:*",
+    "@musenli/arbor-file-reference-local": "workspace:*",
+    "@musenli/arbor-deliverable-file-references": "workspace:*",
+    "@musenli/arbor-cordis-host-runner": "workspace:*",
+    "@musenli/arbor-tool-cordis": "workspace:*",
+    "@musenli/arbor-mcp-manager": "workspace:*"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-cordis": "workspace:~"
+  }
+}

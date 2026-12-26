@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.4/cua-windows-user-active/guide.md
+/:
+  en: 09e66b8a0f60b1d9
+  zh: 1e68b59e7e2d1453
+/windows-desktop-actions-can-return-user-active:
+  en: 9db73207f3a0865c
+  zh: dc374c52bb73d623
+/windows-desktop-actions-can-return-user-active/change:
+  en: 042e11eec7696855
+  zh: 58ee20460e554d31
+/windows-desktop-actions-can-return-user-active/migration:
+  en: 7335cd52335eac60
+  zh: de71dfd9f662a834

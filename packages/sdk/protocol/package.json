@@ -1,0 +1,47 @@
+{
+  "name": "@musenli/arbor-sdk-protocol",
+  "description": "Shared wire protocol for the Arbor SDK runtime: the newline-delimited JSON-RPC stdio transport and the named request, result, and notification types spoken between the runtime server and SDK clients",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/sdk/protocol"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-commands": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-user-questions": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-commands": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-user-questions": "workspace:*"
+  }
+}

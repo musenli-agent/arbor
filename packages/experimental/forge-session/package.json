@@ -1,0 +1,101 @@
+{
+  "name": "@musenli/arbor-experimental-forge-session",
+  "description": "Binds change requests to the Session that created, pushed, or tracked them",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/forge-session"
+  },
+  "dependencies": {
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~",
+    "shell-quote": "^1.12.0",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-experimental-forge": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-shell": "workspace:*",
+    "@musenli/arbor-shell-env": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-bash-local": "workspace:*",
+    "@musenli/arbor-experimental-forge": "workspace:*",
+    "@musenli/arbor-experimental-forge-github": "workspace:*",
+    "@musenli/arbor-forge-gitlab": "workspace:*",
+    "@musenli/arbor-fs-local": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-shell-env": "workspace:*",
+    "@musenli/arbor-subprocess-local": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-tool-bash": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-working-directory": "workspace:*",
+    "@musenli/arbor-shell": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-tool-registry-ptc": "workspace:*",
+    "@musenli/arbor-ptc-runtime-node": "workspace:*",
+    "@musenli/arbor-sandbox-local": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@musenli/arbor-shell": {
+      "optional": true
+    },
+    "@musenli/arbor-shell-env": {
+      "optional": true
+    },
+    "@musenli/arbor-tools": {
+      "optional": true
+    },
+    "@musenli/arbor-sandbox-policy": {
+      "optional": true
+    }
+  }
+}

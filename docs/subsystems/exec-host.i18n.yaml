@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for exec-host.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/exec-host.md
+/execution-hosts:
+  en: 47b53bf89f4a290f
+  zh: 9fa844bba0595539
+/execution-hosts/registry:
+  en: 3d764d6f591fc89a
+  zh: e3a2ca18a35789a5
+/execution-hosts/definitions-and-runs:
+  en: cb96ec2089c214e2
+  zh: 48ece23b7a2b74f9
+/execution-hosts/file-copies:
+  en: f6cedb89e4a400e5
+  zh: 544b86b376c1ff2a
+/execution-hosts/handshake:
+  en: 24670680adeba7fe
+  zh: ccaa20d5607a591f
+/execution-hosts/sandbox-policy:
+  en: 6049192c09575a2b
+  zh: 20fa3cf2df6a24e7

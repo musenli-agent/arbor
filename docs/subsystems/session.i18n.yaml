@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for session.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/session.md
+/sessions:
+  en: 88e01c66b1251a98
+  zh: ad36a7ff8faf8f8f
+/sessions/sessioneventmap-the-event-vocabulary:
+  en: f1f2e30901812671
+  zh: 6b8dcdab9416fdf1
+/sessions/sessioneventmap-the-event-vocabulary/the-request-header-event-request-header:
+  en: 099008bc402c7ff5
+  zh: 74001868880ea359
+/sessions/sessioneventmap-the-event-vocabulary/the-route-capacity-event-request-context:
+  en: bbeb6e38ea3bd022
+  zh: d1067de6be0904ce
+/sessions/sessionevent-t-one-log-entry:
+  en: 0d233f94371bf05b
+  zh: fdc9ee663330f01e
+/sessions/surface-types:
+  en: 71a05df4cbd036be
+  zh: 41142833943c2019
+/sessions/surface-types/surfaceeventtype-the-message-producing-subset-of-event-types:
+  en: 2f1b6a16a4ee7cc1
+  zh: 7f16b568c4aa940f
+/sessions/surface-types/surfaceop-how-an-event-entered-the-surface:
+  en: 90c0a35e4e152679
+  zh: d962d2312f09b265
+/sessions/surface-types/surfaceintent-the-parameter-to-session-append:
+  en: 53ed37cf2c5cc548
+  zh: df7ccb66bee643af
+/sessions/surface-types/plugin-owned-message-projections:
+  en: e179058b854b2f0a
+  zh: 255f1c7bba8d4318
+/sessions/surface-types/sessionsurface-the-live-readonly-surface-projection:
+  en: 350259099d8d60c9
+  zh: 7b25db461748c04e
+/sessions/surface-types/surfacefoldreplacement-and-surfacefoldresult-a-complete-surface-replay:
+  en: 13820e0611b2e141
+  zh: 2aafb1e5e3dc42f6
+/sessions/session-public-api:
+  en: 2dbf1890d8c38701
+  zh: 9948971a092b3243
+/sessions/session-public-api/sessioneventinput-one-proposed-event:
+  en: b8e1ce8272d6df14
+  zh: 0fb01ee51a5f047f
+/sessions/derived-history-derivemessages-and-deriveeventmessage:
+  en: 45d1a9ee6d610ac5
+  zh: 79c061252fde4ceb
+/sessions/fork-through-session-data:
+  en: 98b8fba01728b7c6
+  zh: 05fb3d024fd26dd8
+/sessions/host-fork-ctx-sessioncontroller-forksession:
+  en: 7fc1e435c7a1466f
+  zh: 875e9b2831e1e5cd
+/sessions/session-data:
+  en: 2a057c1ddbddd9cb
+  zh: 744d420380e51e17
+/sessions/why-a-turn-ended-turnendreasonmap:
+  en: 0dbbc3ff00b9650a
+  zh: 81551581d72b2636
+/sessions/execution-enclosure-and-standalone-events:
+  en: a6408723e2ae4e0d
+  zh: 9ed545941cfed474
+/sessions/the-end-seed-boundary-session-end-seed:
+  en: 1a8d9d3869e15d73
+  zh: 379c3f53f25d836b
+/sessions/plugin-contributed-log-only-events:
+  en: 503efd560d50c693
+  zh: b81b7d8bedb7d763
+/sessions/plugin-contributed-log-only-events/plugin-records:
+  en: 6ba12dc25243c994
+  zh: 2086bdc864a1ac82
+/sessions/durability-contract:
+  en: 600b1ff5817876cb
+  zh: 81efa29e79f584c8
+/sessions/session-log-upload-exclusions:
+  en: dc08b4845c6fe421
+  zh: 20d4f3ff0e2ef50e

@@ -1,0 +1,382 @@
+# Bilingual-pair consistency record for tool-catalog.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/tool-catalog.md
+/:
+  en: 0be8ffbf23193557
+  zh: ce2c69aa86875171
+/tool-schema-catalog:
+  en: f69dd9ba29a16e53
+  zh: 12966afc81282dc5
+/tool-schema-catalog/tool-package-map:
+  en: 5033bbdb152840b1
+  zh: 81d7d6ddae07c830
+/tool-schema-catalog/musenli-arbor-im:
+  en: 57522fe44cff6281
+  zh: 57522fe44cff6281
+/tool-schema-catalog/musenli-arbor-im/im-history:
+  en: 6c1227a2696fab49
+  zh: adf4caf9c212f16b
+/tool-schema-catalog/musenli-arbor-im/im-members:
+  en: 14319a20e2afa545
+  zh: 492f708b64d6d67d
+/tool-schema-catalog/musenli-arbor-im/im-read:
+  en: 7f4765144673fc36
+  zh: eb2168d8d4605a0b
+/tool-schema-catalog/musenli-arbor-im/im-read-file:
+  en: 1259abf38f3e6f73
+  zh: eff1ded0545140d7
+/tool-schema-catalog/musenli-arbor-im/im-read-image:
+  en: 8b705d054087e6f8
+  zh: aa0450f22d3c71e6
+/tool-schema-catalog/musenli-arbor-im/im-reply:
+  en: ca62d9953c07c361
+  zh: 382c8daa6dd7d7ff
+/tool-schema-catalog/musenli-arbor-im/im-send:
+  en: 2869b8da22139254
+  zh: 4d271f07d50dec6c
+/tool-schema-catalog/musenli-arbor-im/im-send-file:
+  en: 0c913e355c12ffbc
+  zh: 912c2cb73ed07780
+/tool-schema-catalog/musenli-arbor-tool-session-control:
+  en: 7817a35226caf9b1
+  zh: 7817a35226caf9b1
+/tool-schema-catalog/musenli-arbor-tool-session-control/session-send-message:
+  en: 095272bc5798d7f3
+  zh: 92edc77bcf20eb2d
+/tool-schema-catalog/musenli-arbor-plugin-manager:
+  en: 3b55ce321729a8a5
+  zh: 3b55ce321729a8a5
+/tool-schema-catalog/musenli-arbor-plugin-manager/plugin-manager:
+  en: bb72425a2feba320
+  zh: 9c0492fdc5529257
+/tool-schema-catalog/musenli-arbor-plugin-market:
+  en: 3181eb3d1d0a66b8
+  zh: 3181eb3d1d0a66b8
+/tool-schema-catalog/musenli-arbor-plugin-market/plugin-market:
+  en: b19b54c0ec2e8887
+  zh: 1e5b3effde9e535a
+/tool-schema-catalog/musenli-arbor-mcp-resources:
+  en: c4c6ef0aa56be64f
+  zh: c4c6ef0aa56be64f
+/tool-schema-catalog/musenli-arbor-mcp-resources/list-mcp-resource-templates:
+  en: 96275ece9d040944
+  zh: 1fa9744642601ece
+/tool-schema-catalog/musenli-arbor-mcp-resources/list-mcp-resources:
+  en: bf4236607199d61e
+  zh: 82f4f749dcabc89f
+/tool-schema-catalog/musenli-arbor-mcp-resources/read-mcp-resource:
+  en: 99837aad79dc29a7
+  zh: 6e199348e02d4442
+/tool-schema-catalog/musenli-arbor-experimental-browser-use-stagehand-native:
+  en: ae42abbc50a36429
+  zh: ae42abbc50a36429
+/tool-schema-catalog/musenli-arbor-experimental-browser-use-stagehand-native/stagehand-act:
+  en: c4b27bf62c534dcc
+  zh: 70c53824ed57ac23
+/tool-schema-catalog/musenli-arbor-experimental-browser-use-stagehand-native/stagehand-extract:
+  en: ec7462ab99848155
+  zh: 632fe0249040708e
+/tool-schema-catalog/musenli-arbor-experimental-browser-use-stagehand-native/stagehand-navigate:
+  en: ef97f063a037a006
+  zh: 27727ccc908e007f
+/tool-schema-catalog/musenli-arbor-experimental-browser-use-stagehand-native/stagehand-observe:
+  en: 2068f1baa0a59e1b
+  zh: 5743c7b33e2c5ccb
+/tool-schema-catalog/musenli-arbor-experimental-browser-use-stagehand-native/stagehand-screenshot:
+  en: 4910ab327694ee97
+  zh: 17e79e4366cb636d
+/tool-schema-catalog/musenli-arbor-experimental-browser-use-stagehand-native/stagehand-tabs:
+  en: 04ba4e9229ed834b
+  zh: d7a816e7c9529000
+/tool-schema-catalog/musenli-arbor-tool-ask-user:
+  en: 08160b763475a433
+  zh: 08160b763475a433
+/tool-schema-catalog/musenli-arbor-tool-ask-user/ask-user-question:
+  en: 9ee60dc38a6b0555
+  zh: 441953056935925b
+/tool-schema-catalog/musenli-arbor-tool-registry-ptc:
+  en: 3f1123e8441e8d5b
+  zh: 3f1123e8441e8d5b
+/tool-schema-catalog/musenli-arbor-tool-registry-ptc/run-code:
+  en: 8e175bcdef902978
+  zh: d7d8b47f8b8a71e8
+/tool-schema-catalog/musenli-arbor-plan-mode:
+  en: 9da711821bdf2db5
+  zh: 9da711821bdf2db5
+/tool-schema-catalog/musenli-arbor-plan-mode/exit-plan-mode:
+  en: 965fce61c410c598
+  zh: 5a45b7856ff54b63
+/tool-schema-catalog/musenli-arbor-tool-bash:
+  en: 4bca802be70eeada
+  zh: 4bca802be70eeada
+/tool-schema-catalog/musenli-arbor-tool-bash/bash:
+  en: 4f6b8e15e7874e8a
+  zh: 694397b99013974e
+/tool-schema-catalog/musenli-arbor-tool-document:
+  en: 4dfe5f98d0cf166f
+  zh: 4dfe5f98d0cf166f
+/tool-schema-catalog/musenli-arbor-tool-document/document-convert:
+  en: 5151990d020481ad
+  zh: 9080944bb0b34dc1
+/tool-schema-catalog/musenli-arbor-tool-document/document-recalculate:
+  en: ef9a10084bff2772
+  zh: 44fca9e64208a120
+/tool-schema-catalog/musenli-arbor-tool-document/document-render:
+  en: 39d885f8caa2258a
+  zh: 05c8ac862e6ff6dc
+/tool-schema-catalog/musenli-arbor-tool-present:
+  en: a53f2b873b8579ee
+  zh: a53f2b873b8579ee
+/tool-schema-catalog/musenli-arbor-tool-present/present:
+  en: b2ddb82db7af83db
+  zh: 81c255647c058219
+/tool-schema-catalog/musenli-arbor-tool-pwsh:
+  en: c260324907b93a75
+  zh: c260324907b93a75
+/tool-schema-catalog/musenli-arbor-tool-pwsh/pwsh:
+  en: 9ecec685732b7471
+  zh: 088e8477b43b91c5
+/tool-schema-catalog/musenli-arbor-tool-cordis:
+  en: 1c82bb47ddde44d1
+  zh: 1c82bb47ddde44d1
+/tool-schema-catalog/musenli-arbor-tool-cordis/cordis-inspect:
+  en: b48b196bc1275520
+  zh: 28a5120035b061c8
+/tool-schema-catalog/musenli-arbor-tool-bash-persistent:
+  en: b20bef3a61f48d99
+  zh: b20bef3a61f48d99
+/tool-schema-catalog/musenli-arbor-tool-bash-persistent/bash:
+  en: 1d0bcd8b9c607053
+  zh: c04176f8e61fdb95
+/tool-schema-catalog/musenli-arbor-tool-pwsh-persistent:
+  en: 46adcb38501d6f83
+  zh: 46adcb38501d6f83
+/tool-schema-catalog/musenli-arbor-tool-pwsh-persistent/pwsh:
+  en: deb06a1a501b2a15
+  zh: 64acf40fab0e8412
+/tool-schema-catalog/musenli-arbor-tool-str-replace-editor:
+  en: da1617ddefddc5f1
+  zh: da1617ddefddc5f1
+/tool-schema-catalog/musenli-arbor-tool-str-replace-editor/str-replace-editor:
+  en: 7902af27431b7414
+  zh: dedeaa62295a8302
+/tool-schema-catalog/musenli-arbor-tool-fs:
+  en: c0fc097803cc4df3
+  zh: c0fc097803cc4df3
+/tool-schema-catalog/musenli-arbor-tool-fs/apply-patch:
+  en: 50b4939c9a1d96ac
+  zh: e733cc1156e2853c
+/tool-schema-catalog/musenli-arbor-tool-fs/edit:
+  en: 5b6a252adde51af6
+  zh: 7aa172a5d8b9cbd2
+/tool-schema-catalog/musenli-arbor-tool-fs/read:
+  en: 94bfc5b03c63baef
+  zh: 339338a0e74696c3
+/tool-schema-catalog/musenli-arbor-tool-fs/read-image:
+  en: f6f7a1140066ce04
+  zh: d528e01a0939795a
+/tool-schema-catalog/musenli-arbor-tool-fs/write:
+  en: a647c0d579d1b991
+  zh: 4e8c152e73c68239
+/tool-schema-catalog/musenli-arbor-tool-fs-search:
+  en: 9ea1313ab73aa8bd
+  zh: 9ea1313ab73aa8bd
+/tool-schema-catalog/musenli-arbor-tool-fs-search/glob:
+  en: 3ba734ba7852cdd5
+  zh: c6ce31ff2c195520
+/tool-schema-catalog/musenli-arbor-tool-fs-search/grep:
+  en: 0ddba2026d79a4ff
+  zh: b8b8fd2ddc441946
+/tool-schema-catalog/musenli-arbor-exec-host-policy:
+  en: 7d25c550534cfed7
+  zh: 7d25c550534cfed7
+/tool-schema-catalog/musenli-arbor-exec-host-policy/change-host:
+  en: 84fb595407efaf18
+  zh: 207065a13639f4e4
+/tool-schema-catalog/musenli-arbor-exec-host-policy/list-host:
+  en: 09d0e3da6a55ff04
+  zh: 2a6b4e3930f63143
+/tool-schema-catalog/musenli-arbor-tool-terminal:
+  en: 165bcf1124de5d70
+  zh: 165bcf1124de5d70
+/tool-schema-catalog/musenli-arbor-tool-terminal/terminal-close:
+  en: 4da73ab1c95aadc6
+  zh: 998471bc4f5af00a
+/tool-schema-catalog/musenli-arbor-tool-terminal/terminal-list:
+  en: 4cde2b1d38f93e04
+  zh: 2c93f43d54ec9da2
+/tool-schema-catalog/musenli-arbor-tool-terminal/terminal-open:
+  en: 7051c20587ae426d
+  zh: 39a6aad70d643fbc
+/tool-schema-catalog/musenli-arbor-tool-terminal/terminal-read:
+  en: 833b47cca9b00b9d
+  zh: 24b3db5b48f0446a
+/tool-schema-catalog/musenli-arbor-tool-terminal/terminal-send:
+  en: 60a8805611533884
+  zh: 50e4ac6e7f7b9b0a
+/tool-schema-catalog/musenli-arbor-tool-terminal/terminal-signal:
+  en: 2a55ca4e3b38ba8a
+  zh: cb2d728f0547211d
+/tool-schema-catalog/musenli-arbor-terminal-panel:
+  en: f1d8cd60ac197e60
+  zh: f1d8cd60ac197e60
+/tool-schema-catalog/musenli-arbor-terminal-panel/user-terminal-list:
+  en: 940d94871c24c4c2
+  zh: cfc8564ca79d79be
+/tool-schema-catalog/musenli-arbor-terminal-panel/user-terminal-read:
+  en: b9986b0fa6657d2d
+  zh: a89c06bc349a52e6
+/tool-schema-catalog/musenli-arbor-tool-goal:
+  en: 10dfa61c6a0a5f2a
+  zh: 10dfa61c6a0a5f2a
+/tool-schema-catalog/musenli-arbor-tool-goal/create-goal:
+  en: 9ae877cdf8a641a3
+  zh: f83c3c09e80e4190
+/tool-schema-catalog/musenli-arbor-tool-goal/get-goal:
+  en: 0b517f13dfde11fe
+  zh: b7ee7482e8ecde56
+/tool-schema-catalog/musenli-arbor-tool-goal/update-goal:
+  en: d887ac90b451a69b
+  zh: 9ca6f05c93652778
+/tool-schema-catalog/musenli-arbor-tool-schedule:
+  en: 6ace185b88f8a247
+  zh: 6ace185b88f8a247
+/tool-schema-catalog/musenli-arbor-tool-schedule/schedule-create:
+  en: 7237e492f01fb8fb
+  zh: 2fd2bea81919baf6
+/tool-schema-catalog/musenli-arbor-tool-schedule/schedule-edit:
+  en: 08db239b9e1c3e8f
+  zh: c3860a8f20a01965
+/tool-schema-catalog/musenli-arbor-tool-schedule/schedule-list:
+  en: e2c657d431fd02a8
+  zh: 7651bf05938eff69
+/tool-schema-catalog/musenli-arbor-tool-schedule/schedule-view:
+  en: aef53392f786caaf
+  zh: 27535a76e8ca4403
+/tool-schema-catalog/musenli-arbor-tool-lsp:
+  en: f287894032f4da5f
+  zh: f287894032f4da5f
+/tool-schema-catalog/musenli-arbor-tool-lsp/lsp:
+  en: e65293791cdda30d
+  zh: f438e8468709d7bf
+/tool-schema-catalog/musenli-arbor-tool-skill:
+  en: 67360e78f4275c96
+  zh: 67360e78f4275c96
+/tool-schema-catalog/musenli-arbor-tool-skill/skill:
+  en: 27ea5360f6a92e63
+  zh: 43df3bf4f402e847
+/tool-schema-catalog/musenli-arbor-tool-session-list:
+  en: ff878d296b10c303
+  zh: ff878d296b10c303
+/tool-schema-catalog/musenli-arbor-tool-session-list/list-session:
+  en: 8a04c79a2d8ef256
+  zh: 06e93b69aa95c6e9
+/tool-schema-catalog/musenli-arbor-tool-session-list/list-workspace:
+  en: 02c36bcfff0e7575
+  zh: 04b80daeba5025e2
+/tool-schema-catalog/musenli-arbor-tool-session-query:
+  en: 34c1591486e38333
+  zh: 34c1591486e38333
+/tool-schema-catalog/musenli-arbor-tool-session-query/session-event-read:
+  en: 285bab0bd6b50949
+  zh: 9c839e05237a7226
+/tool-schema-catalog/musenli-arbor-tool-session-query/session-event-search:
+  en: 5cd9f05b83f5797e
+  zh: dc6880566b0c5138
+/tool-schema-catalog/musenli-arbor-tool-session-query/session-event-trace:
+  en: de64e837459d7313
+  zh: 60bfcb3691ab862c
+/tool-schema-catalog/musenli-arbor-tool-session-query/session-search:
+  en: c7bc2ee2892bf0e9
+  zh: 1cd6a5d6f7494ca1
+/tool-schema-catalog/musenli-arbor-tool-session-query/session-trace:
+  en: 86a1a7b86a491a0d
+  zh: d244aad22b01996b
+/tool-schema-catalog/musenli-arbor-experimental-tool-subagent-oar:
+  en: 9fc45cfb0301c864
+  zh: 9fc45cfb0301c864
+/tool-schema-catalog/musenli-arbor-experimental-tool-subagent-oar/subagent-oar:
+  en: 0d56ca1e989ff22f
+  zh: 90cb92aa36a8d65a
+/tool-schema-catalog/musenli-arbor-tool-subagent:
+  en: db4558c23f0a9f31
+  zh: db4558c23f0a9f31
+/tool-schema-catalog/musenli-arbor-tool-subagent/list-subagent-models:
+  en: 1fa8a23ffccd029f
+  zh: 5d1b9d618976d580
+/tool-schema-catalog/musenli-arbor-tool-subagent/subagent:
+  en: 9e1ea5a2f8c76652
+  zh: 19b9a6a32b0c150c
+/tool-schema-catalog/musenli-arbor-tool-subagent-control:
+  en: 76b8acd472fe6a1b
+  zh: 76b8acd472fe6a1b
+/tool-schema-catalog/musenli-arbor-tool-subagent-control/interrupt-agent:
+  en: a622b15cc2598d51
+  zh: ece4b2af6a11c49c
+/tool-schema-catalog/musenli-arbor-tool-subagent-control/list-agents:
+  en: c2a47635c43913a4
+  zh: 39880ac5f8dbf032
+/tool-schema-catalog/musenli-arbor-tool-subagent-control/send-message:
+  en: b53326fedeab850d
+  zh: ecb75b6ce31da009
+/tool-schema-catalog/musenli-arbor-tool-subagent-control/wait-agent:
+  en: 45a908b209b4318a
+  zh: de3fbc89a4dc574c
+/tool-schema-catalog/musenli-arbor-tool-jobs:
+  en: fb19e9c824204bc0
+  zh: fb19e9c824204bc0
+/tool-schema-catalog/musenli-arbor-tool-jobs/job-kill:
+  en: 14294cc1988ae768
+  zh: 80a9152bdc02723f
+/tool-schema-catalog/musenli-arbor-tool-jobs/job-list:
+  en: 0c37fb1fed979d72
+  zh: 5ea9d07f5a4a8a6c
+/tool-schema-catalog/musenli-arbor-tool-jobs/job-output:
+  en: ee8a316b5d33e73e
+  zh: 4d1165a4ec9e8cf7
+/tool-schema-catalog/musenli-arbor-tool-agent-team:
+  en: a5c5a52b0b3bced4
+  zh: a5c5a52b0b3bced4
+/tool-schema-catalog/musenli-arbor-tool-agent-team/team-task-create:
+  en: ac9ed819b705b4b8
+  zh: 306477d2d457369a
+/tool-schema-catalog/musenli-arbor-tool-agent-team/team-task-get:
+  en: bca1abf330638c19
+  zh: 903bfa977f75c046
+/tool-schema-catalog/musenli-arbor-tool-agent-team/team-task-list:
+  en: 8001eda7e9ff6a25
+  zh: 2414761029f21404
+/tool-schema-catalog/musenli-arbor-tool-agent-team/team-task-update:
+  en: 39a4d50063723a8b
+  zh: 59767dc6a3e94309
+/tool-schema-catalog/musenli-arbor-tool-todo:
+  en: a42f84cab7173045
+  zh: a42f84cab7173045
+/tool-schema-catalog/musenli-arbor-tool-todo/todo-write:
+  en: 13594a6ae3f2773e
+  zh: 1255021aca59ca34
+/tool-schema-catalog/musenli-arbor-experimental-tool-worktree:
+  en: 5ad30dc75f46970a
+  zh: 5ad30dc75f46970a
+/tool-schema-catalog/musenli-arbor-experimental-tool-worktree/enter-worktree:
+  en: fb9a393b6fe3523f
+  zh: 02de205e99537ef2
+/tool-schema-catalog/musenli-arbor-experimental-tool-worktree/exit-worktree:
+  en: 87181d44ec2202f3
+  zh: bf95935a1bcace89
+/tool-schema-catalog/musenli-arbor-tool-workspace-dependencies:
+  en: c9ffbf05049b7a80
+  zh: c9ffbf05049b7a80
+/tool-schema-catalog/musenli-arbor-tool-workspace-dependencies/load-workspace-dependencies:
+  en: 3a72aefb9d101f4d
+  zh: 1bb808b713326fde
+/tool-schema-catalog/musenli-arbor-tool-web:
+  en: 189f9db1968e13b9
+  zh: 189f9db1968e13b9
+/tool-schema-catalog/musenli-arbor-tool-web/web-fetch:
+  en: 8673f203aea9bdf2
+  zh: 4e17783ffdf34c83
+/tool-schema-catalog/musenli-arbor-tool-web/web-search:
+  en: cc1ad38bf0006710
+  zh: 324eacb827a09e93

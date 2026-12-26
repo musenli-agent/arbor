@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-11-20-workspace-directory-links-outside-root.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-11-20-workspace-directory-links-outside-root.md
+/agent-note-list-and-watch-directories-through-links-that-leave-the-workspace-root:
+  en: 55e6789772df4a9a
+  zh: e921bdad6d02e123
+/agent-note-list-and-watch-directories-through-links-that-leave-the-workspace-root/problem:
+  en: 18199993b2a59f87
+  zh: 080d9c56c56267ed
+/agent-note-list-and-watch-directories-through-links-that-leave-the-workspace-root/decision:
+  en: 75d89d804a4555bd
+  zh: 00a9825b012f7304
+/agent-note-list-and-watch-directories-through-links-that-leave-the-workspace-root/alternatives-considered:
+  en: 3b38a1af8d54b2fb
+  zh: bea84fedb72fe6f7
+/agent-note-list-and-watch-directories-through-links-that-leave-the-workspace-root/consequences:
+  en: d69bb911e84ca427
+  zh: e255d20ccba1d062

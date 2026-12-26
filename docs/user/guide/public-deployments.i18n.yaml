@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for public-deployments.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/public-deployments.md
+/publish-the-web-ui-behind-a-reverse-proxy:
+  en: f1e023d8ee185d04
+  zh: aac0538637d8575b
+/publish-the-web-ui-behind-a-reverse-proxy/what-public-url-advertises:
+  en: a34f15f40dd87e61
+  zh: 41ebfb5e56becda9
+/publish-the-web-ui-behind-a-reverse-proxy/what-the-proxy-must-do:
+  en: 2f93051763125365
+  zh: 1dd699cb84ecf034
+/publish-the-web-ui-behind-a-reverse-proxy/trust-the-authority-browsers-use:
+  en: 08e5a6cc45918876
+  zh: d59178e10e915748
+/publish-the-web-ui-behind-a-reverse-proxy/secure-the-external-leg:
+  en: 657493b9e2715b07
+  zh: f915a2ea30fd4f18

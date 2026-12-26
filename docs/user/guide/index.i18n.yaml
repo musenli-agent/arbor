@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for index.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/index.md
+/use-the-web-ui:
+  en: c17868950dcecd9c
+  zh: 3f1e5219a33deffb
+/use-the-web-ui/configure-a-model:
+  en: 05ab77a1b8299a60
+  zh: de0c63faf687f278
+/use-the-web-ui/choose-a-workspace:
+  en: 42a3409c30ea3dc1
+  zh: 6a471dbe14f16145
+/use-the-web-ui/edit-a-workspace-s-folders:
+  en: 783af96fa1260084
+  zh: 963ba32099ce2130
+/use-the-web-ui/run-a-task:
+  en: e1cb5a05bf6e109d
+  zh: 8b181b0fecbc0517
+/use-the-web-ui/continue:
+  en: b0ecbea6778b5be8
+  zh: 2d318b938d9fe416

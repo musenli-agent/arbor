@@ -1,0 +1,119 @@
+{
+  "name": "@musenli/arbor-schedule",
+  "description": "Host-wide durable reminders with shared management and delivery to existing or new Sessions",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/schedule/schedule"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client.d.ts",
+      "default": "./lib/types/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    }
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-api-session-controller": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-persistence": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-error": "workspace:*",
+    "@musenli/arbor-storage-domain": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-typert-protocol": "workspace:*",
+    "@musenli/arbor-util-time": "workspace:*",
+    "@musenli/arbor-workspace": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~",
+    "@js-temporal/polyfill": "0.5.1",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@musenli/arbor-agent-default-model": "workspace:*",
+    "@musenli/arbor-api-gateway": "workspace:*",
+    "@musenli/arbor-api-remote-access": "workspace:*",
+    "@musenli/arbor-attachment-local": "workspace:*",
+    "@musenli/arbor-client-connection": "workspace:*",
+    "@musenli/arbor-client-file-upload": "workspace:*",
+    "@musenli/arbor-commands": "workspace:*",
+    "@musenli/arbor-credentials-local": "workspace:*",
+    "@musenli/arbor-fs-local": "workspace:*",
+    "@musenli/arbor-session-query-sqlite": "workspace:*",
+    "@musenli/arbor-typert-registry": "workspace:*",
+    "@musenli/arbor-app-boot": "workspace:*",
+    "@musenli/arbor-loader-smoke": "workspace:*",
+    "@musenli/arbor-llm-replay": "workspace:*",
+    "@musenli/arbor-session-snapshot": "workspace:*",
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-api-session-controller": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-persistence": "workspace:*",
+    "@musenli/arbor-session-persistence-jsonl": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-error": "workspace:*",
+    "@musenli/arbor-session-title": "workspace:*",
+    "@musenli/arbor-storage": "workspace:*",
+    "@musenli/arbor-storage-domain": "workspace:*",
+    "@musenli/arbor-storage-json": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-typert-protocol": "workspace:*",
+    "@musenli/arbor-util-time": "workspace:*",
+    "@musenli/arbor-workspace": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-goal": "workspace:*",
+    "@musenli/arbor-goal-round-driver": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*"
+  }
+}

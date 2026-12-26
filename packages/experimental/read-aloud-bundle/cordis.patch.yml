@@ -1,0 +1,11 @@
+- insert:
+    - id: text-to-speech
+      name: '@musenli/arbor-text-to-speech'
+      config:
+        defaultProvider: deepseek-tts
+    - id: text-to-speech-deepseek
+      name: '@musenli/arbor-text-to-speech-deepseek'
+    - id: read-aloud
+      name: '@musenli/arbor-read-aloud'
+    - id: ui-read-aloud
+      name: '@musenli/arbor-client-ui-read-aloud'

@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/document/office-kit/README.md
+/:
+  en: 3aa02c9e17e94752
+  zh: 1157a4f1863e19de
+/musenli-arbor-office-kit:
+  en: 585c23095cfff953
+  zh: 36c24b6ab2987ed9
+/musenli-arbor-office-kit/summary:
+  en: 48ed53fb21d0e85c
+  zh: a23906e60ae09ae3
+/musenli-arbor-office-kit/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: a134331a31395608
+/musenli-arbor-office-kit/use-this-package:
+  en: 95a9ef0d4cd7e0b4
+  zh: be820c5a16a4e162
+/musenli-arbor-office-kit/understand-the-implementation:
+  en: 23d8781f29fbdb4c
+  zh: d0593c3c6d1d3a79
+/musenli-arbor-office-kit/further-exploration:
+  en: 589d2eab3f3f13e4
+  zh: e6c29978216c3c1b
+/musenli-arbor-office-kit/model-experience:
+  en: aedce36bfaad4aa7
+  zh: 7e84c9f0c9061689
+/musenli-arbor-office-kit/model-experience/kv-cache-effect:
+  en: cd1110fd1b70aaa0
+  zh: 623d77245348d129
+/musenli-arbor-office-kit/known-limitations-and-deferred-work:
+  en: ba0028d1f9ff5894
+  zh: 575e1eb1fe023346
+/musenli-arbor-office-kit/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

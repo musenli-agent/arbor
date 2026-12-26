@@ -1,0 +1,143 @@
+{
+  "name": "@musenli/arbor-client-ui-sidechat",
+  "version": "0.4.0-alpha.1",
+  "description": "Branch the conversation at its current point into a side conversation that opens in the right Sidebar",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/client-ui-sidechat"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "arbor": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@musenli/arbor-api-remote-access",
+        "@musenli/arbor-api-remotes",
+        "@musenli/arbor-api-session-controller",
+        "@musenli/arbor-api-workspace-controller",
+        "@musenli/arbor-client-locale",
+        "@musenli/arbor-client-resources",
+        "@musenli/arbor-client-shortcuts",
+        "@musenli/arbor-client-ui-commands",
+        "@musenli/arbor-client-ui-chat",
+        "@musenli/arbor-client-ui-context-menu",
+        "@musenli/arbor-client-ui-conversation",
+        "@musenli/arbor-client-ui-primitives",
+        "@musenli/arbor-client-ui-renderer",
+        "@musenli/arbor-client-ui-session-panel",
+        "@musenli/arbor-client-ui-session-status",
+        "@musenli/arbor-client-ui-sidebar-right",
+        "@musenli/arbor-client-ui-workspace"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-query": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-typert-protocol": "workspace:*",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-default-model": "workspace:*",
+    "@musenli/arbor-agent-preset-registry": "workspace:*",
+    "@musenli/arbor-api-remote-access": "workspace:*",
+    "@musenli/arbor-api-remotes": "workspace:*",
+    "@musenli/arbor-api-session-controller": "workspace:*",
+    "@musenli/arbor-api-workspace-controller": "workspace:*",
+    "@musenli/arbor-client-locale": "workspace:*",
+    "@musenli/arbor-client-resources": "workspace:*",
+    "@musenli/arbor-client-shortcuts": "workspace:*",
+    "@musenli/arbor-client-store": "workspace:*",
+    "@musenli/arbor-client-test-runtime": "workspace:*",
+    "@musenli/arbor-client-ui-chat": "workspace:*",
+    "@musenli/arbor-client-ui-commands": "workspace:*",
+    "@musenli/arbor-client-ui-context-menu": "workspace:*",
+    "@musenli/arbor-client-ui-conversation": "workspace:*",
+    "@musenli/arbor-client-ui-primitives": "workspace:*",
+    "@musenli/arbor-client-ui-renderer": "workspace:*",
+    "@musenli/arbor-client-ui-session-panel": "workspace:*",
+    "@musenli/arbor-client-ui-session-status": "workspace:*",
+    "@musenli/arbor-client-ui-sidebar-right": "workspace:*",
+    "@musenli/arbor-client-ui-slots": "workspace:*",
+    "@musenli/arbor-client-ui-workspace": "workspace:*",
+    "@musenli/arbor-goal": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-message-quotes": "workspace:*",
+    "@musenli/arbor-plan-mode": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*",
+    "@musenli/arbor-session-persistence-jsonl": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-session-query": "workspace:*",
+    "@musenli/arbor-session-title": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-tool-todo": "workspace:*",
+    "@musenli/arbor-workspace": "workspace:*",
+    "@testing-library/react": "^16.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts"
+}

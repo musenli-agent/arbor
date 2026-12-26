@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.2/forge-viewer-list-rows/guide.md
+/:
+  en: 91fe2557764d542b
+  zh: df56ac645185f7ad
+/forge-viewer-list-rows-no-longer-carry-closing-issues:
+  en: be5915267c54c777
+  zh: eee5b57af736b6d7
+/forge-viewer-list-rows-no-longer-carry-closing-issues/change:
+  en: e7a2a86bcd12386d
+  zh: 8c70e006d5e06497
+/forge-viewer-list-rows-no-longer-carry-closing-issues/migration:
+  en: f7e099958709e74e
+  zh: faaf41046a4e9b42

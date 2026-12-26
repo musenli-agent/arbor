@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.2/windows-cua-identities/guide.md
+/:
+  en: dbeae70819119d1e
+  zh: c139f7a382e92ba2
+/windows-application-permissions:
+  en: aa263a441682bae4
+  zh: 6e374abfbddcbef0
+/windows-application-permissions/change:
+  en: e609426086b32ed7
+  zh: abc82e5da36bf46e
+/windows-application-permissions/migration:
+  en: aa7c917eb323de7f
+  zh: 577c628adcf20180

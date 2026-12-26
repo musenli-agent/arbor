@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for webhook.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/webhook.md
+/webhook-runtime:
+  en: 730cc04ba781b2ea
+  zh: 4b595347c3d526be
+/webhook-runtime/shared-values:
+  en: 00ec8729ed2c5d53
+  zh: 07716d5fdeb2fe03
+/webhook-runtime/fire-and-forget-dispatch:
+  en: 0e62c74b195d1c74
+  zh: d458f2b210daf6ac
+/webhook-runtime/session-creation:
+  en: c5b7078b4cb426c9
+  zh: c25218a30d7c74d9
+/webhook-runtime/github-adapter:
+  en: 9ad480f0b8c37f6c
+  zh: 07bf6e5fb0c40d42

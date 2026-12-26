@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-12-13-reviewed-archive-deletions.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-12-13-reviewed-archive-deletions.md
+/agent-note-apply-the-deletion-rule-to-archived-notes:
+  en: e9b43bd452da3fec
+  zh: 62f7f98e7c4f68d6
+/agent-note-apply-the-deletion-rule-to-archived-notes/problem:
+  en: cdedc7092b0c8974
+  zh: ccdaed7108dd8572
+/agent-note-apply-the-deletion-rule-to-archived-notes/decision:
+  en: d76ffd5a7a228a5b
+  zh: a6c8185c8df1fbdf
+/agent-note-apply-the-deletion-rule-to-archived-notes/alternatives-considered:
+  en: 8b62bc7a728f621c
+  zh: 9093250dd4ad9c4c
+/agent-note-apply-the-deletion-rule-to-archived-notes/consequences:
+  en: 70cf4e804b4ae401
+  zh: 488ed647e09b5384

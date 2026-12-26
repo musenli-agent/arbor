@@ -1,0 +1,56 @@
+{
+  "name": "@musenli/arbor-experimental-webworker-packer",
+  "description": "Build-time packer for the browser runtime's base VFS image and ordered data-overlay archives",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/webworker-packer"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "bin": {
+    "arbor-pack-vfs-image": "./bin.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/bin.js",
+    "bin.js",
+    "lib/repository-*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-app-boot": "workspace:*",
+    "@musenli/arbor-experimental-webworker-runtime": "workspace:*",
+    "@musenli/arbor-official-bundles": "workspace:*",
+    "@musenli/arbor-session-format": "workspace:*",
+    "@musenli/arbor-session-format-catalog": "workspace:*",
+    "@musenli/arbor-session-format-v3-to-v4": "workspace:*",
+    "picomatch": "^4.0.7"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-client-modules": "workspace:*",
+    "@types/picomatch": "^4.0.3"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  }
+}

@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-rc.2/shell-fs-tool-error-codes/guide.md
+/:
+  en: 4acb940add80fb71
+  zh: 33b2d046478b2cf3
+/shell-and-read-image-failures-use-consolidated-error-codes:
+  en: 1ba34ff1e3b67829
+  zh: f28e0c05a8c46a40
+/shell-and-read-image-failures-use-consolidated-error-codes/change:
+  en: e839393f04a13f9b
+  zh: 3cbbdd03703ec7e3
+/shell-and-read-image-failures-use-consolidated-error-codes/migration:
+  en: 24d3f8972933bbe6
+  zh: f03379efdb5809b2

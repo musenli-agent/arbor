@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-07-24-session-deletion.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/architecture/2026-07-24-session-deletion.md
+/agent-note-deleting-stored-sessions-independently-of-workspace-removal:
+  en: 8350bf57d5c91187
+  zh: fdd8c6e1ff6fc951
+/agent-note-deleting-stored-sessions-independently-of-workspace-removal/problem:
+  en: 70320b47f0360dbc
+  zh: 50302a03bedefc58
+/agent-note-deleting-stored-sessions-independently-of-workspace-removal/proposal:
+  en: 38f44db85bd82b89
+  zh: 77c6f08ddd487afb
+/agent-note-deleting-stored-sessions-independently-of-workspace-removal/alternatives-considered:
+  en: bc34314b15bedb51
+  zh: de62190ece386e84
+/agent-note-deleting-stored-sessions-independently-of-workspace-removal/acceptance-criteria:
+  en: 7ce444ca076d182d
+  zh: 21272f512d027f9c
+/agent-note-deleting-stored-sessions-independently-of-workspace-removal/risks:
+  en: 4f94a84de00a3e62
+  zh: b4633febce8a9346

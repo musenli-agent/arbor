@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-primitives/README.md
+/:
+  en: eee4263477fa435c
+  zh: 051c6a48025c1b23
+/musenli-arbor-client-ui-primitives:
+  en: b5168298edbb175f
+  zh: 12142a9ecf3cd840
+/musenli-arbor-client-ui-primitives/summary:
+  en: 385dd84b42b8db76
+  zh: e4973fa287de4693
+/musenli-arbor-client-ui-primitives/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-primitives/use-this-package:
+  en: c154fa826b13f194
+  zh: 66146b5626016cc8
+/musenli-arbor-client-ui-primitives/use-this-package/component-catalog:
+  en: 3b9ec582cb2ea780
+  zh: 50366cdf248d8554
+/musenli-arbor-client-ui-primitives/use-this-package/controls-and-icons:
+  en: 4772d8c46533c91a
+  zh: 8e9ccee088b681f6
+/musenli-arbor-client-ui-primitives/use-this-package/rendering-agent-output:
+  en: 77f3c156da1b4448
+  zh: e332ba28f986419d
+/musenli-arbor-client-ui-primitives/use-this-package/localizing-copy:
+  en: feafe4919db13609
+  zh: 5216b661f4f84220
+/musenli-arbor-client-ui-primitives/understand-the-implementation:
+  en: e06467ddbe2275eb
+  zh: 9110b9b975e2243c
+/musenli-arbor-client-ui-primitives/understand-the-implementation/source-map:
+  en: 415043338fe88461
+  zh: 6d7c2a3c53a4575d
+/musenli-arbor-client-ui-primitives/understand-the-implementation/input-modality:
+  en: adb4f7372207ca48
+  zh: 83bdca3dbb19ac1e
+/musenli-arbor-client-ui-primitives/understand-the-implementation/streaming-markdown:
+  en: 8bbfa14c27f3bfd7
+  zh: 88f7548ac3a114e1
+/musenli-arbor-client-ui-primitives/understand-the-implementation/geometry-and-overflow:
+  en: 45f4cd1ef96bb6d2
+  zh: f264d25b780ad1dc
+/musenli-arbor-client-ui-primitives/further-exploration:
+  en: 1c9cbb5c885f1cb3
+  zh: 57e39b33fc392c69
+/musenli-arbor-client-ui-primitives/model-experience:
+  en: 3120df665299c634
+  zh: 1d9f365d091d0d2a
+/musenli-arbor-client-ui-primitives/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/musenli-arbor-client-ui-primitives/known-limitations-and-deferred-work:
+  en: 691de6ea0d572732
+  zh: 3670de5ac435d652
+/musenli-arbor-client-ui-primitives/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

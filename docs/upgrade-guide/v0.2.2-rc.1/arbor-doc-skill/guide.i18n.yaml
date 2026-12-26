@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-rc.1/arbor-doc-skill/guide.md
+/:
+  en: 3adf33a7208109c4
+  zh: daafeedee04689b0
+/arbor-doc-replaces-the-creator-mode-skills:
+  en: 9d7bd913e7c9e999
+  zh: 47d5a8de299d0298
+/arbor-doc-replaces-the-creator-mode-skills/change:
+  en: 1e2e358d373525e9
+  zh: 2063379bad7d8141
+/arbor-doc-replaces-the-creator-mode-skills/migration:
+  en: f9dbb2d4c235ab36
+  zh: e69868925f9d7f2d

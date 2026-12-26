@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.2/sqlite-event-rows/guide.md
+/:
+  en: 3aa0fa07aefa2733
+  zh: 5a7ac6f29169503d
+/sqlite-session-store-with-one-row-per-event:
+  en: 65f3bdab3035a5aa
+  zh: a1d71b8cfe227063
+/sqlite-session-store-with-one-row-per-event/change:
+  en: 4fb1b4de727cbe84
+  zh: 26e5a6a9835e74a6
+/sqlite-session-store-with-one-row-per-event/migration:
+  en: 3720ffda4675da7d
+  zh: 7a1998f836caa54e

@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for deepseek-llm-api-wire-extensions.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/deepseek-llm-api-wire-extensions.md
+/official-deepseek-llm-api-wire-extensions:
+  en: 98e0b207a01335a0
+  zh: 7c386bf224f93874
+/official-deepseek-llm-api-wire-extensions/wire-namespaces-and-versioning:
+  en: a220ec00c8d6b891
+  zh: 011cae6e4a0f82da
+/official-deepseek-llm-api-wire-extensions/request-headers:
+  en: 5644bb198f629597
+  zh: d3b2ed10e803db68
+/official-deepseek-llm-api-wire-extensions/body-extension-transaction:
+  en: 67ccc30c0a4a2c2f
+  zh: 905b4463067a2cd2
+/official-deepseek-llm-api-wire-extensions/dsh-plugin-packages:
+  en: 32569c81e9727619
+  zh: 375a6a356a2778bc
+/official-deepseek-llm-api-wire-extensions/dsh-session-log:
+  en: 386aa4037f820cd3
+  zh: 42a7644c5985b6cb
+/official-deepseek-llm-api-wire-extensions/dsh-session-log/host-environment:
+  en: 6600560840ecc80c
+  zh: f4a721d7c14e4920
+/official-deepseek-llm-api-wire-extensions/dsh-session-log/wire-session-header:
+  en: 0e095d179c12b742
+  zh: 0f3a9de5e21b1f6c
+/official-deepseek-llm-api-wire-extensions/dsh-session-log/canonical-event-envelopes:
+  en: 008a21df5e314154
+  zh: 8855710a37542ec5
+/official-deepseek-llm-api-wire-extensions/dsh-session-log/acceptance-watermark-and-at-least-once-delivery:
+  en: 4d84cb1e61f9cf58
+  zh: 8a63ce3069e2f0b3
+/official-deepseek-llm-api-wire-extensions/exposure-and-receiver-requirements:
+  en: bac8cefd6168b8f7
+  zh: 1e477342a4968854

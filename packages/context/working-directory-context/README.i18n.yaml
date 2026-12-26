@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/context/working-directory-context/README.md
+/:
+  en: 98a05463a5a22ae7
+  zh: 3c409bb1eb86f00d
+/musenli-arbor-working-directory-context:
+  en: 337c97f9b47fbb08
+  zh: 0a19ab30291bbb48
+/musenli-arbor-working-directory-context/summary:
+  en: 2fe3fbc18720f0e2
+  zh: 8e1446761a9ec1cb
+/musenli-arbor-working-directory-context/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-working-directory-context/use-this-package:
+  en: a16fdd1920960729
+  zh: 46c48acf82bbf31a
+/musenli-arbor-working-directory-context/understand-the-implementation:
+  en: 2d21fa2aad5a729d
+  zh: cfbfada0eb647435
+/musenli-arbor-working-directory-context/understand-the-implementation/design-concept:
+  en: 3a68bc6cc8646b85
+  zh: 3104d70acd2785e6
+/musenli-arbor-working-directory-context/understand-the-implementation/source-map:
+  en: 0e80455d9b370d85
+  zh: 9b1762273df3da2a
+/musenli-arbor-working-directory-context/further-exploration:
+  en: 0cbf517136ae933c
+  zh: 1ba19781317dfdfd
+/musenli-arbor-working-directory-context/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-working-directory-context/model-experience/working-directory-context:
+  en: 6fcebaf8006123ef
+  zh: 950162891001da33
+/musenli-arbor-working-directory-context/model-experience/working-directory-context/what-the-model-sees:
+  en: 3feb6dc578c8fa57
+  zh: 4f0935ff5c397708
+/musenli-arbor-working-directory-context/model-experience/working-directory-context/what-the-model-sees/runtime-context-line:
+  en: 61127803bec1af59
+  zh: 8c1b432ddf7d20b5
+/musenli-arbor-working-directory-context/model-experience/working-directory-context/token-effect:
+  en: 84f98f7f63da9cdf
+  zh: 2807752e607903e9
+/musenli-arbor-working-directory-context/model-experience/working-directory-context/kv-cache-effect:
+  en: a0118aa9c3a65b38
+  zh: 127d3a1a7f75ca12
+/musenli-arbor-working-directory-context/known-limitations-and-deferred-work:
+  en: 84f3cceb1e6d4435
+  zh: 388cefd39d95c15a
+/musenli-arbor-working-directory-context/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

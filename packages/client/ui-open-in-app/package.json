@@ -1,0 +1,98 @@
+{
+  "name": "@musenli/arbor-client-ui-open-in-app",
+  "description": "Session application submenus and native opening controls for directories and previewed files",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/client/ui-open-in-app"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "arbor": {
+    "client": {
+      "inject": [
+        "@musenli/arbor-api-gateway",
+        "@musenli/arbor-api-remotes",
+        "@musenli/arbor-api-session-controller",
+        "@musenli/arbor-client-locale",
+        "@musenli/arbor-client-shortcuts",
+        "@musenli/arbor-client-ui-conversation",
+        "@musenli/arbor-client-ui-layout",
+        "@musenli/arbor-client-ui-renderer",
+        "@musenli/arbor-client-ui-session",
+        "@musenli/arbor-client-ui-sidebar-documentpreview",
+        "@musenli/arbor-client-ui-context-menu",
+        "@musenli/arbor-client-ui-sidebar-right",
+        "@musenli/arbor-api-workspace-files",
+        "@musenli/arbor-client-ui-workspace"
+      ],
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-api-gateway": "workspace:*",
+    "@musenli/arbor-api-remotes": "workspace:*",
+    "@musenli/arbor-api-session-controller": "workspace:*",
+    "@musenli/arbor-client-locale": "workspace:*",
+    "@musenli/arbor-client-store": "workspace:*",
+    "@musenli/arbor-client-test-runtime": "workspace:*",
+    "@musenli/arbor-client-ui-conversation": "workspace:*",
+    "@musenli/arbor-client-ui-layout": "workspace:*",
+    "@musenli/arbor-client-ui-primitives": "workspace:*",
+    "@musenli/arbor-client-ui-renderer": "workspace:*",
+    "@musenli/arbor-client-ui-session": "workspace:*",
+    "@musenli/arbor-client-ui-sidebar-documentpreview": "workspace:*",
+    "@musenli/arbor-client-ui-sidebar-files": "workspace:*",
+    "@musenli/arbor-client-ui-slots": "workspace:*",
+    "@musenli/arbor-host-open-in-app": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "react": "^19.3.1",
+    "@musenli/arbor-client-ui-deliverables": "workspace:*",
+    "@musenli/arbor-native-command": "workspace:*",
+    "@musenli/arbor-client-shortcuts": "workspace:*",
+    "@musenli/arbor-client-ui-context-menu": "workspace:*",
+    "@musenli/arbor-client-ui-file-actions": "workspace:*",
+    "@musenli/arbor-util-workspace-path": "workspace:*",
+    "@musenli/arbor-client-ui-sidebar-right": "workspace:*",
+    "@musenli/arbor-api-workspace-files": "workspace:*",
+    "@musenli/arbor-client-ui-sidebar-browser": "workspace:*",
+    "@musenli/arbor-client-ui-workspace": "workspace:*"
+  }
+}

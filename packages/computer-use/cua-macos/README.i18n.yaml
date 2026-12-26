@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/computer-use/cua-macos/README.md
+/:
+  en: a1503331d3f35516
+  zh: fcb8e5220ff732e1
+/musenli-arbor-cua-macos:
+  en: 63f252d709f84bdb
+  zh: ab12b5869cb2b6af
+/musenli-arbor-cua-macos/summary:
+  en: b2d9845c08a5b19f
+  zh: ff98b730d48afa0c
+/musenli-arbor-cua-macos/table-of-contents:
+  en: 79dbfc1cde5bdecc
+  zh: 138a985ea833a05f
+/musenli-arbor-cua-macos/use-this-package:
+  en: 34bf65312c48f362
+  zh: 74629e92cf08eee4
+/musenli-arbor-cua-macos/use-this-package/connect-an-external-execution-environment:
+  en: 40a435b04515a221
+  zh: eea811baa1d0343a
+/musenli-arbor-cua-macos/understand-the-implementation:
+  en: 0efa9a41b824e631
+  zh: 630fdb19383bcf64
+/musenli-arbor-cua-macos/further-exploration:
+  en: eab0cd9e5b16b29d
+  zh: 5314c320e189ce16
+/musenli-arbor-cua-macos/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-cua-macos/model-experience/native-application-operations:
+  en: ab7cba4a42334ab9
+  zh: f77cd9d84624b6c2
+/musenli-arbor-cua-macos/model-experience/native-application-operations/what-the-model-sees:
+  en: ddb4cd83db06f89d
+  zh: a99d4e0dfd6c90f9
+/musenli-arbor-cua-macos/model-experience/native-application-operations/what-the-model-sees/ptc-operation-guidance-verbatim:
+  en: 9142df90fd94ef91
+  zh: cad17384c7f7452b
+/musenli-arbor-cua-macos/model-experience/native-application-operations/token-effect:
+  en: c452e6f52d6a09af
+  zh: b3fb247f69a1ef11
+/musenli-arbor-cua-macos/model-experience/native-application-operations/kv-cache-effect:
+  en: a2c9acb5a4320dda
+  zh: e8d1586af60215c4
+/musenli-arbor-cua-macos/known-limitations-and-deferred-work:
+  en: 02ae23862e094926
+  zh: 345da4d819a926df
+/musenli-arbor-cua-macos/known-limitations-and-deferred-work/dev-note:
+  en: b836f01bd0bceb4a
+  zh: 8122fa08b2aa95fa

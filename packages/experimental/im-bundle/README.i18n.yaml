@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/im-bundle/README.md
+/:
+  en: bdab3f314118e417
+  zh: 4bfcad1634b4e2d4
+/musenli-arbor-im-bundle:
+  en: 335f6ef1ab4fa7bc
+  zh: 89687acf1eb61201
+/musenli-arbor-im-bundle/summary:
+  en: 44ba619988d91420
+  zh: 9973b1b7c3d8718c
+/musenli-arbor-im-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 4ebceb2533647b32
+/musenli-arbor-im-bundle/use-this-package:
+  en: 2a7c0f2ed02e44b2
+  zh: 5b749503b98c97c2
+/musenli-arbor-im-bundle/use-this-package/create-bots:
+  en: bc964b8b95ee81e3
+  zh: 2b1e1945b1f727f1
+/musenli-arbor-im-bundle/use-this-package/converse-in-a-chat:
+  en: 1262a367efc99d6a
+  zh: 355033e2650679df
+/musenli-arbor-im-bundle/understand-the-implementation:
+  en: 6bc32e2550e6b32b
+  zh: 15cbeaa65123a03a
+/musenli-arbor-im-bundle/further-exploration:
+  en: 5d04bc8a7385460d
+  zh: 8026ae9c419f5168
+/musenli-arbor-im-bundle/model-experience:
+  en: c0270aa24981c8f1
+  zh: 650453c5c1886ebf
+/musenli-arbor-im-bundle/model-experience/kv-cache-effect:
+  en: 95ebd504850fc5db
+  zh: 71de65d4fd5ce8f9
+/musenli-arbor-im-bundle/known-limitations-and-deferred-work:
+  en: b0fbc4425a08579a
+  zh: 563efdf9718bb7db
+/musenli-arbor-im-bundle/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 4f9f026b33f03db6

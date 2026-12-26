@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for system-prompt.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/system-prompt.md
+/system-prompt-assembly:
+  en: 6d3501f2399d964c
+  zh: d2bee1fe1b9d418f
+/system-prompt-assembly/assembly-context:
+  en: 2a7c39be3ae35df9
+  zh: b3c5f2c60db4b9b1
+/system-prompt-assembly/tool-provider-result:
+  en: 89cb015bf2e3e7a5
+  zh: b4340e853b34c777
+/system-prompt-assembly/prompt-sections:
+  en: 71f9d0403165edbb
+  zh: b144c2480ba2b4ec
+/system-prompt-assembly/dynamic-prompt-context:
+  en: 2abb13dec8e6d041
+  zh: 8cf434f360d8a519

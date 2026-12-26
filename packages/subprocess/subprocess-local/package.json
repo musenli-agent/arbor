@@ -1,0 +1,66 @@
+{
+  "name": "@musenli/arbor-subprocess-local",
+  "description": "Local-subprocess implementation of the Arbor subprocess seam",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/subprocess/subprocess-local"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./runner": {
+      "types": "./lib/types/bin.d.ts",
+      "default": "./lib/runner.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./output": {
+      "types": "./lib/types/output.d.ts",
+      "default": "./lib/output.js"
+    },
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/runner.js",
+    "lib/runner-*.js",
+    "lib/output.js",
+    "scripts/ensure-spawn-helper.mjs",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/ensure-spawn-helper.mjs"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@musenli/arbor-lazy-require": "workspace:*",
+    "@musenli/arbor-win32-process": "workspace:*",
+    "koffi": "3.1.1",
+    "node-pty": "1.2.0-beta.15"
+  },
+  "devDependencies": {
+    "@musenli/arbor-loader-smoke": "workspace:*",
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~"
+  }
+}

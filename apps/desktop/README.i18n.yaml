@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write apps/desktop/README.md
+/:
+  en: 0d36989eb614345d
+  zh: a0a1a18c07621393
+/arbor-desktop:
+  en: 239c905e5fd33890
+  zh: 5b8c598feba4c5b4
+/arbor-desktop/summary:
+  en: 7bc8bf30de693222
+  zh: e85993d8852b6cab
+/arbor-desktop/table-of-contents:
+  en: f1201e50a47a1a73
+  zh: 3f1591912097419a
+/arbor-desktop/application-overview:
+  en: 05a6303e800b31fd
+  zh: cac8d3fc47c2d0c0
+/arbor-desktop/terminal-command:
+  en: 6617a295bcfe2611
+  zh: 9c8a4a123905e07f
+/arbor-desktop/closing-the-window-and-quitting:
+  en: 1eee476a168a9f4e
+  zh: 55f913b27668f379
+/arbor-desktop/key-technical-decisions:
+  en: 9e914529a8de9da3
+  zh: fa97d8813e97d9fd
+/arbor-desktop/key-technical-decisions/bundled-workspace-dependencies:
+  en: 0e10db42c7d0bda9
+  zh: 0d123139985ea9f1
+/arbor-desktop/bundled-command-runtime:
+  en: 0de6c4dfae80dcc8
+  zh: 980a6e4e64daacdc
+/arbor-desktop/installation-ownership:
+  en: 140050db16ae5c7b
+  zh: 64a7707f52d2ac0e
+/arbor-desktop/installation-ownership/runtime-and-plugin-activation:
+  en: 75b261608477b977
+  zh: aacc6143f33ae431
+/arbor-desktop/installation-ownership/host-environment:
+  en: 7f2a9c8679cdee0f
+  zh: 4e9bd5d49359dd57
+/arbor-desktop/develop:
+  en: 2a3b13d3afe82b8f
+  zh: e0adcc3c385b6931
+/arbor-desktop/develop/startup-onboarding:
+  en: 56c982d2f8e6c144
+  zh: 4ddfb50bff1592fb
+/arbor-desktop/develop/welcome-window-appearance:
+  en: 33f9a804c5b58f5b
+  zh: e07ad738d58b53d3
+/arbor-desktop/package:
+  en: b58418199cdf650a
+  zh: 28460ea562088ac9
+/arbor-desktop/windows-installer-interface:
+  en: e8bedebb7f8b237f
+  zh: 7962d8626e88ebf3
+/arbor-desktop/updates:
+  en: cc52d6adc758e6d8
+  zh: bdbdbc94f9eb26dc
+/arbor-desktop/updates/local-desktop-settings:
+  en: 95d7cdeccdcffba3
+  zh: 6dae7656dd0870f1
+/arbor-desktop/updates/mandatory-update-policy:
+  en: c761e6036d67dbfd
+  zh: 3e479aad446bd4fc
+/arbor-desktop/updates/local-updater-qualification:
+  en: 0375bc52840cf169
+  zh: 8031f9f63e06f963
+/arbor-desktop/low-level-development-overrides:
+  en: d6aee27c8d68a60d
+  zh: 296a7b661def671f
+/arbor-desktop/known-limitations:
+  en: 9c5cb5df9665e277
+  zh: fd40ed8e58143a95
+/arbor-desktop/dev-note:
+  en: 88127c45b410bae7
+  zh: c70a31e7337beb78

@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-alpha.2/sdk-minimal-image-compaction/guide.md
+/:
+  en: 5fc67054b45f1734
+  zh: 0cb92b2e036dfb67
+/sdk-minimal-image-reading-and-automatic-compaction:
+  en: e19bf47dde2c73ad
+  zh: a08d7ea82beedc89
+/sdk-minimal-image-reading-and-automatic-compaction/change:
+  en: b167d288be31edb6
+  zh: cd5bfe4a04ad7175
+/sdk-minimal-image-reading-and-automatic-compaction/migration:
+  en: 5532ce35f6795c62
+  zh: 8c69b2dc44c75f6c

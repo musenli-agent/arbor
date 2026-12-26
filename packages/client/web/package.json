@@ -1,0 +1,52 @@
+{
+  "name": "@musenli/arbor-client-web",
+  "description": "Web boot kernel: static module table, Cordis loader, framework-free boot page, and UI-renderer handoff",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/client/web"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./injections": {
+      "types": "./lib/types/apply-injections.d.ts",
+      "default": "./lib/apply-injections.js"
+    }
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-client-modules": "workspace:*",
+    "@musenli/arbor-package-manifest": "workspace:*",
+    "@musenli/arbor-client-store": "workspace:*",
+    "@musenli/arbor-client-ui-renderer": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "typescript": "^6.0.3",
+    "@musenli/arbor-host-webserver": "workspace:*",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/**/*.css",
+    "lib/apply-injections.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

@@ -1,0 +1,42 @@
+# Minimal tool-pwsh composition: real app boot path, real pwsh executor, real
+# foreground + background tool calls; driven by the package's loader.spec.ts.
+- id: system-prompt
+  name: '@musenli/arbor-system-prompt'
+
+- id: fs
+  name: '@musenli/arbor-fs-local'
+
+- id: session-data-persisted
+  name: '@musenli/arbor-session-data-persisted'
+
+- id: session-projections
+  name: '@musenli/arbor-session-projection'
+
+- id: working-directory
+  name: '@musenli/arbor-working-directory'
+
+- id: tools
+  name: '@musenli/arbor-tools'
+
+- id: tool-registry-native
+  name: '@musenli/arbor-tool-registry-native'
+
+- id: subprocess
+  name: '@musenli/arbor-subprocess-local'
+
+- id: bash
+  name: '@musenli/arbor-pwsh-local'
+  config:
+    graceMs: 200
+
+- id: shell-env
+  name: '@musenli/arbor-shell-env'
+
+- id: tasks
+  name: '@musenli/arbor-jobs-local'
+
+- id: tool-jobs
+  name: '@musenli/arbor-tool-jobs'
+
+- id: tool-pwsh
+  name: '@musenli/arbor-tool-pwsh'

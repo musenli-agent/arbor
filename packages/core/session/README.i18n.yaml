@@ -1,0 +1,94 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/core/session/README.md
+/:
+  en: 3ba67a61c213525d
+  zh: c48d261299fc212a
+/musenli-arbor-session:
+  en: cedbf09ea9cd95d9
+  zh: 25c8493551ba3306
+/musenli-arbor-session/summary:
+  en: 549c5e4d536b4c3b
+  zh: 37c1dbb52c3bfa7f
+/musenli-arbor-session/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-session/use-this-package:
+  en: a257cee2b9c247fd
+  zh: 8de4f431fcd04877
+/musenli-arbor-session/use-this-package/when-to-use-it:
+  en: 77176d24c65aed80
+  zh: 41193a0b818eeb50
+/musenli-arbor-session/use-this-package/entry-points:
+  en: 478cf2de517f128c
+  zh: 56a82767eb555f23
+/musenli-arbor-session/use-this-package/event-types-and-the-log-format:
+  en: f74eaff33951d615
+  zh: 1fe18d510fdd667c
+/musenli-arbor-session/use-this-package/identify-sessions-and-log-positions:
+  en: 70da3d846b79edad
+  zh: 2b303068426ebe36
+/musenli-arbor-session/use-this-package/narrow-events-with-type-guards:
+  en: 6610a7274c5f1807
+  zh: fd49a393cc0ee1d9
+/musenli-arbor-session/use-this-package/validate-events-headers-and-seeds:
+  en: 2d9c4fbe85bace6d
+  zh: 9bf3170d8cf5564f
+/musenli-arbor-session/use-this-package/derived-history:
+  en: af1f6464b368313f
+  zh: eacbf48977d5c1bd
+/musenli-arbor-session/use-this-package/build-a-fork-seed:
+  en: 0e3d3c6f2d12598b
+  zh: da2ddd60cb028d80
+/musenli-arbor-session/use-this-package/close-an-interrupted-turn:
+  en: 99806e069a9d0dc8
+  zh: 871ba8e98cd26f67
+/musenli-arbor-session/use-this-package/encode-sequence-ranges:
+  en: 81c7b88505effce6
+  zh: 2bafb34f9ea6262d
+/musenli-arbor-session/use-this-package/known-event-types:
+  en: d36142d852dfcfa1
+  zh: 88918fa7aec77035
+/musenli-arbor-session/understand-the-implementation:
+  en: ce7e776e9d516bdb
+  zh: 59d2751743db7795
+/musenli-arbor-session/understand-the-implementation/design-concept:
+  en: ac7b6507ceac31d2
+  zh: 5ca4e55ee9a31b8f
+/musenli-arbor-session/understand-the-implementation/interfaces-and-classes:
+  en: f419f698dd7e3be0
+  zh: 604ef3285f5c3d59
+/musenli-arbor-session/understand-the-implementation/request-headers:
+  en: 30f79ce23b8fbc5e
+  zh: 54500950abb9ef9e
+/musenli-arbor-session/understand-the-implementation/source-map:
+  en: 980541073b2c5719
+  zh: 0fdfeaad79f4fd71
+/musenli-arbor-session/understand-the-implementation/shared-recovery:
+  en: f0d191a972d5f347
+  zh: ffaf39a5d6b6f580
+/musenli-arbor-session/further-exploration:
+  en: 5e8d315e3bc9cd84
+  zh: 07e18a89b7517ae1
+/musenli-arbor-session/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-session/model-experience/tool-result-recovery-and-fork-results:
+  en: 9c2efc3e9064e3c4
+  zh: 9a7783991b322750
+/musenli-arbor-session/model-experience/tool-result-recovery-and-fork-results/what-the-model-sees:
+  en: d15c350efc66e832
+  zh: b769ba23dbb374e7
+/musenli-arbor-session/model-experience/tool-result-recovery-and-fork-results/token-effect:
+  en: 1339facbd3d7cee0
+  zh: 9d392a053ef90032
+/musenli-arbor-session/model-experience/tool-result-recovery-and-fork-results/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: b84ef7f75f2e25d0
+/musenli-arbor-session/known-limitations-and-deferred-work:
+  en: 060cc3c20a2a8eb7
+  zh: 3c30ba2f9d4079c1
+/musenli-arbor-session/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

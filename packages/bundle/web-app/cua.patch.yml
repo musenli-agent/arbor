@@ -1,0 +1,32 @@
+- insert:
+    - id: ui-cua
+      name: '@musenli/arbor-cua'
+      disabled: !!js "process.platform !== 'darwin' && process.platform !== 'win32'"
+    - id: cua-runtime
+      name: '@musenli/arbor-cua/runtime-group'
+      group: true
+      config:
+        - id: cua-provider-registry
+          name: '@musenli/arbor-computer-use'
+          inject: [cuaEnabled]
+        - id: cua-macos
+          name: '@musenli/arbor-cua-macos'
+          inject: [cuaEnabled]
+          disabled: !!js process.platform !== 'darwin'
+          config:
+            agentPreset: ptc
+        - id: cua-windows
+          name: '@musenli/arbor-cua-windows'
+          inject: [cuaEnabled]
+          disabled: !!js process.platform !== 'win32'
+          config:
+            agentPreset: ptc
+        - id: frame-forwarding
+          name: '@musenli/arbor-frame-forwarding'
+          inject: [cuaEnabled]
+        - id: app-cast
+          name: '@musenli/arbor-app-cast'
+          inject: [cuaEnabled]
+        - id: cua-animations
+          name: '@musenli/arbor-cua-animations'
+          inject: [cuaEnabled]

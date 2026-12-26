@@ -1,0 +1,88 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/workspace/workspace/README.md
+/:
+  en: e29a8c3b03722467
+  zh: 8c936ad5a14aaf46
+/musenli-arbor-workspace:
+  en: 4ca79233274ff27a
+  zh: 132188c0bf0acf04
+/musenli-arbor-workspace/summary:
+  en: c5a5b06805d4b6e6
+  zh: 2af3e01128613d4a
+/musenli-arbor-workspace/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-workspace/use-this-package:
+  en: aadab13f274c7a4a
+  zh: 032b330f1b106156
+/musenli-arbor-workspace/use-this-package/when-to-use-it:
+  en: f24dd905d5bcac3e
+  zh: 16b91b99fdaf5add
+/musenli-arbor-workspace/use-this-package/setting-up:
+  en: d59e65e544103193
+  zh: 16a73aa62ccc464d
+/musenli-arbor-workspace/use-this-package/creating-and-ordering-projects:
+  en: 51cc53f5079e7f0f
+  zh: bd4bd8e1e8d6dc73
+/musenli-arbor-workspace/use-this-package/saved-environments:
+  en: 27e33571dee7c591
+  zh: 79b7c673d831441f
+/musenli-arbor-workspace/use-this-package/first-use-workspace:
+  en: 389549cf1e11b8ac
+  zh: d92568b19b97b2fb
+/musenli-arbor-workspace/use-this-package/grouping-sessions-under-a-project:
+  en: e1b4290ab984124f
+  zh: 609759beb2bf4b5e
+/musenli-arbor-workspace/use-this-package/hiding-and-restoring-sessions-and-removing-projects:
+  en: 7b298aa5c48501d4
+  zh: 8ffeec728c1c13fe
+/musenli-arbor-workspace/understand-the-implementation:
+  en: 447ced401b3b14a8
+  zh: 3ce2105605223945
+/musenli-arbor-workspace/understand-the-implementation/design-philosophy:
+  en: 3f4a21aef58c5d91
+  zh: b205b7a6602fadcd
+/musenli-arbor-workspace/understand-the-implementation/api-behavior:
+  en: abc2b89a44810811
+  zh: de8b055aafe7051e
+/musenli-arbor-workspace/understand-the-implementation/source-map:
+  en: dac953da0bcc8652
+  zh: 90950bceed8aab8f
+/musenli-arbor-workspace/understand-the-implementation/durable-shape:
+  en: 6271aa8d77d317f5
+  zh: fb9d69acf936c904
+/musenli-arbor-workspace/understand-the-implementation/lifecycle:
+  en: be7f4d4fc8a6c49c
+  zh: 5f678e1d988b4ccf
+/musenli-arbor-workspace/understand-the-implementation/failure-and-recovery:
+  en: 136b30121940adbd
+  zh: 29d7d58a3d62f72f
+/musenli-arbor-workspace/further-exploration:
+  en: eedb75d3adf76882
+  zh: d65bb01c82a8125a
+/musenli-arbor-workspace/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-workspace/model-experience/workspace-records-and-session-accounts:
+  en: c5c7dfdfe3cea27f
+  zh: 6e75bd1afacba4c4
+/musenli-arbor-workspace/model-experience/workspace-records-and-session-accounts/what-the-model-sees:
+  en: ab7deb3130db939e
+  zh: b717a7fc60146cd3
+/musenli-arbor-workspace/model-experience/workspace-records-and-session-accounts/token-effect:
+  en: 5b83ac7ce1ea1346
+  zh: dc56664cd257ab8e
+/musenli-arbor-workspace/model-experience/workspace-records-and-session-accounts/kv-cache-effect:
+  en: 524afbded27fb06b
+  zh: 9dcf8539495e9c68
+/musenli-arbor-workspace/known-limitations-and-deferred-work:
+  en: c7bbe48e54f5e12a
+  zh: a5c44c5d5efe202a
+/musenli-arbor-workspace/known-limitations-and-deferred-work/dev-note:
+  en: ac1d08360a93382b
+  zh: 6c58749bae9a6e65
+/musenli-arbor-workspace/known-limitations-and-deferred-work/dev-note/open-the-create-path-title-title-parameter:
+  en: 65867b2bb7aba416
+  zh: 38547efe92828640

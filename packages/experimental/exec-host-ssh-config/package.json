@@ -1,0 +1,59 @@
+{
+  "name": "@musenli/arbor-exec-host-ssh-config",
+  "description": "Execution hosts contributed from OpenSSH configuration aliases",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/exec-host-ssh-config"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-exec-host": "workspace:*",
+    "@musenli/arbor-exec-host-ssh": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~",
+    "zod": "4.6.6",
+    "ssh-config": "5.3.0",
+    "@musenli/arbor-home-paths": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-exec-host": "workspace:*",
+    "@musenli/arbor-exec-host-local": "workspace:*",
+    "@musenli/arbor-exec-host-ssh": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-sandbox": "workspace:*",
+    "@musenli/arbor-sandbox-local": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-subprocess-local": "workspace:*"
+  }
+}

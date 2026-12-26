@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/badge-skill-bundle/README.md
+/:
+  en: 9681f0e753e66b9b
+  zh: 01a7f1e27c0e6ae2
+/musenli-arbor-experimental-badge-skill-bundle:
+  en: 5987fa789748150d
+  zh: 7cf3e084be2017e3
+/musenli-arbor-experimental-badge-skill-bundle/summary:
+  en: 9febdd47487c6b5d
+  zh: 649e66a990e59e1b
+/musenli-arbor-experimental-badge-skill-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 988e839059414d27
+/musenli-arbor-experimental-badge-skill-bundle/use-this-package:
+  en: 146ef822ba97a399
+  zh: 733957c0c289fe0c
+/musenli-arbor-experimental-badge-skill-bundle/understand-the-implementation:
+  en: 007124ce23f30875
+  zh: 34fcf60fc1510cb8
+/musenli-arbor-experimental-badge-skill-bundle/further-exploration:
+  en: 8aa5c55fc2b7e305
+  zh: 6b6d29af584b23b6
+/musenli-arbor-experimental-badge-skill-bundle/model-experience:
+  en: 19e39ba6e73ea4d2
+  zh: eefbca90f45f1d28
+/musenli-arbor-experimental-badge-skill-bundle/model-experience/kv-cache-effect:
+  en: 1b2209bbbf869b1a
+  zh: 5b9de62271343e4e
+/musenli-arbor-experimental-badge-skill-bundle/known-limitations-and-deferred-work:
+  en: b27c0eb9ccdcaa0d
+  zh: 7d51470bec70861a
+/musenli-arbor-experimental-badge-skill-bundle/known-limitations-and-deferred-work/dev-note:
+  en: 279d01435256cd2a
+  zh: 83780964e5de2f54

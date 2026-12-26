@@ -1,0 +1,43 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/computer-use/app-cast/README.md
+/:
+  en: 4007155bc4a82f77
+  zh: af22d7cb7ad07192
+/musenli-arbor-app-cast:
+  en: 59001caf5cfc1858
+  zh: 96a943a9c2d6923e
+/musenli-arbor-app-cast/summary:
+  en: 38f1f036c54e0926
+  zh: 2e15750c4dfd33ba
+/musenli-arbor-app-cast/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 434cf3c1f5db33cd
+/musenli-arbor-app-cast/use-this-package:
+  en: 83ebf55252c2b9a2
+  zh: 73566ab20258ee89
+/musenli-arbor-app-cast/understand-the-implementation:
+  en: 1c7b331d2a289ece
+  zh: dce40f1c77333052
+/musenli-arbor-app-cast/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-app-cast/model-experience/live-preview:
+  en: 7bec9dcfca1966a6
+  zh: 94a14dedc9b0ea34
+/musenli-arbor-app-cast/model-experience/live-preview/what-the-model-sees:
+  en: 39378cc9c7d97fcf
+  zh: 86a84b6e4a951ccb
+/musenli-arbor-app-cast/model-experience/live-preview/token-effect:
+  en: 6536a7a897b8a9e5
+  zh: 4f844ed542b0568e
+/musenli-arbor-app-cast/model-experience/live-preview/kv-cache-effect:
+  en: f094805b15276132
+  zh: 14318a1a19809944
+/musenli-arbor-app-cast/known-limitations-and-deferred-work:
+  en: d42b330506857cc0
+  zh: 2080926aff765b18
+/musenli-arbor-app-cast/known-limitations-and-deferred-work/dev-note:
+  en: ef3040136a12eaa9
+  zh: 03d6111e385fb737

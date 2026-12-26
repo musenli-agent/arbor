@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/boot/app-boot/README.md
+/:
+  en: e0180d616611e82c
+  zh: ebb23fb6291db3ce
+/musenli-arbor-app-boot:
+  en: 8a68993f6fee5297
+  zh: 56f8481d22adbc59
+/musenli-arbor-app-boot/summary:
+  en: cae00cb3b7c61aed
+  zh: f625f08de36cd2f9
+/musenli-arbor-app-boot/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-app-boot/use-this-package:
+  en: c04505443f291d8b
+  zh: b6031295045836ab
+/musenli-arbor-app-boot/use-this-package/when-to-use-it:
+  en: 670ccbec81253d0f
+  zh: eb1d77cc95ebfaf6
+/musenli-arbor-app-boot/use-this-package/starting-the-app:
+  en: 35df252a14dccd5a
+  zh: a64b68fb80853dd4
+/musenli-arbor-app-boot/use-this-package/profiles:
+  en: ace23cc6c3c8081a
+  zh: e2b478f08aa87b60
+/musenli-arbor-app-boot/use-this-package/previewing-the-effective-configuration:
+  en: 646a0ccdd7881ad1
+  zh: e3696acb1573dd7b
+/musenli-arbor-app-boot/use-this-package/inspecting-plugin-configuration-schemas:
+  en: a6773f530ba93e0a
+  zh: 93962787cd85ccfc
+/musenli-arbor-app-boot/use-this-package/reading-plugin-display-metadata:
+  en: adc2cf6a0efd5f1a
+  zh: 7af3566f448997ec
+/musenli-arbor-app-boot/use-this-package/startup-and-reload-failures:
+  en: a55474d8fb3d2044
+  zh: a26bc0a0896bfd9b
+/musenli-arbor-app-boot/understand-the-implementation:
+  en: f4a2695cb4c8a570
+  zh: 89837235d2f376cf
+/musenli-arbor-app-boot/understand-the-implementation/design-notes:
+  en: 12dfea626101da9c
+  zh: 0ef6ce17982a8ba3
+/musenli-arbor-app-boot/understand-the-implementation/helper-behavior:
+  en: 6fa850d1bb000d0e
+  zh: aa83a40a9d3db295
+/musenli-arbor-app-boot/understand-the-implementation/source-map:
+  en: 541700d5c39e0ab4
+  zh: 7522dbd9cd68c930
+/musenli-arbor-app-boot/further-exploration:
+  en: 615579c015512ca2
+  zh: c6090fc9498f6015
+/musenli-arbor-app-boot/model-experience:
+  en: d2d0a21502d88c50
+  zh: 82a60c7a490a6834
+/musenli-arbor-app-boot/model-experience/kv-cache-effect:
+  en: 5a1d9344c8fdc790
+  zh: 0b32579f658b2ca1
+/musenli-arbor-app-boot/known-limitations-and-deferred-work:
+  en: b5fdc67ca18767c2
+  zh: 01b17a7d22e13a73
+/musenli-arbor-app-boot/known-limitations-and-deferred-work/dev-note:
+  en: 7de02cd33a767bd6
+  zh: 323d21ee73a9e3f6
+/musenli-arbor-app-boot/known-limitations-and-deferred-work/dev-note/open-yaml-config-dump-stability:
+  en: 1879bf07336bfec9
+  zh: d1ff6c85a636a362

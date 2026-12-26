@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/extensions/tool-cordis/README.md
+/:
+  en: 784a82be07311e99
+  zh: 85d917ecc6386ec9
+/musenli-arbor-tool-cordis:
+  en: 77f8bf965d3ee8ac
+  zh: ebeb30c2303c684c
+/musenli-arbor-tool-cordis/summary:
+  en: 9d4c1331e775d9dd
+  zh: f0ed7783f5963ac1
+/musenli-arbor-tool-cordis/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 3a2f21ff0dc3420d
+/musenli-arbor-tool-cordis/use-this-package:
+  en: bc1771e0b8a9d7a7
+  zh: 460d073bbc517d4e
+/musenli-arbor-tool-cordis/understand-the-implementation:
+  en: d7d7dd7e52a98d45
+  zh: 7b1cd575e617d2cd
+/musenli-arbor-tool-cordis/further-exploration:
+  en: aa7fb4aa556aad61
+  zh: 6811a89f961bafd1
+/musenli-arbor-tool-cordis/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-tool-cordis/model-experience/runtime-inspection:
+  en: 72ffb7cae674c31a
+  zh: 85674f298a78592a
+/musenli-arbor-tool-cordis/model-experience/runtime-inspection/what-the-model-sees:
+  en: f81e386e97957b74
+  zh: df3c7100c157e103
+/musenli-arbor-tool-cordis/model-experience/runtime-inspection/token-effect:
+  en: 8bfecb93d302d53d
+  zh: fd4494be2cf32a75
+/musenli-arbor-tool-cordis/model-experience/runtime-inspection/kv-cache-effect:
+  en: f57a20cd4e76d13c
+  zh: 7b673116422bee87
+/musenli-arbor-tool-cordis/known-limitations-and-deferred-work:
+  en: 4b136a59a384e056
+  zh: cee1349398e8c66b
+/musenli-arbor-tool-cordis/known-limitations-and-deferred-work/dev-note:
+  en: 0a1253c6f7b5e8b9
+  zh: 9f56528562c7c914

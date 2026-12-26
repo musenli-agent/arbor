@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/sdk/README.md
+/:
+  en: 3345ee8fe0f8ee0c
+  zh: 541859dcfff0f0f4
+/sdk-drive-a-harness-runtime-from-another-process:
+  en: d6006b12f7a801c7
+  zh: 52a5c5a50dca3309
+/sdk-drive-a-harness-runtime-from-another-process/summary:
+  en: c2825db09976dd50
+  zh: 7f0d8caef37220fb
+/sdk-drive-a-harness-runtime-from-another-process/table-of-contents:
+  en: 1eb35b015a6c423f
+  zh: a8a3dceee2c9e943
+/sdk-drive-a-harness-runtime-from-another-process/packages:
+  en: 0a00b46f0a3c8d39
+  zh: a5d27c87220df1c9
+/sdk-drive-a-harness-runtime-from-another-process/related-documentation:
+  en: ba2f1dae9771eaa9
+  zh: 8699b26415a42ea4
+/sdk-drive-a-harness-runtime-from-another-process/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

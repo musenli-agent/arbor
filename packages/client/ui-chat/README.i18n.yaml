@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-chat/README.md
+/:
+  en: d88f75fc0178ba53
+  zh: 52bc7ae9551ab1cf
+/musenli-arbor-client-ui-chat:
+  en: 39a234839eeddd82
+  zh: fa16e734792e6be6
+/musenli-arbor-client-ui-chat/summary:
+  en: 4f2d50107db6c4f8
+  zh: ea7ccfcce8f1849e
+/musenli-arbor-client-ui-chat/table-of-contents:
+  en: 5ee429751fcbeb4f
+  zh: 981a37018b6cae3a
+/musenli-arbor-client-ui-chat/reference-previews:
+  en: 3a074dc6c986fc06
+  zh: e40a9f86d1d6f032
+/musenli-arbor-client-ui-chat/hidden-chat-rows:
+  en: 6d13a5a00ffc5440
+  zh: d5a57e9a08fa3aa7
+/musenli-arbor-client-ui-chat/command-and-failure-rows:
+  en: bbf40c48088c4195
+  zh: 9217ae4ff8656ef2
+/musenli-arbor-client-ui-chat/inherited-history-divider:
+  en: a4fbde9136bd83d6
+  zh: e4ca411d0a763a23
+/musenli-arbor-client-ui-chat/turn-token-usage:
+  en: a1bf1d8e82f5e6be
+  zh: 624ee524d3edf03a
+/musenli-arbor-client-ui-chat/completed-turn-footer:
+  en: 382821ca3ffa60dd
+  zh: 9840ffa07c13082a
+/musenli-arbor-client-ui-chat/turn-process-folding:
+  en: 6b8d49a2ed531bed
+  zh: 1b7982828c711cda
+/musenli-arbor-client-ui-chat/grouped-rendering:
+  en: 730f799e25acee9f
+  zh: 150d4713508b7d55
+/musenli-arbor-client-ui-chat/scroll-ownership:
+  en: 2b80c2ae5f7ab022
+  zh: efd79e56af9d69d3
+/musenli-arbor-client-ui-chat/model-experience:
+  en: c17b4dd43a61c569
+  zh: f7414309810c3a08
+/musenli-arbor-client-ui-chat/model-experience/kv-cache-effect:
+  en: 15a7151ff9268f15
+  zh: 6eae68c718be579b
+/musenli-arbor-client-ui-chat/known-limitations-and-deferred-work:
+  en: 0ca660b2dead1658
+  zh: 8cee2d722ed18e31
+/musenli-arbor-client-ui-chat/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

@@ -1,0 +1,4 @@
+- insert:
+    - id: remote-config
+      name: '@musenli/arbor-remote-config'
+      disabled: false

@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for 2026-07-28-storage-root-and-derived-medium-recovery.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/architecture/2026-07-28-storage-root-and-derived-medium-recovery.md
+/agent-note-storage-root-placement-and-derived-medium-recovery:
+  en: cbf60e492ad717b9
+  zh: 7c96a9579d62c93a
+/agent-note-storage-root-placement-and-derived-medium-recovery/problem:
+  en: e05296fdb4b0ac37
+  zh: c880c4ec93221dca
+/agent-note-storage-root-placement-and-derived-medium-recovery/proposal:
+  en: bd212f50ff01960a
+  zh: de2c69ef9be74629
+/agent-note-storage-root-placement-and-derived-medium-recovery/proposal/one-global-storage-root-shipped-amended-form-resolved-once-at-construction-still-open:
+  en: 1da15744dd7b4640
+  zh: 47d9920c6ab6277c
+/agent-note-storage-root-placement-and-derived-medium-recovery/proposal/declared-derived-media-reset-instead-of-reject:
+  en: 11e9dd194e73921f
+  zh: 48fbb156396dc7ec
+/agent-note-storage-root-placement-and-derived-medium-recovery/alternatives-considered:
+  en: b5fab4b550256e96
+  zh: 1d13d4de6b70e2df
+/agent-note-storage-root-placement-and-derived-medium-recovery/acceptance-criteria:
+  en: 7d7285ee3ea1c01e
+  zh: dbeb192d2ce7a4c5
+/agent-note-storage-root-placement-and-derived-medium-recovery/risks:
+  en: be70695cbd77824b
+  zh: 163ffebf285d7e5b

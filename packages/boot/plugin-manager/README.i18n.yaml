@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/boot/plugin-manager/README.md
+/:
+  en: 65283627208ef4c9
+  zh: aa3f833ec24bb65a
+/musenli-arbor-plugin-manager:
+  en: 90519256607067b9
+  zh: dce43a37edb9febd
+/musenli-arbor-plugin-manager/summary:
+  en: d6afcaa1594efcdb
+  zh: 459cb6ac0dcb2d46
+/musenli-arbor-plugin-manager/table-of-contents:
+  en: 87679c51aa3693f5
+  zh: 11684a48a5806afb
+/musenli-arbor-plugin-manager/use-this-package:
+  en: 0eb01eb1e6cbae56
+  zh: 584ecf144120b531
+/musenli-arbor-plugin-manager/use-this-package/version-compatibility-and-exemptions:
+  en: 771f0b1b9470521c
+  zh: e659ceea39ba6692
+/musenli-arbor-plugin-manager/use-this-package/configuration:
+  en: c278b65ce934fce7
+  zh: 00a958dda8f2cf0d
+/musenli-arbor-plugin-manager/use-this-package/bundle-detail-documents:
+  en: f613b18ccfd053ca
+  zh: 21d263552b674194
+/musenli-arbor-plugin-manager/understand-the-implementation:
+  en: c1db3b21227236da
+  zh: ae0cb229e4b5ade6
+/musenli-arbor-plugin-manager/further-exploration:
+  en: 12c1ad65c349e571
+  zh: 1ca36dac5f7eb0b9
+/musenli-arbor-plugin-manager/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-plugin-manager/model-experience/management-tool:
+  en: 1815ec6ce56c80d4
+  zh: 2d7ac75d3b25eb6b
+/musenli-arbor-plugin-manager/model-experience/management-tool/what-the-model-sees:
+  en: a25a568316e0465e
+  zh: b72bdbbcb7ac30d1
+/musenli-arbor-plugin-manager/model-experience/management-tool/token-effect:
+  en: bc70208bd361dbcd
+  zh: bb651d6066066c6c
+/musenli-arbor-plugin-manager/model-experience/management-tool/kv-cache-effect:
+  en: c29f60be7f3edc1a
+  zh: d9b9388b96ef95cc
+/musenli-arbor-plugin-manager/model-experience/plugin-references:
+  en: 4df89f1fd74b0103
+  zh: 5d44e686e7250bf8
+/musenli-arbor-plugin-manager/model-experience/plugin-references/what-the-model-sees:
+  en: d8b736e17f1ce10a
+  zh: 5593d8d0bf25fd2d
+/musenli-arbor-plugin-manager/model-experience/plugin-references/token-effect:
+  en: 545a4c0b0964cbf7
+  zh: dd0f53e1e439369a
+/musenli-arbor-plugin-manager/model-experience/plugin-references/kv-cache-effect:
+  en: 749f36747c9e0f91
+  zh: d8f3920a3da2947d
+/musenli-arbor-plugin-manager/known-limitations-and-deferred-work:
+  en: 1b08b24c9b0ca222
+  zh: 49b31bb54006645f
+/musenli-arbor-plugin-manager/known-limitations-and-deferred-work/failure-behavior:
+  en: a661ae0812791df4
+  zh: 3298725f4665a05c
+/musenli-arbor-plugin-manager/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

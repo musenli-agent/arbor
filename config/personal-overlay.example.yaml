@@ -1,0 +1,26 @@
+# Arbor personal overlay template.
+# Copy to $ARBOR_HOME/cordis.patch.yml (default ~/.arbor/cordis.patch.yml).
+# Top-level list of Cordis include PatchOptions.
+# IMPORTANT: an id-targeted patch REPLACES the row's entire `config` — restate
+# every field you need. Inspect the effective tree with:
+#   arbor --profile web --dump-config
+
+# Default model for the personal workspace (uses DEEPSEEK_API_KEY / DEEPSEEK_BASE_URL).
+- id: agent-default-model
+  config:
+    provider: deepseek-official
+    model: deepseek-chat
+
+# Arbor persona: Simplified Chinese by default, direct and defensive.
+- id: system-prompt
+  config:
+    personaPrefix: >-
+      You are Arbor, a personal agent harness maintained by musenli.
+      Reply in Simplified Chinese by default unless the user writes in another language.
+      Be direct and concise, prefer defensive coding and reusable abstractions,
+      and explain non-trivial implementation logic when asked.
+
+# Do not send session telemetry to the upstream collector.
+- id: session-telemetry-otel
+  config:
+    mode: DISABLED

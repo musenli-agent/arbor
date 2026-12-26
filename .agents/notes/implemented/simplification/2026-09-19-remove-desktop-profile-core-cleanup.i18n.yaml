@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-19-remove-desktop-profile-core-cleanup.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/simplification/2026-09-19-remove-desktop-profile-core-cleanup.md
+/agent-note-remove-the-desktop-production-profile-core-package-cleanup:
+  en: d8748f6f726c4db8
+  zh: 5c471d0c9d6186e9
+/agent-note-remove-the-desktop-production-profile-core-package-cleanup/problem:
+  en: bdd8df79c1a490fa
+  zh: f33ce2f0b5c9a1b2
+/agent-note-remove-the-desktop-production-profile-core-package-cleanup/decision:
+  en: bd7c9be272646963
+  zh: 2fd89d2d8065a4e2
+/agent-note-remove-the-desktop-production-profile-core-package-cleanup/alternatives-considered:
+  en: c43714b0e4f7ae3e
+  zh: 54fb141f6a8063a4
+/agent-note-remove-the-desktop-production-profile-core-package-cleanup/verification:
+  en: dfb7a6977452f472
+  zh: 424f2003f8372fe3
+/agent-note-remove-the-desktop-production-profile-core-package-cleanup/consequences:
+  en: 8f70305c6e4c565f
+  zh: c1ecc94fdc491f04

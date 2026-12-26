@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write apps/desktop/tests/README.md
+/desktop-local-verification:
+  en: 5eab57256698d4f2
+  zh: 03acd8fbf0eae485
+/desktop-local-verification/summary:
+  en: ebfe053294fc7369
+  zh: 9a5348511fafd23d
+/desktop-local-verification/table-of-contents:
+  en: c3e2912b8e4bba4c
+  zh: e4165cc2870db381
+/desktop-local-verification/fault-report-verification:
+  en: 73de8167b50e3e65
+  zh: a038577526fc988e
+/desktop-local-verification/update-dialog-themes:
+  en: d086c3b38ce623f1
+  zh: 8327c31092f5f174
+/desktop-local-verification/native-overlay-visibility:
+  en: 068b6257b5bd0867
+  zh: 57f58c571f289132
+/desktop-local-verification/manual-walkthrough:
+  en: 149360345ba98ae9
+  zh: af8d878aa17e9014
+/desktop-local-verification/manual-installed-upgrade-testing:
+  en: a44d7f5760689065
+  zh: 5b569ab806b880f0
+/desktop-local-verification/manual-installed-upgrade-testing/prepare-the-run:
+  en: 46a9cd164f40adc3
+  zh: afe257b891c0b26b
+/desktop-local-verification/manual-installed-upgrade-testing/point-the-application-at-a-local-feed:
+  en: 7946689f9f5faaef
+  zh: 7079ece06d5c86f0
+/desktop-local-verification/manual-installed-upgrade-testing/exercise-the-affected-behavior:
+  en: 9c930895a6f4e384
+  zh: 4178b3af0d3628ba
+/desktop-local-verification/manual-installed-upgrade-testing/record-results-and-restore-the-environment:
+  en: 95ae2b077c7b62fb
+  zh: 354a0b9d6c0cea88
+/desktop-local-verification/evidence:
+  en: 046f584f4a035af7
+  zh: 91016915ad75ddc9
+/desktop-local-verification/open-verification:
+  en: b6561846d41c9c4e
+  zh: 60571ed0ceb82b90

@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/host/open-in-app/README.md
+/:
+  en: fbd3cf9953271b10
+  zh: 6efe4d036544d0d2
+/musenli-arbor-host-open-in-app:
+  en: eae7685e44e2faac
+  zh: f7318b49b57c2045
+/musenli-arbor-host-open-in-app/summary:
+  en: 4a317b0c41687996
+  zh: a47cb756eefecb7c
+/musenli-arbor-host-open-in-app/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 725b47765ee8f30b
+/musenli-arbor-host-open-in-app/use-this-package:
+  en: af5eb4243409739a
+  zh: ca64215398ca6dc8
+/musenli-arbor-host-open-in-app/use-this-package/when-to-choose-it:
+  en: 981db0c7355ad6d8
+  zh: 5f4879a0a8b97b69
+/musenli-arbor-host-open-in-app/use-this-package/minimal-configuration:
+  en: 6103c5387daa74cc
+  zh: 7e0501a980303d74
+/musenli-arbor-host-open-in-app/use-this-package/the-catalog-and-how-it-resolves:
+  en: 7a63acc1bc55aa6f
+  zh: bbe541dbe88b2ba6
+/musenli-arbor-host-open-in-app/use-this-package/what-to-expect:
+  en: f0663da0c1b16f05
+  zh: 58aaec741d0c27e8
+/musenli-arbor-host-open-in-app/use-this-package/the-shared-subpath:
+  en: 558e741770080c93
+  zh: 80482d355dc89cae
+/musenli-arbor-host-open-in-app/understand-the-implementation:
+  en: 2fdbe720cadc5fc8
+  zh: 2bf1114aa19a5efe
+/musenli-arbor-host-open-in-app/further-exploration:
+  en: fac66881ae988d6d
+  zh: 90adeb426cc726de
+/musenli-arbor-host-open-in-app/model-experience:
+  en: f4b8dd6b4e986564
+  zh: 814a768a38e52c03
+/musenli-arbor-host-open-in-app/model-experience/kv-cache-effect:
+  en: 47f982e326fe77fd
+  zh: c2241315dc0c89c9
+/musenli-arbor-host-open-in-app/known-limitations-and-deferred-work:
+  en: 6e1cf559c4ce0d56
+  zh: f78c5548bb3d6236
+/musenli-arbor-host-open-in-app/known-limitations-and-deferred-work/dev-note:
+  en: 1b7b12a6d7d52628
+  zh: 57d096d25b40778e

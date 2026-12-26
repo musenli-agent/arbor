@@ -1,0 +1,91 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/llm/llm-deepseek/README.md
+/:
+  en: c6924d7c0d7c82ff
+  zh: 95fbf06db428f532
+/musenli-arbor-llm-deepseek:
+  en: 729eb67274e2f0f6
+  zh: f4840009674c0f3d
+/musenli-arbor-llm-deepseek/summary:
+  en: c9c85d5fb5864c10
+  zh: 1c683423f21a99a8
+/musenli-arbor-llm-deepseek/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-llm-deepseek/use-this-package:
+  en: 4249a2bc765368c7
+  zh: 43087ee801d09089
+/musenli-arbor-llm-deepseek/use-this-package/when-to-choose-it:
+  en: 06a3c6859f9711d7
+  zh: 101d7d7324a32a03
+/musenli-arbor-llm-deepseek/use-this-package/minimal-configuration:
+  en: c5b974d3eafdab02
+  zh: b61c4b7d72d9f2e1
+/musenli-arbor-llm-deepseek/use-this-package/endpoint-and-wire-format:
+  en: 239ed44158d1238e
+  zh: bedc277271598b04
+/musenli-arbor-llm-deepseek/use-this-package/account-credentials:
+  en: a2a1ae02d1d06a1d
+  zh: 86b85bd3e02ffc5e
+/musenli-arbor-llm-deepseek/use-this-package/streaming-with-thinking-and-images:
+  en: baab62ea4b39b382
+  zh: d00aca9dde9383bb
+/musenli-arbor-llm-deepseek/use-this-package/dynamic-configuration:
+  en: 49290fc5647136b4
+  zh: 96fa9ce0f9e83c13
+/musenli-arbor-llm-deepseek/use-this-package/provider-specific-request-fields:
+  en: 6d4bd8dffbd478b5
+  zh: 87acec26ef278ea8
+/musenli-arbor-llm-deepseek/use-this-package/failures-and-recovery:
+  en: befd96ec6bcc266f
+  zh: c076d9dd0f3bb2b1
+/musenli-arbor-llm-deepseek/understand-the-implementation:
+  en: 1598ac8a8bb9b6bf
+  zh: fdd089c5ae7722cd
+/musenli-arbor-llm-deepseek/understand-the-implementation/design-philosophy:
+  en: 829203c4c282dc46
+  zh: e05dada4a1420a95
+/musenli-arbor-llm-deepseek/understand-the-implementation/source-map:
+  en: 584698e2c7686997
+  zh: 2aed9608d5317d7b
+/musenli-arbor-llm-deepseek/understand-the-implementation/wire-flow:
+  en: 962e75e957e5de60
+  zh: b23d8a5d7dee002c
+/musenli-arbor-llm-deepseek/further-exploration:
+  en: b409ec9cab0e921b
+  zh: 13810e6dc373dc59
+/musenli-arbor-llm-deepseek/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-llm-deepseek/model-experience/deepseek-request:
+  en: 1dc50052999253c6
+  zh: 7abf968fc18bffcd
+/musenli-arbor-llm-deepseek/model-experience/deepseek-request/what-the-model-sees:
+  en: dae177810f436cb6
+  zh: 016af014ccce0131
+/musenli-arbor-llm-deepseek/model-experience/deepseek-request/token-effect:
+  en: ce1bd545f5ca68ea
+  zh: 10d6f40b8e885cf6
+/musenli-arbor-llm-deepseek/model-experience/deepseek-request/kv-cache-effect:
+  en: d5829c148a2a7f36
+  zh: faaa3db1411f3c7c
+/musenli-arbor-llm-deepseek/model-experience/deepseek-response:
+  en: 957d6665495e5ca5
+  zh: 0aa72b2c2dc07167
+/musenli-arbor-llm-deepseek/model-experience/deepseek-response/what-the-model-sees:
+  en: 36a3d0297d6ca209
+  zh: bfc68b8300f61593
+/musenli-arbor-llm-deepseek/model-experience/deepseek-response/token-effect:
+  en: 533309d1f93b89de
+  zh: 4cc0b86f05c9be53
+/musenli-arbor-llm-deepseek/model-experience/deepseek-response/kv-cache-effect:
+  en: ddfbea043596878d
+  zh: 4fbf5864a684c053
+/musenli-arbor-llm-deepseek/known-limitations-and-deferred-work:
+  en: cc28ad1a94c193d0
+  zh: f029469f067f99c5
+/musenli-arbor-llm-deepseek/known-limitations-and-deferred-work/dev-note:
+  en: 28796fd10e5cbc31
+  zh: f21c7055e140c272

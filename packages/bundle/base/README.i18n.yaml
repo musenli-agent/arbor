@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/base/README.md
+/:
+  en: aa5883a15f57307e
+  zh: 09e12a527779afa5
+/musenli-arbor-base:
+  en: fbd69a3ed77adff4
+  zh: 4a3f4e2275e474d3
+/musenli-arbor-base/summary:
+  en: 5fb42b1a2df46e0d
+  zh: 56a6d5fc63f488df
+/musenli-arbor-base/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-base/use-this-package:
+  en: 383b47038ef09ceb
+  zh: 49947f95e7eed1f2
+/musenli-arbor-base/use-this-package/a-minimal-custom-profile:
+  en: 87fc13f588596b3e
+  zh: 5a7b88923fc2be51
+/musenli-arbor-base/use-this-package/what-you-get:
+  en: 15b297e56c1c5c14
+  zh: 99d19e36fe1931dd
+/musenli-arbor-base/use-this-package/shell-tools-per-platform:
+  en: 2dce12f82d6ee955
+  zh: d4599eb899a3cd88
+/musenli-arbor-base/use-this-package/changing-the-defaults:
+  en: b376ef4d0d0799d3
+  zh: f02eafd50e8efdc9
+/musenli-arbor-base/understand-the-implementation:
+  en: 094cfca8e26a0042
+  zh: de435e3e38420c01
+/musenli-arbor-base/understand-the-implementation/composition-mechanics:
+  en: bf6267d845f3d5a4
+  zh: b4178abe3f411a2e
+/musenli-arbor-base/understand-the-implementation/platform-gating:
+  en: cb14ccbfa405cc46
+  zh: 56de037ac7751cd1
+/musenli-arbor-base/understand-the-implementation/source-map:
+  en: a8efda71d444155e
+  zh: c8221593709fbb99
+/musenli-arbor-base/further-exploration:
+  en: 23a4ae05afaf229d
+  zh: 78170ec94688c142
+/musenli-arbor-base/model-experience:
+  en: f6c4d2609b5f4bb6
+  zh: 869a9565a133fb01
+/musenli-arbor-base/model-experience/kv-cache-effect:
+  en: e6e907c99df7cd0a
+  zh: f19f2f84a5f95177
+/musenli-arbor-base/known-limitations-and-deferred-work:
+  en: 7f67fd50d4b8bf7f
+  zh: 4169cc3bfa828ddd
+/musenli-arbor-base/known-limitations-and-deferred-work/dev-note:
+  en: ca037cb236aa841a
+  zh: e06f3899be43b572

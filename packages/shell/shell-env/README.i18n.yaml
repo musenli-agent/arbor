@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shell/shell-env/README.md
+/:
+  en: d595c486a1f16000
+  zh: a0dbd2ead0b62d99
+/musenli-arbor-shell-env:
+  en: 115a6c0e29f9173c
+  zh: 3382fe4a11c8e5db
+/musenli-arbor-shell-env/summary:
+  en: 2e27dc79182d212b
+  zh: 071cc954a5bd6a7e
+/musenli-arbor-shell-env/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-shell-env/use-this-package:
+  en: 4229f50675136a44
+  zh: 0385955d59cb06c4
+/musenli-arbor-shell-env/use-this-package/what-every-shell-call-receives:
+  en: 36ff3e1abbd5b8b3
+  zh: 55d5e548769fc458
+/musenli-arbor-shell-env/use-this-package/adding-your-own-environment-facts:
+  en: 07ea10fbfd2529e1
+  zh: 39b82971cd7ac4be
+/musenli-arbor-shell-env/use-this-package/choosing-the-harness-home:
+  en: ca80dd66fe1ea9d0
+  zh: b9551f4888eca67c
+/musenli-arbor-shell-env/use-this-package/what-can-go-wrong:
+  en: 385432b29e145aa8
+  zh: a282d5f77cc3ed00
+/musenli-arbor-shell-env/understand-the-implementation:
+  en: f782557ca8da3138
+  zh: e8f0082b9692cacc
+/musenli-arbor-shell-env/understand-the-implementation/design-philosophy:
+  en: 69fb9f1d0b2872d6
+  zh: 406c1f0936762345
+/musenli-arbor-shell-env/understand-the-implementation/source-map:
+  en: da18240c8c1dc687
+  zh: a854ddaca8953832
+/musenli-arbor-shell-env/understand-the-implementation/collection:
+  en: 0c2d7d5b2131630f
+  zh: b44d4f0ddf89421b
+/musenli-arbor-shell-env/further-exploration:
+  en: fc078e20a4ba837c
+  zh: 0ee959231becc123
+/musenli-arbor-shell-env/model-experience:
+  en: a75ec2210fc8289f
+  zh: 2f85798dfa774fd1
+/musenli-arbor-shell-env/model-experience/kv-cache-effect:
+  en: e95e649f0410fa75
+  zh: b3d64877420b4c0d
+/musenli-arbor-shell-env/known-limitations-and-deferred-work:
+  en: 5d06a69d02ab164f
+  zh: 5fed379f2c83115a
+/musenli-arbor-shell-env/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

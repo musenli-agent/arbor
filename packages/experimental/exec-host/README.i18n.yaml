@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/exec-host/README.md
+/:
+  en: 9e8d97f65c444b79
+  zh: a716aba5f927c7a3
+/musenli-arbor-exec-host:
+  en: 706b02ed5a9ba2c0
+  zh: 31b5735e525b5654
+/musenli-arbor-exec-host/summary:
+  en: 6c9e35dfd8474ab4
+  zh: 599a097449489917
+/musenli-arbor-exec-host/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5b6bd00fce5371c3
+/musenli-arbor-exec-host/use-this-package:
+  en: bf77fece95ca56a2
+  zh: 72b18e055d8c3006
+/musenli-arbor-exec-host/use-this-package/configuration:
+  en: 2ada125bd4c1e003
+  zh: bdb2b4ff6ebd0300
+/musenli-arbor-exec-host/use-this-package/registry-and-execution:
+  en: a001bc502b5448b4
+  zh: 255ea0c3c948a50f
+/musenli-arbor-exec-host/use-this-package/cancellation-and-failures:
+  en: 01179cdf1a4ccb98
+  zh: 94877a2d704be434
+/musenli-arbor-exec-host/use-this-package/copy-one-file:
+  en: 1191b0d3f1390939
+  zh: 597e365117d4285c
+/musenli-arbor-exec-host/use-this-package/execution-daemon:
+  en: fc93cb3067afc4fe
+  zh: 4006c5a417cd7d2e
+/musenli-arbor-exec-host/understand-the-implementation:
+  en: bdc73194c0dc54ee
+  zh: fe80493926fd27f5
+/musenli-arbor-exec-host/further-exploration:
+  en: 3cbbb1909af0c3e7
+  zh: 244d2c7017c0ff3c
+/musenli-arbor-exec-host/model-experience:
+  en: b12cc620ea5b8d5b
+  zh: fa43a21045455a2d
+/musenli-arbor-exec-host/model-experience/kv-cache-effect:
+  en: 4f912e6f343086de
+  zh: e47433bfe6f08594
+/musenli-arbor-exec-host/known-limitations-and-deferred-work:
+  en: e9069ffc237db6af
+  zh: d6c0bada5e8b967f
+/musenli-arbor-exec-host/known-limitations-and-deferred-work/dev-note:
+  en: 5e19906a3406b890
+  zh: 8fefcc69bb469071

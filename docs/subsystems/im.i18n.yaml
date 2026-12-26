@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for im.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/im.md
+/im-automation:
+  en: 08954333633f2979
+  zh: 762f6c9ac451a5e8
+/im-automation/references-and-results:
+  en: fcc1a2d6897f4816
+  zh: 17f61498b0a1da25
+/im-automation/publication-resources:
+  en: 8246c8ab044a7cb1
+  zh: 87952585dfebc270
+/im-automation/session-attribution-and-durable-state:
+  en: d76cd7852b7be2a3
+  zh: f8a66438176df92d
+/im-automation/cordis-api:
+  en: fada7691badd06af
+  zh: fada7691badd06af

@@ -1,0 +1,96 @@
+# Keyless replay for padded persistent PowerShell completion frames.
+- id: llm-deepseek
+  name: '@musenli/arbor-llm-deepseek-api-key'
+  disabled: true
+
+- insert:
+    - id: llm-replay
+      name: '@musenli/arbor-llm-replay'
+      config:
+        providers:
+          - id: deepseek-official
+            name: DeepSeek
+            models:
+              - id: deepseek-v4-pro
+
+- insert:
+    - id: terminal
+      name: '@musenli/arbor-terminal'
+
+- id: sandbox-policy
+  name: '@musenli/arbor-sandbox-policy'
+  config:
+    mode: danger-full-access
+    workspaceRoot: !!js process.cwd()
+
+- id: subprocess
+  name: '@musenli/arbor-subprocess-local'
+
+- insert:
+    - id: padded-pwsh-backend
+      name: './pwsh-snapshot-backend.mjs'
+
+- id: agent-default-model
+  name: '@musenli/arbor-agent-default-model'
+  config:
+    provider: deepseek-official
+    model: deepseek-v4-pro
+
+- id: session-persistence-jsonl
+  name: '@musenli/arbor-session-persistence-jsonl'
+  config:
+    root: !!js dshHomePath('sessions')
+    compression: none
+
+- id: agent-instructions
+  name: '@musenli/arbor-agent-instructions'
+  disabled: true
+
+- id: system-prompt
+  name: '@musenli/arbor-system-prompt'
+  config:
+    personaPrefix: You are a concise snapshot agent.
+
+- id: tool-jobs
+  name: '@musenli/arbor-tool-jobs'
+  disabled: true
+
+- id: goal
+  name: '@musenli/arbor-goal'
+  disabled: true
+
+- id: goal-round-driver
+  name: '@musenli/arbor-goal-round-driver'
+  disabled: true
+
+- id: command-goal
+  name: '@musenli/arbor-command-goal'
+  disabled: true
+
+- id: tool-goal
+  name: '@musenli/arbor-tool-goal'
+  disabled: true
+
+- id: skill
+  name: '@musenli/arbor-skill'
+  disabled: true
+
+- id: skill-filesystem
+  name: '@musenli/arbor-skill-filesystem'
+  disabled: true
+
+- id: tool-skill
+  name: '@musenli/arbor-tool-skill'
+  disabled: true
+
+- id: upstream-skills
+  name: '@musenli/arbor-upstream-skills'
+  disabled: true
+
+- id: tool-bash
+  name: '@musenli/arbor-tool-bash'
+  disabled: true
+
+- insert:
+    - id: tool-pwsh-persistent
+      name: '@musenli/arbor-tool-pwsh-persistent'

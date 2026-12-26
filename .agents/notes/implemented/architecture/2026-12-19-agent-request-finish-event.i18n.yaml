@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-12-19-agent-request-finish-event.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-12-19-agent-request-finish-event.md
+/agent-note-one-loop-event-for-every-finished-model-request-attempt:
+  en: 5f9d45a8ca4d2f1b
+  zh: 43240fb04249d816
+/agent-note-one-loop-event-for-every-finished-model-request-attempt/problem:
+  en: ccbe3f89bde3871f
+  zh: ceb8ecd7c2ef88a8
+/agent-note-one-loop-event-for-every-finished-model-request-attempt/decision:
+  en: 2e8370592b335277
+  zh: 73b8016a10cbaf8c
+/agent-note-one-loop-event-for-every-finished-model-request-attempt/alternatives-considered:
+  en: d0970979691bdad0
+  zh: c4a99b77d02598dc
+/agent-note-one-loop-event-for-every-finished-model-request-attempt/consequences:
+  en: e16b3ee547793860
+  zh: 7d9b668cf407cdae

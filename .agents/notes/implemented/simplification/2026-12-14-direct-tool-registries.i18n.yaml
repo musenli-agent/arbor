@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-12-14-direct-tool-registries.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/simplification/2026-12-14-direct-tool-registries.md
+/agent-note-mount-native-and-ptc-tool-registries-directly:
+  en: 5b5491566e3845ad
+  zh: 2284277aa76efeed
+/agent-note-mount-native-and-ptc-tool-registries-directly/problem:
+  en: 4735f3293a3a5644
+  zh: 8ec0c94968220700
+/agent-note-mount-native-and-ptc-tool-registries-directly/decision:
+  en: bb74c67eda83c38f
+  zh: 8a873920eeb87f18
+/agent-note-mount-native-and-ptc-tool-registries-directly/alternatives-considered:
+  en: c18f651b2b2b014e
+  zh: 500727e714175bbc
+/agent-note-mount-native-and-ptc-tool-registries-directly/consequences:
+  en: 7633e9e5c8a9d7bf
+  zh: b093db5202ea589e

@@ -1,0 +1,64 @@
+{
+  "name": "@musenli/arbor-web-search-deepseek",
+  "description": "DeepSeek-backed search provider (native web_search via the Anthropic-compatible API) for the Arbor web capability seam (ctx.web)",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/web/web-search-deepseek"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-credentials": "workspace:*",
+    "@musenli/arbor-launch-environment": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-web": "workspace:*",
+    "@musenli/arbor-deepseek-auth": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-credentials": "workspace:*",
+    "@musenli/arbor-credentials-local": "workspace:*",
+    "@musenli/arbor-deepseek-account": "workspace:*",
+    "@musenli/arbor-http-proxy": "workspace:*",
+    "@musenli/arbor-launch-environment": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-llm-deepseek-account": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-web": "workspace:*",
+    "@musenli/arbor-deepseek-auth": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*"
+  }
+}

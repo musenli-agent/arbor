@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/terminal/terminal/README.md
+/:
+  en: 3d90ab1819787962
+  zh: d5279e899341168a
+/musenli-arbor-terminal:
+  en: 9a9a84e8c98be216
+  zh: dbd07b0269b59278
+/musenli-arbor-terminal/summary:
+  en: 45d29a0a05aae599
+  zh: f0caf528608abf4f
+/musenli-arbor-terminal/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-terminal/use-this-package:
+  en: 01f700b956c13424
+  zh: 997fb6d4e257f1b6
+/musenli-arbor-terminal/use-this-package/when-to-choose-it:
+  en: c4244a1757ca3584
+  zh: b6fb10e30146b347
+/musenli-arbor-terminal/use-this-package/composition:
+  en: 906932c3453cd1c7
+  zh: c5b7eaacb2cec599
+/musenli-arbor-terminal/use-this-package/what-sessions-give-you:
+  en: 6527302f4ad84cbb
+  zh: 8edc988f1d0a3cee
+/musenli-arbor-terminal/use-this-package/ownership-and-isolation:
+  en: 47820d85ea37cb36
+  zh: 857686d08af67fcb
+/musenli-arbor-terminal/use-this-package/observable-outcomes-and-failures:
+  en: 5abe256281e6d0ec
+  zh: 7a1cbefd9555e286
+/musenli-arbor-terminal/understand-the-implementation:
+  en: 0d0669b98b14a3dd
+  zh: 57416c205270e4e1
+/musenli-arbor-terminal/understand-the-implementation/design-concept:
+  en: 6bae42fb7275816f
+  zh: 5f75e1b26074108c
+/musenli-arbor-terminal/understand-the-implementation/source-map:
+  en: 3ab5d082aa13d500
+  zh: e97b962d02e474b7
+/musenli-arbor-terminal/understand-the-implementation/data-model-and-lifecycle:
+  en: a2adfa2708882e19
+  zh: 002f257fd8c4addb
+/musenli-arbor-terminal/understand-the-implementation/ownership-and-cleanup-rules:
+  en: 3c977ec7192623b1
+  zh: 78d14a23e087808a
+/musenli-arbor-terminal/understand-the-implementation/send-reservation:
+  en: b80a540215116c43
+  zh: 1dc651d09ceb4b15
+/musenli-arbor-terminal/further-exploration:
+  en: 76df30347c191316
+  zh: f67c4d930ec52dbc
+/musenli-arbor-terminal/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-terminal/model-experience/indirect-consumer:
+  en: a601a3c4f5b848cd
+  zh: ec617f79f706aaa1
+/musenli-arbor-terminal/model-experience/indirect-consumer/what-the-model-sees:
+  en: 3efb55ba26406cbd
+  zh: 536fd60a9ec9a1ba
+/musenli-arbor-terminal/model-experience/indirect-consumer/token-effect:
+  en: 477da21b0a5be3a6
+  zh: 3ae1d37fe671ef96
+/musenli-arbor-terminal/model-experience/indirect-consumer/kv-cache-effect:
+  en: cd616a726cd45d2e
+  zh: 2fec353d99e4136e
+/musenli-arbor-terminal/known-limitations-and-deferred-work:
+  en: a133ebc47a4df34f
+  zh: 9bb949487ee566d5
+/musenli-arbor-terminal/known-limitations-and-deferred-work/dev-note:
+  en: 133fb8d0b056f61e
+  zh: 7469a28eb5620a55
+/musenli-arbor-terminal/known-limitations-and-deferred-work/dev-note/undecided-directions:
+  en: 3c5203a9c40a38ef
+  zh: a7660ca08bd0d279

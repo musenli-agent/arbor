@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/api/workspace-files/README.md
+/:
+  en: 88ffd65a9dc0a8ac
+  zh: 7997fdfe0a5dc992
+/musenli-arbor-api-workspace-files:
+  en: b4240ec56867aef0
+  zh: af6245a9282e9528
+/musenli-arbor-api-workspace-files/summary:
+  en: c2b4fa02e7a7834e
+  zh: e153c1c6e11a4074
+/musenli-arbor-api-workspace-files/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-api-workspace-files/use-this-package:
+  en: 4d303bf53325f910
+  zh: 118406ed5e32e883
+/musenli-arbor-api-workspace-files/use-this-package/addressing-and-paths:
+  en: d18a14fcc7d294d8
+  zh: ddfc2d198d994366
+/musenli-arbor-api-workspace-files/use-this-package/pages:
+  en: 9cd68b8be3390c80
+  zh: 26049ce447f00452
+/musenli-arbor-api-workspace-files/use-this-package/binary-reads:
+  en: 93ca9e832fbfd632
+  zh: 69412adba259c6f8
+/musenli-arbor-api-workspace-files/use-this-package/file-read-and-directory-checks:
+  en: ad31392bbb93729b
+  zh: 2d109b34f29848b7
+/musenli-arbor-api-workspace-files/use-this-package/search:
+  en: 0ebfcad30b5dcd5c
+  zh: 8f1057085664a2c4
+/musenli-arbor-api-workspace-files/use-this-package/the-change-feed:
+  en: 8bd2d820a512d461
+  zh: 0614ddd842ae7526
+/musenli-arbor-api-workspace-files/use-this-package/configuration:
+  en: 6f986cd7f2a60bce
+  zh: a77d7c3de71467b8
+/musenli-arbor-api-workspace-files/use-this-package/failures:
+  en: c53d597c8f255e69
+  zh: 1e00318f9a34f3bb
+/musenli-arbor-api-workspace-files/use-this-package/client-file-resources:
+  en: e885b509922628e1
+  zh: e508d0842d5c96e7
+/musenli-arbor-api-workspace-files/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: ce1d25bffb6948cd
+/musenli-arbor-api-workspace-files/understand-the-implementation/design-concept:
+  en: 876dc5f76e7a4c88
+  zh: caecd67d2c2ad6c0
+/musenli-arbor-api-workspace-files/understand-the-implementation/source-map:
+  en: 1399737f3b324fb2
+  zh: b93e2d0e24b4f540
+/musenli-arbor-api-workspace-files/further-exploration:
+  en: d3e02f954956c4f1
+  zh: f06dedbacc0f8126
+/musenli-arbor-api-workspace-files/model-experience:
+  en: 37b4264c8301323f
+  zh: 74ea89b3383ff7da
+/musenli-arbor-api-workspace-files/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: 03126f3b1aac5859
+/musenli-arbor-api-workspace-files/known-limitations-and-deferred-work:
+  en: c115d92391b876cb
+  zh: 4d2d93080af6d4f7
+/musenli-arbor-api-workspace-files/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

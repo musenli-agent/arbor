@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/extensions/creation-recommendations/README.md
+/:
+  en: dca7dd27c5f2c369
+  zh: 00d34e3837bed75a
+/musenli-arbor-creation-recommendations:
+  en: ba43a4a73b87dc63
+  zh: f2464eed4b7e3368
+/musenli-arbor-creation-recommendations/summary:
+  en: d67a5c1099dee1d5
+  zh: 3cc12e9c64654da9
+/musenli-arbor-creation-recommendations/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: b00dddf4c88f0a45
+/musenli-arbor-creation-recommendations/use-this-package:
+  en: 6e758ef2d3000c73
+  zh: df97db85a1d9b747
+/musenli-arbor-creation-recommendations/use-this-package/outcomes-and-recovery:
+  en: b982d1f06cea0fb2
+  zh: e25904efe51bbbd5
+/musenli-arbor-creation-recommendations/understand-the-implementation:
+  en: fede2ca09712cc41
+  zh: fc435fca56f75d08
+/musenli-arbor-creation-recommendations/further-exploration:
+  en: 41e274b701f6c320
+  zh: f0d613c383ad4594
+/musenli-arbor-creation-recommendations/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-creation-recommendations/model-experience/creation-recommendations:
+  en: b950fbe9f29693d4
+  zh: 2dd7edb2d1c72941
+/musenli-arbor-creation-recommendations/model-experience/creation-recommendations/what-the-model-sees:
+  en: b584bef482e2f4fb
+  zh: 564d033a06415e40
+/musenli-arbor-creation-recommendations/model-experience/creation-recommendations/token-effect:
+  en: b57310e8865885e7
+  zh: c481b701021196ec
+/musenli-arbor-creation-recommendations/model-experience/creation-recommendations/kv-cache-effect:
+  en: b179e5e4f0c134cf
+  zh: 2c322100839f1ed1
+/musenli-arbor-creation-recommendations/known-limitations-and-deferred-work:
+  en: 050ddfd5fb5a44d5
+  zh: a72f10742d8e665a
+/musenli-arbor-creation-recommendations/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

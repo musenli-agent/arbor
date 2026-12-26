@@ -1,0 +1,124 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/schedule/schedule/README.md
+/:
+  en: e969ee395f6b7c28
+  zh: f860753b409ba6b3
+/musenli-arbor-schedule:
+  en: bc5ab5d5ffddd11e
+  zh: 1dec15024bcdf884
+/musenli-arbor-schedule/summary:
+  en: 0e2b1edae18118aa
+  zh: 97d443780e929856
+/musenli-arbor-schedule/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 1db86285abf6c499
+/musenli-arbor-schedule/use-this-package:
+  en: 66837cbc910c3b08
+  zh: ee65d5f7eda5dca5
+/musenli-arbor-schedule/understand-the-implementation:
+  en: 2eff756820c6825c
+  zh: df7fab103eeb9545
+/musenli-arbor-schedule/understand-the-implementation/configuration-and-management-api:
+  en: b57679925b8b6e51
+  zh: a74bca5566ff8d8f
+/musenli-arbor-schedule/understand-the-implementation/storage-format-and-upgrades:
+  en: 9ee5f93f20a62be1
+  zh: db9a118f7936ef73
+/musenli-arbor-schedule/understand-the-implementation/storage-format-and-upgrades/timing-record-fields:
+  en: 3d5b384bf86b55fb
+  zh: 9a84d05ac2ed6bc7
+/musenli-arbor-schedule/understand-the-implementation/storage-format-and-upgrades/when-stored-tasks-upgrade:
+  en: 97df2bf6514c890c
+  zh: a830f948048dec2e
+/musenli-arbor-schedule/understand-the-implementation/storage-format-and-upgrades/future-versions:
+  en: 6c8863d954e5ee36
+  zh: 8888b64171ea68e3
+/musenli-arbor-schedule/understand-the-implementation/dispatch-and-lifecycle:
+  en: fa7472600b8be0c6
+  zh: f0f809bb147f39d0
+/musenli-arbor-schedule/understand-the-implementation/source-delivery:
+  en: abadb5b03969d038
+  zh: c4ba34710df23151
+/musenli-arbor-schedule/further-exploration:
+  en: ac3059957099e678
+  zh: ffa87de4011b4397
+/musenli-arbor-schedule/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-schedule/model-experience/tool-schemas-in-mounted-presets:
+  en: 097a655a88e2a9f2
+  zh: 6612c58808186b1e
+/musenli-arbor-schedule/model-experience/tool-schemas-in-mounted-presets/what-the-model-sees:
+  en: b735c677db76f9a2
+  zh: 5fb612011f5ef428
+/musenli-arbor-schedule/model-experience/tool-schemas-in-mounted-presets/token-effect:
+  en: ae0eb4d2609d4329
+  zh: 4fe0a26e37c272dc
+/musenli-arbor-schedule/model-experience/tool-schemas-in-mounted-presets/kv-cache-effect:
+  en: 7bf33bbe17e1da03
+  zh: 2af9a2f842b4f430
+/musenli-arbor-schedule/model-experience/tool-results-after-management-calls:
+  en: 2a940dee68296bc7
+  zh: 5ad3f71bd69b3c4c
+/musenli-arbor-schedule/model-experience/tool-results-after-management-calls/what-the-model-sees:
+  en: fb19da4e5d5420d2
+  zh: e5011c67995da1f4
+/musenli-arbor-schedule/model-experience/tool-results-after-management-calls/token-effect:
+  en: b538367888e60b2a
+  zh: 04aa3dd1ba691aec
+/musenli-arbor-schedule/model-experience/tool-results-after-management-calls/kv-cache-effect:
+  en: 589d2d6339da0b7d
+  zh: 6ae3a992abe1a91a
+/musenli-arbor-schedule/model-experience/due-reminders-in-the-target-session:
+  en: bcb172c9e1b1d958
+  zh: 0f09b31223e14fb7
+/musenli-arbor-schedule/model-experience/due-reminders-in-the-target-session/what-the-model-sees:
+  en: 98a8f7d8ee457ee0
+  zh: b6603cb2c163f152
+/musenli-arbor-schedule/model-experience/due-reminders-in-the-target-session/what-the-model-sees/one-shot-framing:
+  en: d8635e0075bacc3f
+  zh: 685e16d812319f85
+/musenli-arbor-schedule/model-experience/due-reminders-in-the-target-session/what-the-model-sees/batch-framing:
+  en: 97696a06565526bd
+  zh: d642d26efb33fce8
+/musenli-arbor-schedule/model-experience/due-reminders-in-the-target-session/token-effect:
+  en: 00b9dd5a0266f97d
+  zh: 7b518b4fcdc3ad0b
+/musenli-arbor-schedule/model-experience/due-reminders-in-the-target-session/kv-cache-effect:
+  en: 7f75bfa484baaa5f
+  zh: 1bef5e75aeb4c731
+/musenli-arbor-schedule/model-experience/source-observations-in-the-target-session:
+  en: 1dd9c7bbe4e5fa35
+  zh: d0bf99647f26e523
+/musenli-arbor-schedule/model-experience/source-observations-in-the-target-session/what-the-model-sees:
+  en: eeec11818f3e7373
+  zh: cf04343a7573b5bb
+/musenli-arbor-schedule/model-experience/source-observations-in-the-target-session/token-effect:
+  en: 9223a6de10b1d5fb
+  zh: 8814c97228796288
+/musenli-arbor-schedule/model-experience/source-observations-in-the-target-session/kv-cache-effect:
+  en: aaef9758ec0dff30
+  zh: 972f37c55f3924d3
+/musenli-arbor-schedule/model-experience/change-notices-in-involved-sessions:
+  en: 4c6fcd0b338a4fc7
+  zh: 77a94c6c6f77d38d
+/musenli-arbor-schedule/model-experience/change-notices-in-involved-sessions/what-the-model-sees:
+  en: 7d076db63ac4e170
+  zh: b33cde17afd45256
+/musenli-arbor-schedule/model-experience/change-notices-in-involved-sessions/what-the-model-sees/change-notice-framing:
+  en: a087f75cf359234a
+  zh: cdd46e0554317e5f
+/musenli-arbor-schedule/model-experience/change-notices-in-involved-sessions/token-effect:
+  en: 147b2a6688f450c2
+  zh: 492e3b90c68c2746
+/musenli-arbor-schedule/model-experience/change-notices-in-involved-sessions/kv-cache-effect:
+  en: ded4518f433d2ed9
+  zh: 8a9fb97f9926189c
+/musenli-arbor-schedule/known-limitations-and-deferred-work:
+  en: 04c9146348ff703d
+  zh: c2e6775c965d8548
+/musenli-arbor-schedule/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

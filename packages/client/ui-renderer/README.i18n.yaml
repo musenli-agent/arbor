@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-renderer/README.md
+/:
+  en: 3e68c1f3460bbd54
+  zh: 205f8a833e01141b
+/musenli-arbor-client-ui-renderer:
+  en: 04052df9bc15c547
+  zh: be1abd6bfe0f160b
+/musenli-arbor-client-ui-renderer/summary:
+  en: afe7b5a543751338
+  zh: e32fe787a82c17d6
+/musenli-arbor-client-ui-renderer/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-renderer/use-this-package:
+  en: 0ff0be8987cc2f32
+  zh: f9cefd4be434738c
+/musenli-arbor-client-ui-renderer/use-this-package/what-mounting-does:
+  en: d6f0d5c795be936a
+  zh: dfbc8b6e1b7c646c
+/musenli-arbor-client-ui-renderer/use-this-package/for-business-plugins:
+  en: 197c17930f44e13b
+  zh: e4cf607f09abb82a
+/musenli-arbor-client-ui-renderer/use-this-package/scope-one-package-s-styles:
+  en: e86ccc6aae248111
+  zh: dc4d8e69c037373a
+/musenli-arbor-client-ui-renderer/understand-the-implementation:
+  en: 0de0a8ad857b93f6
+  zh: 98a0fae2d6606a7d
+/musenli-arbor-client-ui-renderer/understand-the-implementation/activation-and-mount:
+  en: b19992fdc2dcb485
+  zh: 0ae1394d9d6b8810
+/musenli-arbor-client-ui-renderer/understand-the-implementation/slot-bindings:
+  en: 6ab26cf5744a23d4
+  zh: 84a531322a724a84
+/musenli-arbor-client-ui-renderer/understand-the-implementation/identity:
+  en: eacf6fb6674d0172
+  zh: 3b110f2d96179a14
+/musenli-arbor-client-ui-renderer/further-exploration:
+  en: 59102a706b2e8a7c
+  zh: 15d1252a9d6c48c0
+/musenli-arbor-client-ui-renderer/model-experience:
+  en: ca4e29db08d34e6d
+  zh: de6ec680414b1d54
+/musenli-arbor-client-ui-renderer/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/musenli-arbor-client-ui-renderer/known-limitations-and-deferred-work:
+  en: fbf0e9a88a5ea067
+  zh: 7d2ef260bced1988
+/musenli-arbor-client-ui-renderer/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

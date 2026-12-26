@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-conversation/README.md
+/:
+  en: 0ca51f37788dcbdb
+  zh: 14d73c6bc8d4e17f
+/musenli-arbor-client-ui-conversation:
+  en: bcf810b468a1f4e4
+  zh: b13adc2644925bdb
+/musenli-arbor-client-ui-conversation/summary:
+  en: 8811c28013fdc6dc
+  zh: 0a86edc422b38ba8
+/musenli-arbor-client-ui-conversation/table-of-contents:
+  en: eef4f18c3972ccc4
+  zh: 6be65c6ac84ce497
+/musenli-arbor-client-ui-conversation/conversation-assembly:
+  en: 5cd3fa45fd4cec1b
+  zh: 0f4a67216c6d6701
+/musenli-arbor-client-ui-conversation/sent-user-text:
+  en: 6910ed68445fa10f
+  zh: 771df68d596f2b3d
+/musenli-arbor-client-ui-conversation/shell-and-standard-props:
+  en: 3e5341668c11f55c
+  zh: 697a44c61d55c62e
+/musenli-arbor-client-ui-conversation/shell-and-standard-props/control-geometry:
+  en: 876be274c65b56d9
+  zh: c3adbf5a16e0e38e
+/musenli-arbor-client-ui-conversation/temporary-composer-entries:
+  en: 52dc41e0b83d507c
+  zh: 267e29eae22955e4
+/musenli-arbor-client-ui-conversation/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-client-ui-conversation/model-experience/manual-continuation-request:
+  en: 6a7ae99570c9c007
+  zh: 26e86063e97d82c7
+/musenli-arbor-client-ui-conversation/model-experience/manual-continuation-request/what-the-model-sees:
+  en: 017391d7ad0f9eb7
+  zh: 2693ed29d44b1164
+/musenli-arbor-client-ui-conversation/model-experience/manual-continuation-request/token-effect:
+  en: 517c56dbd522c929
+  zh: 55fa3a02d026e36a
+/musenli-arbor-client-ui-conversation/model-experience/manual-continuation-request/kv-cache-effect:
+  en: f8621bbc481c26ae
+  zh: 5be844989dc80803
+/musenli-arbor-client-ui-conversation/known-limitations-and-deferred-work:
+  en: 03842bd77fe68d6d
+  zh: 760cf3dbb8ab3247
+/musenli-arbor-client-ui-conversation/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

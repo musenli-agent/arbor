@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/host/authentication-desktop/README.md
+/:
+  en: 31484da58ba0fa12
+  zh: 1ba978273620bf0f
+/musenli-arbor-host-authentication-desktop:
+  en: 16a7e5a254dc039c
+  zh: de97603683a9746d
+/musenli-arbor-host-authentication-desktop/summary:
+  en: 2beda6371f4c6463
+  zh: afdb9ecabd6f3eb1
+/musenli-arbor-host-authentication-desktop/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: f84d50f3f752145c
+/musenli-arbor-host-authentication-desktop/use-this-package:
+  en: c0dfd277059a1a93
+  zh: 8d6b1822f574de14
+/musenli-arbor-host-authentication-desktop/understand-the-implementation:
+  en: 112bb778aa53a343
+  zh: 1c51280524d4cf32
+/musenli-arbor-host-authentication-desktop/further-exploration:
+  en: 4a05ce2694b6475d
+  zh: 3695e46f7dca514b
+/musenli-arbor-host-authentication-desktop/model-experience:
+  en: afca588fd56333d6
+  zh: 3b7c196ac96f56d9
+/musenli-arbor-host-authentication-desktop/model-experience/kv-cache-effect:
+  en: bc510c5c25c0204f
+  zh: 55366b46ba23f1eb
+/musenli-arbor-host-authentication-desktop/known-limitations-and-deferred-work:
+  en: be88a23eed13dc51
+  zh: 9b399741e8be49c3
+/musenli-arbor-host-authentication-desktop/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

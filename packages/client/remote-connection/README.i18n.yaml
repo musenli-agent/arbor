@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/remote-connection/README.md
+/:
+  en: da9b40b15dbf1306
+  zh: 67fcfed98a961f88
+/musenli-arbor-client-remote-connection:
+  en: 18898fe7fc7f2902
+  zh: 400260eb85a27e26
+/musenli-arbor-client-remote-connection/summary:
+  en: 6f43444b88f0b1ac
+  zh: 46cf92c078350c5e
+/musenli-arbor-client-remote-connection/table-of-contents:
+  en: cb4114e511d9a1bb
+  zh: e114ec11dac86de9
+/musenli-arbor-client-remote-connection/use-this-package:
+  en: 45b0fa43cfb2b944
+  zh: 34ae8dbf147efb08
+/musenli-arbor-client-remote-connection/authentication-and-failures:
+  en: bbdc22cf1cc690bf
+  zh: 9fbf690f0c1a2268
+/musenli-arbor-client-remote-connection/pairing-requests:
+  en: ba3cf1c478542fb2
+  zh: 53b45cd2eb369aff
+/musenli-arbor-client-remote-connection/add-settings-options:
+  en: 09cb4d0c453e394c
+  zh: f6a438da3e471ffa
+/musenli-arbor-client-remote-connection/replace-the-settings-panel:
+  en: bd587e062413f32d
+  zh: 8f6249e76d682904
+/musenli-arbor-client-remote-connection/further-exploration:
+  en: 051e0b44daf6d8f2
+  zh: 86bd27ff664f6981
+/musenli-arbor-client-remote-connection/model-experience:
+  en: 2c60f5547f835f44
+  zh: 47ade6e0a0b55b15
+/musenli-arbor-client-remote-connection/model-experience/kv-cache-effect:
+  en: 4f912e6f343086de
+  zh: e5435b3281ad1820
+/musenli-arbor-client-remote-connection/known-limitations-and-deferred-work:
+  en: 19f585f85be24057
+  zh: 4b0197cf9cc4efb3
+/musenli-arbor-client-remote-connection/known-limitations-and-deferred-work/dev-note:
+  en: b836f01bd0bceb4a
+  zh: 25e979141fbe5501

@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/session-search/README.md
+/:
+  en: c8e3f38d9f1a4e2f
+  zh: 0ece950cf48261a1
+/musenli-arbor-experimental-session-search:
+  en: 93abe523f36bd3f2
+  zh: 7f89fd8352e32b65
+/musenli-arbor-experimental-session-search/summary:
+  en: 48dc19167b0f5af0
+  zh: 0d3c8aa24ab867e4
+/musenli-arbor-experimental-session-search/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 988e839059414d27
+/musenli-arbor-experimental-session-search/use-this-package:
+  en: cd6af65f81a11bd6
+  zh: a4214ddd41e337f4
+/musenli-arbor-experimental-session-search/understand-the-implementation:
+  en: b9f90dadb0c5b02a
+  zh: 45f0470f75d910e0
+/musenli-arbor-experimental-session-search/further-exploration:
+  en: 26e4319a1b62c83a
+  zh: 3223163322f2c46f
+/musenli-arbor-experimental-session-search/model-experience:
+  en: 22a26b47f9b00006
+  zh: ce5aa56d42b32d5f
+/musenli-arbor-experimental-session-search/model-experience/kv-cache-effect:
+  en: 9498c21a4b325c90
+  zh: f55e8143be056e6a
+/musenli-arbor-experimental-session-search/known-limitations-and-deferred-work:
+  en: 5ba4aae8ef1f62d2
+  zh: a7599243880f7482
+/musenli-arbor-experimental-session-search/known-limitations-and-deferred-work/dev-note:
+  en: 279d01435256cd2a
+  zh: 83780964e5de2f54

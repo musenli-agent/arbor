@@ -1,0 +1,85 @@
+{
+  "name": "@musenli/arbor-sdk-minimal",
+  "description": "The standalone minimal SDK profile bundle: JSON-RPC, one DeepSeek adapter, persistent shell, and JSONL sessions",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/bundle/sdk-minimal"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "arbor": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@musenli/arbor-cordis-plugin-timer": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-attachment-local": "workspace:*",
+    "@musenli/arbor-compaction-basic": "workspace:*",
+    "@musenli/arbor-compaction-image-offload": "workspace:*",
+    "@musenli/arbor-deepseek-llm-api-extensions": "workspace:*",
+    "@musenli/arbor-jobs-local": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-llm-deepseek-api-key": "workspace:*",
+    "@musenli/arbor-llm-retry": "workspace:*",
+    "@musenli/arbor-mcp-resources": "workspace:*",
+    "@musenli/arbor-plugin-package-inventory-deepseek": "workspace:*",
+    "@musenli/arbor-sandbox-local": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-sdk-app": "workspace:*",
+    "@musenli/arbor-sdk-jsonrpc-server": "workspace:*",
+    "@musenli/arbor-session-checkpoint-policy": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*",
+    "@musenli/arbor-session-log-deepseek": "workspace:*",
+    "@musenli/arbor-session-persistence-jsonl": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-title": "workspace:*",
+    "@musenli/arbor-subprocess-local": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-terminal": "workspace:*",
+    "@musenli/arbor-terminal-bash": "workspace:*",
+    "@musenli/arbor-token-meter": "workspace:*",
+    "@musenli/arbor-tool-bash-persistent": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tool-fs": "workspace:*",
+    "@musenli/arbor-tool-pwsh-persistent": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-working-directory": "workspace:*",
+    "@musenli/arbor-working-directory-context": "workspace:*",
+    "@musenli/arbor-fs-local": "workspace:*",
+    "@musenli/arbor-deepseek-auth": "workspace:*"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  }
+}

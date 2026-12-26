@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.4.0-alpha.1/job-registry-detach/guide.md
+/:
+  en: 1c9f19d102405175
+  zh: 5f60b58375a92518
+/implement-jobregistry-detach-and-handle-detached-events:
+  en: c58ceeacd39ff4f4
+  zh: 1ce73332cc201b22
+/implement-jobregistry-detach-and-handle-detached-events/change:
+  en: e69433b96b4ec84b
+  zh: 7dd962030a59a3b4
+/implement-jobregistry-detach-and-handle-detached-events/migration:
+  en: f565d148dc1a507f
+  zh: 5c59c0239cf82138

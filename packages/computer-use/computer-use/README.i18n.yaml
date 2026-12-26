@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/computer-use/computer-use/README.md
+/:
+  en: 5c5d7b5f1329ac1b
+  zh: b68d332df957109f
+/musenli-arbor-computer-use:
+  en: bfe08f7123438e73
+  zh: 49f792527d592db1
+/musenli-arbor-computer-use/summary:
+  en: 82a55c3be397b557
+  zh: bdbf7c665b0fa1fd
+/musenli-arbor-computer-use/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 405b30feaf48c087
+/musenli-arbor-computer-use/use-this-package:
+  en: e71f10f5074cfdda
+  zh: a7a406d22112807e
+/musenli-arbor-computer-use/understand-the-implementation:
+  en: 181679887837591a
+  zh: cc2e96766ce0aa63
+/musenli-arbor-computer-use/further-exploration:
+  en: ec57bcaaf2e3b948
+  zh: d3d70b33b1494106
+/musenli-arbor-computer-use/model-experience:
+  en: 8780c250dfaefaaa
+  zh: 1c4b3598a131fb65
+/musenli-arbor-computer-use/model-experience/kv-cache-effect:
+  en: 0cc866a67a19d08b
+  zh: e1c3bb5ee2fed596
+/musenli-arbor-computer-use/known-limitations-and-deferred-work:
+  en: d41a9ed15a4f5c68
+  zh: 70cb7361136e314f
+/musenli-arbor-computer-use/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 6c5f9788c6536776

@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/headless/README.md
+/:
+  en: c4ef4a2767da48c2
+  zh: b4bae483bd4def99
+/musenli-arbor-headless:
+  en: c403206d7d1157e5
+  zh: 64297be6c06df3d3
+/musenli-arbor-headless/summary:
+  en: da70977bc5958350
+  zh: 1da8b4a1b869d520
+/musenli-arbor-headless/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-headless/use-this-package:
+  en: 4447012f4c84100d
+  zh: faf579ae9f04c096
+/musenli-arbor-headless/use-this-package/running-a-one-shot-task:
+  en: d843a0fcf1b223e7
+  zh: 876c5d2aac978ab7
+/musenli-arbor-headless/use-this-package/credentials:
+  en: e5f5ecede78392bf
+  zh: 9e604b0a5d1b0a67
+/musenli-arbor-headless/use-this-package/choosing-the-session-identity:
+  en: b92e8a863f332910
+  zh: 6e9a18b919f742f8
+/musenli-arbor-headless/use-this-package/supervising-implementation-tasks:
+  en: c7e96449f75266f7
+  zh: 688400809895a728
+/musenli-arbor-headless/use-this-package/experimental-auto-review:
+  en: 108a586c72d3df97
+  zh: 7c77cf0023c7de92
+/musenli-arbor-headless/use-this-package/machine-readable-output:
+  en: ed591d1455261bba
+  zh: 32d50180f42dfdba
+/musenli-arbor-headless/use-this-package/when-to-use-it:
+  en: 1a0aaa2435f93a1c
+  zh: 6d5538a7807dcd41
+/musenli-arbor-headless/use-this-package/help-and-task-errors:
+  en: cb1d2a775f917ba0
+  zh: a010cc16a2bb12f1
+/musenli-arbor-headless/understand-the-implementation:
+  en: be1b73a6d0ee3902
+  zh: bdba099685d68b27
+/musenli-arbor-headless/understand-the-implementation/run-flow:
+  en: 041238b8d51cc82f
+  zh: e387834664843fcf
+/musenli-arbor-headless/understand-the-implementation/patch-surface-over-base:
+  en: 20c2bf272aeeb49b
+  zh: afdfa461d1713086
+/musenli-arbor-headless/understand-the-implementation/exit-mapping:
+  en: a06c92ac06f21d4e
+  zh: 64252b12a5487653
+/musenli-arbor-headless/understand-the-implementation/source-map:
+  en: 07a98230d7fcd48c
+  zh: 9c48eee12c386a4e
+/musenli-arbor-headless/further-exploration:
+  en: c8791a29ca26fc38
+  zh: 0eba72ce76f478fe
+/musenli-arbor-headless/model-experience:
+  en: c5a0991833f64dd7
+  zh: 46f9feb255778f11
+/musenli-arbor-headless/model-experience/kv-cache-effect:
+  en: 0b0f74b412c7c6d8
+  zh: 6e8f918d0c4bf342
+/musenli-arbor-headless/known-limitations-and-deferred-work:
+  en: a39fbf02cc7aa589
+  zh: 9f2ebbe7836415f8
+/musenli-arbor-headless/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

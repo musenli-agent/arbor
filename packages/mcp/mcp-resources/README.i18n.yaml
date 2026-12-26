@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/mcp/mcp-resources/README.md
+/:
+  en: 34b851d97ea0313e
+  zh: 2fa00063647b6eee
+/musenli-arbor-mcp-resources:
+  en: 0310a51b318cadca
+  zh: ab33ca7186de1d60
+/musenli-arbor-mcp-resources/summary:
+  en: 07b14b747402567e
+  zh: 6577e8d7a98f507e
+/musenli-arbor-mcp-resources/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 725b47765ee8f30b
+/musenli-arbor-mcp-resources/use-this-package:
+  en: 9f9171db8c668663
+  zh: b73bc4fa12c98dfc
+/musenli-arbor-mcp-resources/use-this-package/server-configuration:
+  en: 124b56bd491e4753
+  zh: 124c55ffc04b48df
+/musenli-arbor-mcp-resources/use-this-package/discover-and-read:
+  en: 303d9d3a0b61cf2d
+  zh: 10a0a6b07fe97919
+/musenli-arbor-mcp-resources/understand-the-implementation:
+  en: 6cc4d30d9a38cfe6
+  zh: 31cc588b30a1e276
+/musenli-arbor-mcp-resources/further-exploration:
+  en: dfe3b7419ac552a4
+  zh: 7e0f95a03e7d9ff8
+/musenli-arbor-mcp-resources/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-mcp-resources/model-experience/shared-resource-tools:
+  en: 520e0b6cb35e4285
+  zh: 20a323f87e6d12fc
+/musenli-arbor-mcp-resources/model-experience/shared-resource-tools/what-the-model-sees:
+  en: 7597e28c33e854b5
+  zh: e720daf5a34b31bb
+/musenli-arbor-mcp-resources/model-experience/shared-resource-tools/token-effect:
+  en: 92682e15ca9e90a5
+  zh: 3487ef2adb89c9e4
+/musenli-arbor-mcp-resources/model-experience/shared-resource-tools/kv-cache-effect:
+  en: fdb450babcdf877b
+  zh: f013ae46ce9e1125
+/musenli-arbor-mcp-resources/model-experience/resource-results:
+  en: f46ae3151a215b4d
+  zh: 8d15019792d3fe61
+/musenli-arbor-mcp-resources/model-experience/resource-results/what-the-model-sees:
+  en: 62d0a18c52283474
+  zh: 70b2fbea70c98818
+/musenli-arbor-mcp-resources/model-experience/resource-results/token-effect:
+  en: e6fb5043a1ccc6ff
+  zh: d15d2e7b5986d614
+/musenli-arbor-mcp-resources/model-experience/resource-results/kv-cache-effect:
+  en: ea0dfc069bf175c0
+  zh: 3e1465e56ff79764
+/musenli-arbor-mcp-resources/known-limitations-and-deferred-work:
+  en: 73f1775fd13a7e98
+  zh: 8501425c7dd12aee
+/musenli-arbor-mcp-resources/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

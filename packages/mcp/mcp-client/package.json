@@ -1,0 +1,111 @@
+{
+  "name": "@musenli/arbor-mcp-client",
+  "description": "MCP client bridge: connects to MCP servers and registers their tools on ctx.tools",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/mcp/mcp-client"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-error": "workspace:*",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-mcp-resources": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-credentials": "workspace:*",
+    "@musenli/arbor-authorization": "workspace:*",
+    "@musenli/arbor-host-webserver": "workspace:*",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-output-retention": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~",
+    "@modelcontextprotocol/client": "2.2.0",
+    "@musenli/arbor-util-values": "workspace:*",
+    "@musenli/arbor-brand": "workspace:*",
+    "@modelcontextprotocol/core": "2.2.0",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-attachment-local": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-error": "workspace:*",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tool-testkit": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@modelcontextprotocol/server-everything": "^2026.8.31",
+    "@modelcontextprotocol/server-filesystem": "^2026.8.31",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-http-proxy": "workspace:*",
+    "@modelcontextprotocol/server": "2.2.0",
+    "@modelcontextprotocol/node": "2.0.0",
+    "@musenli/arbor-mcp-resources": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-credentials": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-authorization": "workspace:*",
+    "@musenli/arbor-host-webserver": "workspace:*",
+    "@musenli/arbor-credentials-local": "workspace:*",
+    "@musenli/arbor-client-connection": "workspace:*",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-output-retention": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@musenli/arbor-mcp-resources": {
+      "optional": true
+    },
+    "@musenli/arbor-system-prompt": {
+      "optional": true
+    },
+    "@musenli/arbor-authorization": {
+      "optional": true
+    },
+    "@musenli/arbor-host-webserver": {
+      "optional": true
+    }
+  }
+}

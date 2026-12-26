@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-sidebar-documentpreview/README.md
+/:
+  en: ef50065f5ff17aa1
+  zh: ee5d2b7986739fca
+/musenli-arbor-client-ui-sidebar-documentpreview:
+  en: 5a87307583e0ef75
+  zh: 8a146c7ba06315ab
+/musenli-arbor-client-ui-sidebar-documentpreview/summary:
+  en: a74c16667d0baada
+  zh: 4fd709ff9f98b84f
+/musenli-arbor-client-ui-sidebar-documentpreview/table-of-contents:
+  en: 0dd8c3a22e28aacf
+  zh: c27c11bf4b5cceba
+/musenli-arbor-client-ui-sidebar-documentpreview/what-it-registers:
+  en: 8e704082e7f1d152
+  zh: ba68150b4c654f6a
+/musenli-arbor-client-ui-sidebar-documentpreview/addresses:
+  en: 5f71170a4590006f
+  zh: dc9256c05be3e82e
+/musenli-arbor-client-ui-sidebar-documentpreview/how-it-reads:
+  en: c6c566a1e087f739
+  zh: 5f7e658c5d329a6b
+/musenli-arbor-client-ui-sidebar-documentpreview/excel-preview:
+  en: ebb73bced81b207a
+  zh: 753903067caeaaca
+/musenli-arbor-client-ui-sidebar-documentpreview/office-preview:
+  en: 349277960a28452f
+  zh: 71f6e9a6508c83ba
+/musenli-arbor-client-ui-sidebar-documentpreview/navigation:
+  en: 2cedb69df35c30b4
+  zh: b9a5e8bc68155838
+/musenli-arbor-client-ui-sidebar-documentpreview/model-experience:
+  en: ca1deb99d0e44755
+  zh: f285fc56cee669ec
+/musenli-arbor-client-ui-sidebar-documentpreview/model-experience/kv-cache-effect:
+  en: 7edb4c0bb5f13847
+  zh: ae5d0bbebe4aa563
+/musenli-arbor-client-ui-sidebar-documentpreview/known-limitations-and-deferred-work:
+  en: efd0968c439efe2d
+  zh: e1b06f32274b20b9
+/musenli-arbor-client-ui-sidebar-documentpreview/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

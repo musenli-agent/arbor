@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shell/tool-pwsh-persistent/README.md
+/:
+  en: 07c1a52a0f913391
+  zh: a0c8579b535a1782
+/musenli-arbor-tool-pwsh-persistent:
+  en: 68ca2c1785d5b0bd
+  zh: 8505f998f13f0075
+/musenli-arbor-tool-pwsh-persistent/summary:
+  en: 9f1112022198410c
+  zh: 6d178a9f7bda1b39
+/musenli-arbor-tool-pwsh-persistent/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-tool-pwsh-persistent/use-this-package:
+  en: 135076b4e8bd352b
+  zh: 2b613fa2a5d0b5c6
+/musenli-arbor-tool-pwsh-persistent/use-this-package/when-to-choose-it:
+  en: aa305dc8d4f73262
+  zh: 4275252d69442c3b
+/musenli-arbor-tool-pwsh-persistent/use-this-package/minimal-configuration:
+  en: 70d0e85f5be1322d
+  zh: 8b9be4186af81f96
+/musenli-arbor-tool-pwsh-persistent/use-this-package/what-the-agent-can-rely-on:
+  en: 9f4c22b06f940caf
+  zh: 61f755cec7ff5b76
+/musenli-arbor-tool-pwsh-persistent/use-this-package/what-can-go-wrong:
+  en: 3abc9cc73411c042
+  zh: 31c9e3ddf7160414
+/musenli-arbor-tool-pwsh-persistent/understand-the-implementation:
+  en: 8d94a7381bca3fa9
+  zh: f4bd2866fff6fa8d
+/musenli-arbor-tool-pwsh-persistent/understand-the-implementation/design-philosophy:
+  en: 5a8465a192f6b475
+  zh: 416144e4e28a1fb0
+/musenli-arbor-tool-pwsh-persistent/understand-the-implementation/source-map:
+  en: 857e036f41c913ac
+  zh: e9f383f7ee384c59
+/musenli-arbor-tool-pwsh-persistent/understand-the-implementation/command-flow:
+  en: 7440916d998ed5bd
+  zh: 66f70f803c519802
+/musenli-arbor-tool-pwsh-persistent/further-exploration:
+  en: cccf3e8355609c16
+  zh: 5067bbc68dbbc64d
+/musenli-arbor-tool-pwsh-persistent/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-tool-pwsh-persistent/model-experience/tool-schema:
+  en: e4c7376d4f29dbd5
+  zh: 6b7a9eaf69c9ea53
+/musenli-arbor-tool-pwsh-persistent/model-experience/tool-schema/what-the-model-sees:
+  en: e6dc2c1dc2ee3ec2
+  zh: ada0f8d75533d833
+/musenli-arbor-tool-pwsh-persistent/model-experience/tool-schema/token-effect:
+  en: 120147c962cbb894
+  zh: 8952abc085cf3812
+/musenli-arbor-tool-pwsh-persistent/model-experience/tool-schema/kv-cache-effect:
+  en: 7d9323583a83cb95
+  zh: cc5daa6bce8450f8
+/musenli-arbor-tool-pwsh-persistent/model-experience/tool-results:
+  en: beaabb79f229692a
+  zh: 8573891441963be4
+/musenli-arbor-tool-pwsh-persistent/model-experience/tool-results/what-the-model-sees:
+  en: bc99957e721951de
+  zh: e384874a0f2f63e8
+/musenli-arbor-tool-pwsh-persistent/model-experience/tool-results/token-effect:
+  en: 5dea04ce6a30ad48
+  zh: c2434253dc517d3d
+/musenli-arbor-tool-pwsh-persistent/model-experience/tool-results/kv-cache-effect:
+  en: ba6a48888c3361e5
+  zh: 3a8f648053555dc9
+/musenli-arbor-tool-pwsh-persistent/known-limitations-and-deferred-work:
+  en: e2f1a18c599a82ba
+  zh: 1f00c387a4bb85a8
+/musenli-arbor-tool-pwsh-persistent/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

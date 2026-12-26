@@ -1,0 +1,108 @@
+{
+  "name": "@musenli/arbor-client-ui-trajectory",
+  "description": "Trajectory event ledger and timing overview with live tool-result inspection",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/client/ui-trajectory"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    }
+  },
+  "arbor": {
+    "client": {
+      "inject": [
+        "@musenli/arbor-api-session-controller",
+        "@musenli/arbor-client-locale",
+        "@musenli/arbor-client-ui-conversation",
+        "@musenli/arbor-client-ui-renderer",
+        "@musenli/arbor-client-ui-session"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-client-locale": "workspace:*",
+    "@musenli/arbor-client-test-runtime": "workspace:*",
+    "@musenli/arbor-client-ui-primitives": "workspace:*",
+    "@musenli/arbor-client-ui-conversation": "workspace:*",
+    "@musenli/arbor-tool-registry-ptc": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*",
+    "@musenli/arbor-client-ui-slots": "workspace:*",
+    "@musenli/arbor-compaction": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@musenli/arbor-client-store": "workspace:*",
+    "@musenli/arbor-client-ui-chat": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-api-session-controller": "workspace:*",
+    "@musenli/arbor-client-ui-renderer": "workspace:*",
+    "@musenli/arbor-client-ui-session": "workspace:*",
+    "@musenli/arbor-client-ui-session-status": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@tanstack/react-virtual": "3.14.10",
+    "diff": "^9.0.0",
+    "@musenli/arbor-api-gateway": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "dependencies": {
+    "@musenli/arbor-typert-protocol": "workspace:*",
+    "zod": "4.6.6",
+    "@musenli/arbor-schemastery": "workspace:~"
+  }
+}

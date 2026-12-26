@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/im-telegram-store/README.md
+/:
+  en: da514987e0b07c75
+  zh: 4f2d28401a4437ce
+/musenli-arbor-im-telegram-store:
+  en: 0eee2ad405789847
+  zh: 6e70d6f7a3acd8f3
+/musenli-arbor-im-telegram-store/summary:
+  en: 2b4af66ad1f5fa32
+  zh: f60776b10f532885
+/musenli-arbor-im-telegram-store/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 4ebceb2533647b32
+/musenli-arbor-im-telegram-store/use-this-package:
+  en: 4dfadd6f2fc2aade
+  zh: 64d95acf48c75f51
+/musenli-arbor-im-telegram-store/understand-the-implementation:
+  en: ec701c7ed619206c
+  zh: d06c9d876ce3a4e1
+/musenli-arbor-im-telegram-store/understand-the-implementation/source-map:
+  en: 4c6e00c1c9f0f52a
+  zh: 9673950765a5fdb7
+/musenli-arbor-im-telegram-store/further-exploration:
+  en: 49a0f3a3210c0d44
+  zh: c38347b5c8081d11
+/musenli-arbor-im-telegram-store/model-experience:
+  en: 1b3c6ebc4491f9d1
+  zh: d05936afcd066071
+/musenli-arbor-im-telegram-store/model-experience/kv-cache-effect:
+  en: 34f5d4355389a623
+  zh: fe3d222bb8c4c780
+/musenli-arbor-im-telegram-store/known-limitations-and-deferred-work:
+  en: d6830c7cfd2619f4
+  zh: cd953ea4ca72c5f9
+/musenli-arbor-im-telegram-store/known-limitations-and-deferred-work/dev-note:
+  en: 75ff90fa170b9fd6
+  zh: 3fe90e58e081c582

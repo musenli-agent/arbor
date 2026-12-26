@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/fs/fs-exec-host/README.md
+/:
+  en: b62259be083b892f
+  zh: 9ae7809beecfce9e
+/musenli-arbor-fs-exec-host:
+  en: ad5742de414fe47b
+  zh: d964201f64d48a19
+/musenli-arbor-fs-exec-host/summary:
+  en: da0c4a2edd565ed2
+  zh: 331716ad4f027322
+/musenli-arbor-fs-exec-host/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-fs-exec-host/use-this-package:
+  en: 4416793ab6329af8
+  zh: 8662b3571f13f485
+/musenli-arbor-fs-exec-host/use-this-package/when-to-choose-it:
+  en: 49e7beb03e1cdaa9
+  zh: ea22cb96d1e69020
+/musenli-arbor-fs-exec-host/use-this-package/sandbox-policy:
+  en: 64eeaa4463eed06b
+  zh: 0431639bb18c81cd
+/musenli-arbor-fs-exec-host/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: 4ed0861911abaf5d
+/musenli-arbor-fs-exec-host/understand-the-implementation/design-concept:
+  en: ed157392e5d1cc4b
+  zh: f09e7e96ea5fe84e
+/musenli-arbor-fs-exec-host/understand-the-implementation/source-map:
+  en: 63471a53c455daf0
+  zh: faba4b03d95d6fb0
+/musenli-arbor-fs-exec-host/understand-the-implementation/how-one-operation-runs:
+  en: 27fba04acbad814a
+  zh: 48267362544a58f8
+/musenli-arbor-fs-exec-host/further-exploration:
+  en: c24b75d94e26e2c6
+  zh: c4075924fe9c231b
+/musenli-arbor-fs-exec-host/model-experience:
+  en: 269a6722f1c30bcc
+  zh: 00872cf10bcaf8b2
+/musenli-arbor-fs-exec-host/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 0857e9b4dd363e0a
+/musenli-arbor-fs-exec-host/known-limitations-and-deferred-work:
+  en: af40ded5ffd9beff
+  zh: cb5c44502683d670
+/musenli-arbor-fs-exec-host/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

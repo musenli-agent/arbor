@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/session-persistence-jsonl/README.md
+/:
+  en: cc97ed79d262bf09
+  zh: 90a141669dc844f3
+/musenli-arbor-session-persistence-jsonl:
+  en: e00f0375ca0a8875
+  zh: 88d32635e7f3898f
+/musenli-arbor-session-persistence-jsonl/summary:
+  en: f4b427d8d5c2a485
+  zh: 8174ea57b4da1dd4
+/musenli-arbor-session-persistence-jsonl/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-session-persistence-jsonl/use-this-package:
+  en: d6112142a705ec43
+  zh: f0914d9e37216f97
+/musenli-arbor-session-persistence-jsonl/use-this-package/when-to-choose-it:
+  en: 3214d36f35006a8d
+  zh: 80e9ad5fb859dc78
+/musenli-arbor-session-persistence-jsonl/use-this-package/minimal-configuration:
+  en: 3bf3bb4e0823e805
+  zh: 4101d2debd7223f6
+/musenli-arbor-session-persistence-jsonl/use-this-package/on-disk-layout:
+  en: e20cf32540d7c785
+  zh: 67e182529e9211ca
+/musenli-arbor-session-persistence-jsonl/use-this-package/durability-and-crash-semantics:
+  en: 370f6a031dc11189
+  zh: 2ace7568896c4be6
+/musenli-arbor-session-persistence-jsonl/use-this-package/deleting-a-session:
+  en: 5a6743f132500640
+  zh: d302bb848dbf20db
+/musenli-arbor-session-persistence-jsonl/use-this-package/reading-the-logs:
+  en: b4d359a622bdf486
+  zh: d585bb25351eca03
+/musenli-arbor-session-persistence-jsonl/understand-the-implementation:
+  en: a35407bb25671e7e
+  zh: 6a00f9510c85adcb
+/musenli-arbor-session-persistence-jsonl/understand-the-implementation/design-concept:
+  en: a422bd0f74a5b31a
+  zh: edc47e9530c87f67
+/musenli-arbor-session-persistence-jsonl/understand-the-implementation/physical-encoding:
+  en: 5aaf80115840318f
+  zh: 0b0fb2b2e085a111
+/musenli-arbor-session-persistence-jsonl/understand-the-implementation/source-map:
+  en: 01077a0a4ae0fe6e
+  zh: 7c2efb2bfec4f3fa
+/musenli-arbor-session-persistence-jsonl/further-exploration:
+  en: a72acff39fd6ec0d
+  zh: 300baddafb24e8a7
+/musenli-arbor-session-persistence-jsonl/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-session-persistence-jsonl/model-experience/resumed-conversation-history:
+  en: 062875aab7f3f138
+  zh: c7285918227e6f5c
+/musenli-arbor-session-persistence-jsonl/model-experience/resumed-conversation-history/what-the-model-sees:
+  en: 2a3b5c6e3860eef6
+  zh: 82afe0f0359581b6
+/musenli-arbor-session-persistence-jsonl/model-experience/resumed-conversation-history/token-effect:
+  en: 8fb2f7cdba1ff320
+  zh: e130ec2a92a53a5c
+/musenli-arbor-session-persistence-jsonl/model-experience/resumed-conversation-history/kv-cache-effect:
+  en: 53ce4da7ce68d21c
+  zh: 10f40bc354100f77
+/musenli-arbor-session-persistence-jsonl/known-limitations-and-deferred-work:
+  en: aa5612d258a8d5af
+  zh: 733008721de92bd6
+/musenli-arbor-session-persistence-jsonl/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

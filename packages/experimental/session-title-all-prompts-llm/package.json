@@ -1,0 +1,51 @@
+{
+  "name": "@musenli/arbor-session-title-all-prompts-llm",
+  "description": "All-user-messages LLM provider plugin for Arbor session titles",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/session-title-all-prompts-llm"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": ["locale/*.json", "lib/index.js", "lib/types/**/*.d.ts", "lib/types/**/*.d.ts.map", "lib/**/*.js.map", "src"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-title": "workspace:*",
+    "@musenli/arbor-session-title-llm": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-auxiliary-model": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-title": "workspace:*",
+    "@musenli/arbor-session-title-llm": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*"
+  }
+}

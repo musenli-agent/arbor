@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-12-11-exec-host-connection-progress.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-12-11-exec-host-connection-progress.md
+/agent-note-execution-host-connection-progress:
+  en: ea62004956cb35b0
+  zh: 2c218f4393949c4d
+/agent-note-execution-host-connection-progress/problem:
+  en: 3e1a6502f6d2a57e
+  zh: ab09fcbc1dd1792e
+/agent-note-execution-host-connection-progress/decision:
+  en: 49f0ce6b0461268a
+  zh: 1a7abf2746aa269d
+/agent-note-execution-host-connection-progress/alternatives-considered:
+  en: f30d6c25ce532ea8
+  zh: 2789c056a3358156
+/agent-note-execution-host-connection-progress/consequences:
+  en: 74bf64805bdf4115
+  zh: 2c61f4919531da5c
+/agent-note-execution-host-connection-progress/testing:
+  en: 2cd4774d7109e9c0
+  zh: 046a74ff999d418f

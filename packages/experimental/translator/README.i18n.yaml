@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/translator/README.md
+/:
+  en: 09509c26c907f0bb
+  zh: 97bcf3e831526f50
+/musenli-arbor-experimental-translator:
+  en: a56ab471b48ccc1e
+  zh: b9a46531fabbe7b4
+/musenli-arbor-experimental-translator/summary:
+  en: 6f5102e288e57aa4
+  zh: 1652b9e6bfee530c
+/musenli-arbor-experimental-translator/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 91dd6a6ee0635d20
+/musenli-arbor-experimental-translator/use-this-package:
+  en: 37989f12b127ed3b
+  zh: 2665ff4db7564e47
+/musenli-arbor-experimental-translator/understand-the-implementation:
+  en: 668258eda03a0ffc
+  zh: 88e1cb1a17958efb
+/musenli-arbor-experimental-translator/further-exploration:
+  en: db263680328828d6
+  zh: 2bbc8ede5cd6b262
+/musenli-arbor-experimental-translator/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-experimental-translator/model-experience/auxiliary-translation-system-prompt:
+  en: 86c088fcc519091d
+  zh: 69bad930378dcfa2
+/musenli-arbor-experimental-translator/model-experience/auxiliary-translation-system-prompt/what-the-model-sees:
+  en: 6d8ea186b1557b2e
+  zh: 15e88412e26cf26d
+/musenli-arbor-experimental-translator/model-experience/auxiliary-translation-system-prompt/what-the-model-sees/fixed-translation-instruction:
+  en: cd064594a1c325af
+  zh: 736f9213f65c0b78
+/musenli-arbor-experimental-translator/model-experience/auxiliary-translation-system-prompt/token-effect:
+  en: 87fff976daf0c4d7
+  zh: accd1f716c8247b1
+/musenli-arbor-experimental-translator/model-experience/auxiliary-translation-system-prompt/kv-cache-effect:
+  en: 7ade120e8f4fddb4
+  zh: b0c7b6a23eb12714
+/musenli-arbor-experimental-translator/known-limitations-and-deferred-work:
+  en: e7fbcf2ceb1cd05e
+  zh: dfbb93b7b68e33d9
+/musenli-arbor-experimental-translator/known-limitations-and-deferred-work/dev-note:
+  en: d908b9d9b171b0bf
+  zh: 9f9982e8e6609f0b

@@ -1,0 +1,4 @@
+- name: '@musenli/arbor-session-store'
+- name: '@musenli/arbor-session-data-persisted'
+- name: '@musenli/arbor-session-projection'
+- name: './legacy-plugin.ts'

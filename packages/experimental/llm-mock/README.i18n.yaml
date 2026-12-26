@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/llm-mock/README.md
+/:
+  en: 6a01b8edb1b61e48
+  zh: eafa8cd1818a8b23
+/musenli-arbor-llm-mock:
+  en: 4ce91c8cb88405e2
+  zh: a67322d2ce1057f1
+/musenli-arbor-llm-mock/summary:
+  en: 51ff4cf0001c3e05
+  zh: 665735a6d67d1619
+/musenli-arbor-llm-mock/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-llm-mock/use-this-package:
+  en: c4cf638d6866c846
+  zh: fb301879b7118ca3
+/musenli-arbor-llm-mock/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: 4ed0861911abaf5d
+/musenli-arbor-llm-mock/understand-the-implementation/source-map:
+  en: f2e6066e7fbcdd61
+  zh: 07db790b5516c6f6
+/musenli-arbor-llm-mock/further-exploration:
+  en: c9e0e3d547d68e45
+  zh: 5f4055a79441d2ce
+/musenli-arbor-llm-mock/model-experience:
+  en: f73e70ed7e3f675e
+  zh: a6a30a026c034556
+/musenli-arbor-llm-mock/model-experience/kv-cache-effect:
+  en: 736323d2ffb1fa22
+  zh: 002983c8cfc5ecdb
+/musenli-arbor-llm-mock/known-limitations-and-deferred-work:
+  en: 60dd654114a28995
+  zh: dc5038fd313561f5
+/musenli-arbor-llm-mock/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for 2026-07-19-required-cancellation-through-tool-capability-seams.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/architecture/2026-07-19-required-cancellation-through-tool-capability-seams.md
+/agent-note-required-cancellation-through-tool-reachable-capability-seams:
+  en: d88b0e4d30a7a46c
+  zh: 8ee9a8a4b353da41
+/agent-note-required-cancellation-through-tool-reachable-capability-seams/problem:
+  en: 11bd2db9d012939a
+  zh: 0158087428bb634b
+/agent-note-required-cancellation-through-tool-reachable-capability-seams/proposal:
+  en: 0fe6ba367826e350
+  zh: 797dc2a6390e679e
+/agent-note-required-cancellation-through-tool-reachable-capability-seams/proposal/scope-boundary:
+  en: 335bb4145f0470d2
+  zh: dd401318e848d066
+/agent-note-required-cancellation-through-tool-reachable-capability-seams/alternatives-considered:
+  en: 0f2e31037bb1071c
+  zh: 6c654c553300ceb5
+/agent-note-required-cancellation-through-tool-reachable-capability-seams/acceptance-criteria:
+  en: a439a907dc6b2457
+  zh: a693d1b8bb05b67f
+/agent-note-required-cancellation-through-tool-reachable-capability-seams/risks:
+  en: c071970c88e73cb7
+  zh: 58eaf135ac19ecc9

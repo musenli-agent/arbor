@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/llm/llm/README.md
+/:
+  en: 860509fb08c860f4
+  zh: b2c4448e8afc1f12
+/musenli-arbor-llm:
+  en: 7e6d6a578098b6a1
+  zh: b3c62e6172673278
+/musenli-arbor-llm/summary:
+  en: d03d5fe47690eba1
+  zh: 50a968922eb440c6
+/musenli-arbor-llm/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-llm/use-this-package:
+  en: 84f9ecbdf5311311
+  zh: 32dbba21801ac577
+/musenli-arbor-llm/use-this-package/when-to-choose-it:
+  en: 4d1b86d64a1cc5a7
+  zh: 6fa7d08c0faac17a
+/musenli-arbor-llm/use-this-package/minimal-composition:
+  en: 9f6c3137b04a45be
+  zh: 08e8376a158eca2b
+/musenli-arbor-llm/use-this-package/what-you-can-do:
+  en: 24abc7bd76cc6ba8
+  zh: d5fdc556bbf1acb1
+/musenli-arbor-llm/use-this-package/failures-and-recovery:
+  en: 5e06e6bdf3420279
+  zh: 91ddba73e248c25d
+/musenli-arbor-llm/understand-the-implementation:
+  en: 9630d7e26193a512
+  zh: 94222c2a487c4b8c
+/musenli-arbor-llm/understand-the-implementation/design-philosophy:
+  en: 12d0444c18a397c7
+  zh: 9d4a5468b4bb7fcd
+/musenli-arbor-llm/understand-the-implementation/source-map:
+  en: 13f0803ad4a33ca0
+  zh: 3d82860133af4b08
+/musenli-arbor-llm/understand-the-implementation/main-flow:
+  en: 19c80bbb8801b721
+  zh: 99e0059ea85b1d87
+/musenli-arbor-llm/understand-the-implementation/invariants:
+  en: 0163a050239248e5
+  zh: 885c95bedcbe2ff4
+/musenli-arbor-llm/further-exploration:
+  en: 0ea8bcdbcfcab916
+  zh: 17d47e43811e80c2
+/musenli-arbor-llm/model-experience:
+  en: fa5677003ad6bc0a
+  zh: ba33cfc860d9c37c
+/musenli-arbor-llm/model-experience/kv-cache-effect:
+  en: a81634136baef72f
+  zh: b92dda883986b0e1
+/musenli-arbor-llm/known-limitations-and-deferred-work:
+  en: 0849b83c760ad906
+  zh: 697109795b91e013
+/musenli-arbor-llm/known-limitations-and-deferred-work/dev-note:
+  en: ecbc333b88e14d88
+  zh: 77c725d92efd8646
+/musenli-arbor-llm/known-limitations-and-deferred-work/dev-note/open-items:
+  en: 8f8e87ebca74bc98
+  zh: f3e3e8b8fcb1d8cb

@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/inspector/README.md
+/:
+  en: b5b7ccdfa1cc2907
+  zh: d575593a7efa37fd
+/musenli-arbor-experimental-inspector:
+  en: a6c4a26a19aec276
+  zh: 0be9b810ea34ed30
+/musenli-arbor-experimental-inspector/summary:
+  en: 82b75063c9193015
+  zh: b3eeab0494f733cf
+/musenli-arbor-experimental-inspector/table-of-contents:
+  en: 6bd21581793a075b
+  zh: e8e040567536e0f4
+/musenli-arbor-experimental-inspector/use-this-package:
+  en: 5bb777518d7da8bf
+  zh: 9f44df5295670308
+/musenli-arbor-experimental-inspector/use-this-package/contribute-a-developer-tools-tab:
+  en: 18b06198e4cefe40
+  zh: 11b40de11c4923d2
+/musenli-arbor-experimental-inspector/runtime-layout:
+  en: f2fbf6194ffabcb1
+  zh: 353d5530e9584cd9
+/musenli-arbor-experimental-inspector/configuration:
+  en: fce823495cc261a4
+  zh: 574f03deba016ab6
+/musenli-arbor-experimental-inspector/configuration-on-the-plugins-page:
+  en: 872f91662e473a10
+  zh: 036bd30b848b3afe
+/musenli-arbor-experimental-inspector/observation-api:
+  en: d32f994e6c9d0c4a
+  zh: ac2f35f5799aeae0
+/musenli-arbor-experimental-inspector/cordis-tree-inspection:
+  en: d2a470558b97acbd
+  zh: 2a7d0ce6951b7b52
+/musenli-arbor-experimental-inspector/host-fetch-capture:
+  en: 5934a3f904110539
+  zh: 042bb716849cb9ce
+/musenli-arbor-experimental-inspector/host-stall-capture:
+  en: 13a5e3f648b1d792
+  zh: 954d35fe66bb797a
+/musenli-arbor-experimental-inspector/security:
+  en: dc390db1bce00de1
+  zh: c4257690ffcabebc
+/musenli-arbor-experimental-inspector/model-experience:
+  en: 88f3f503b99ef674
+  zh: d81ae2e874fca3b4
+/musenli-arbor-experimental-inspector/model-experience/kv-cache-effect:
+  en: ead051d4f3a250a2
+  zh: 2cef79dfc1475c0e
+/musenli-arbor-experimental-inspector/known-limitations-and-deferred-work:
+  en: bbe6c8099a61efa2
+  zh: 0ae915d29b3a72a3
+/musenli-arbor-experimental-inspector/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

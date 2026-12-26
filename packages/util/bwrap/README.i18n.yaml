@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/bwrap/README.md
+/:
+  en: c1fc373e13ba0f13
+  zh: 66a94202107071d1
+/musenli-arbor-util-bwrap:
+  en: a9113fa9a6c7210d
+  zh: 3b6ae4a6f06a68c4
+/musenli-arbor-util-bwrap/summary:
+  en: 01254ab91b0008bd
+  zh: fccea42dd8d16fcd
+/musenli-arbor-util-bwrap/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-util-bwrap/use-this-package:
+  en: f2665a08ed302484
+  zh: c72c0ed2f93e31c5
+/musenli-arbor-util-bwrap/use-this-package/when-to-use-it:
+  en: 7fd729714ec17f43
+  zh: a1d4346bb391633c
+/musenli-arbor-util-bwrap/use-this-package/entry-point:
+  en: fa1a11036528c5d8
+  zh: d560944127bba6bd
+/musenli-arbor-util-bwrap/use-this-package/failures:
+  en: f784cbfe172d7fa4
+  zh: 140386a3dad2380d
+/musenli-arbor-util-bwrap/understand-the-implementation:
+  en: 446aee39841723d2
+  zh: da01f0b7a2506afe
+/musenli-arbor-util-bwrap/understand-the-implementation/profile-arguments:
+  en: b796a1eb3ad1ead4
+  zh: c64e5d15cbcd5438
+/musenli-arbor-util-bwrap/understand-the-implementation/diagnostics:
+  en: 1c646d4506f11fea
+  zh: 71f48b813bc15905
+/musenli-arbor-util-bwrap/understand-the-implementation/source-map:
+  en: fd174d7e3289cced
+  zh: 3a0d7e47ee61e25a
+/musenli-arbor-util-bwrap/further-exploration:
+  en: 3ce95762ca5356c3
+  zh: 70da84b9ffdde43e
+/musenli-arbor-util-bwrap/model-experience:
+  en: 4ef4295a98748ed8
+  zh: dda735e0d1903988
+/musenli-arbor-util-bwrap/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: 9aa1a0ebe51d9773
+/musenli-arbor-util-bwrap/known-limitations-and-deferred-work:
+  en: 3b12431cf4ca8428
+  zh: ec0db544e04623ef
+/musenli-arbor-util-bwrap/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

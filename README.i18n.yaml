@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write README.md
+/arbor:
+  en: 40a3e77ab1ac0a52
+  zh: 6ad24aa0e31e151a
+/arbor/developer-preview:
+  en: b59293a01638b39b
+  zh: 02d84bba611a5dff
+/arbor/run:
+  en: 4e0248e4c6474fc6
+  zh: eb2fb8d78c7d6bc0
+/arbor/run/run-from-npm:
+  en: ba48d69f11ea3b31
+  zh: d227fb8b2ab83cae
+/arbor/run/run-from-source:
+  en: bcde2555538930f6
+  zh: 931ee7c95d0b4352
+/arbor/personal-overlay:
+  en: 827c8368a06bfa7a
+  zh: 82e8c036fbdca449
+/arbor/feedback:
+  en: 9afcd6bcf3c861be
+  zh: c3d37d2a608bb2ac
+/arbor/contributing:
+  en: bb5b7a0af9b2c072
+  zh: 43da67ac5df12925
+/arbor/development:
+  en: faacfa94ac7317d9
+  zh: 69852355202e892e
+/arbor/citation:
+  en: 6704e9e5a8d49a91
+  zh: 85c9cdd8d56f8e9d
+/arbor/license:
+  en: 926995344fc1c72b
+  zh: c92fab5abf85932f

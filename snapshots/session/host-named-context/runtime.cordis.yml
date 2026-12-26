@@ -1,0 +1,9 @@
+- insert:
+    - id: exec-host
+      name: '@musenli/arbor-exec-host'
+    - id: exec-host-policy
+      name: '@musenli/arbor-exec-host-policy'
+      config:
+        style: switch
+    - id: snapshot-allow-hosts
+      name: '../list-host/allow-hosts.ts'

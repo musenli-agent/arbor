@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Навык значка Arbor",
+    "description": "Позволяет агентам добавлять значок «powered by arbor» в документы, пул-реквесты и другие результаты.",
+    "detail": "docs/DETAIL.md"
+  }
+}

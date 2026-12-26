@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-skill/README.md
+/:
+  en: 8acc2d23516d3ec0
+  zh: b01413070af09577
+/musenli-arbor-client-ui-skill:
+  en: 5fedc91fdd79459e
+  zh: b290ce459aabf107
+/musenli-arbor-client-ui-skill/summary:
+  en: ccb0b8512523a804
+  zh: 8bf0622e96dc9c3a
+/musenli-arbor-client-ui-skill/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-skill/use-this-package:
+  en: 2f17d0875048ef3c
+  zh: 6878ee4c75f2b2cf
+/musenli-arbor-client-ui-skill/use-this-package/what-the-source-offers:
+  en: 41e113ec3505e7e9
+  zh: d8f8acbfaa31ca00
+/musenli-arbor-client-ui-skill/use-this-package/the-skill-tool-row:
+  en: 270bc37a226ed247
+  zh: 15a1c4c82c3a1f00
+/musenli-arbor-client-ui-skill/understand-the-implementation:
+  en: df2a0ee9d2638f41
+  zh: 3b4af7e505e990ca
+/musenli-arbor-client-ui-skill/understand-the-implementation/candidate-flow:
+  en: e8921ef18728794c
+  zh: dabc89ee5186d8c6
+/musenli-arbor-client-ui-skill/understand-the-implementation/registration:
+  en: 1c84dc95128e26ab
+  zh: d628555048c2f5f9
+/musenli-arbor-client-ui-skill/further-exploration:
+  en: abb2ba549e863fef
+  zh: 8c18e9621a5de60d
+/musenli-arbor-client-ui-skill/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-client-ui-skill/model-experience/user-explicit-skill-invocation:
+  en: ae1928252b0ea55c
+  zh: 6c78cb51c6805a2d
+/musenli-arbor-client-ui-skill/model-experience/user-explicit-skill-invocation/what-the-model-sees:
+  en: 6951a9a1e3707398
+  zh: 8f650fd50a586fe0
+/musenli-arbor-client-ui-skill/model-experience/user-explicit-skill-invocation/token-effect:
+  en: cb759321f8c62a96
+  zh: 6d479501856d9cd6
+/musenli-arbor-client-ui-skill/model-experience/user-explicit-skill-invocation/kv-cache-effect:
+  en: da53c649077dad7e
+  zh: 845f77793f8e10a2
+/musenli-arbor-client-ui-skill/known-limitations-and-deferred-work:
+  en: 3c5dd1c12e5a5d61
+  zh: 19e27163cb94dbc1
+/musenli-arbor-client-ui-skill/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-model-selection/README.md
+/:
+  en: f39813648aeef5a0
+  zh: eea25094e8bfc031
+/musenli-arbor-client-ui-model-selection:
+  en: 905f300ad87a4ed6
+  zh: f584b50e2a0fa9a9
+/musenli-arbor-client-ui-model-selection/summary:
+  en: 440872a618e59b3c
+  zh: b5b15458f7258291
+/musenli-arbor-client-ui-model-selection/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-model-selection/use-this-package:
+  en: 46b56814d8c36de4
+  zh: 0301a5a52337e5e9
+/musenli-arbor-client-ui-model-selection/use-this-package/model-and-effort:
+  en: bd6eb6b2425aa992
+  zh: fc689e62bdf6419c
+/musenli-arbor-client-ui-model-selection/use-this-package/model-label-extensions:
+  en: 8da3af8ae98adbb3
+  zh: b411b32d6b2b9e04
+/musenli-arbor-client-ui-model-selection/use-this-package/team-icon-extension:
+  en: 1481f2d8dac6c0f6
+  zh: 928b784fc50ec6f2
+/musenli-arbor-client-ui-model-selection/use-this-package/unroutable-sessions:
+  en: 7f20428c747ff052
+  zh: 975e6de728e02fa0
+/musenli-arbor-client-ui-model-selection/use-this-package/selection-failures:
+  en: 831a3d09315df8bc
+  zh: 6e2853b742231214
+/musenli-arbor-client-ui-model-selection/understand-the-implementation:
+  en: 3cbce0469215e2e4
+  zh: 44ffa6438c77cff1
+/musenli-arbor-client-ui-model-selection/further-exploration:
+  en: bc22a500a0a830e3
+  zh: 7d304e5c0048f155
+/musenli-arbor-client-ui-model-selection/model-experience:
+  en: bb83f7b69b8d6764
+  zh: 17601940248a0658
+/musenli-arbor-client-ui-model-selection/model-experience/kv-cache-effect:
+  en: 68e54c00412a40d1
+  zh: 0ac96f57fd194d96
+/musenli-arbor-client-ui-model-selection/known-limitations-and-deferred-work:
+  en: 60e95445cc27ea60
+  zh: 7e62eec31f7d4c73
+/musenli-arbor-client-ui-model-selection/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

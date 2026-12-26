@@ -1,0 +1,25 @@
+- name: '@musenli/arbor-session-store'
+- name: '@musenli/arbor-system-prompt'
+- name: '@musenli/arbor-tools'
+- name: '@musenli/arbor-tool-registry-native'
+- name: '@musenli/arbor-fs-local'
+- name: '@musenli/arbor-session-persistence-jsonl'
+  config:
+    root: '{{sessionsRoot}}'
+    compression: none
+- name: '@musenli/arbor-session-data-persisted'
+- name: '@musenli/arbor-session-projection'
+- name: '@musenli/arbor-working-directory'
+- name: '@musenli/arbor-tool-fs'
+- name: '@musenli/arbor-session-query-sqlite'
+  config:
+    path: ':memory:'
+    openAt: never
+- name: '@musenli/arbor-session-reference'
+  config:
+    maxReferenceBytes: 360
+- name: './source-session.ts'
+- name: '@musenli/arbor-spill-local'
+  config:
+    root: '{{spillRoot}}'
+    cleanupPeriodDays: 0

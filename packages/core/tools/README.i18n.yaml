@@ -1,0 +1,94 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/core/tools/README.md
+/:
+  en: 3b12a77945c0d1e9
+  zh: e9af32047e4f658b
+/musenli-arbor-tools:
+  en: 9bb810cc7d759fba
+  zh: 83bd79bb35d8f062
+/musenli-arbor-tools/summary:
+  en: 3d43add17514476d
+  zh: 2768fea905d17efc
+/musenli-arbor-tools/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-tools/use-this-package:
+  en: 838a622533406a2f
+  zh: 1b8989965166cb5d
+/musenli-arbor-tools/use-this-package/register-a-tool:
+  en: 9487a5ee36dd6ba5
+  zh: 18fb5d07ecd73fc2
+/musenli-arbor-tools/use-this-package/compose-registries:
+  en: 0e3eb51015120af8
+  zh: 232c24ae7858725f
+/musenli-arbor-tools/use-this-package/offer-tools-to-individual-agents:
+  en: d9779b96ea9888c4
+  zh: a0887f7e202f696b
+/musenli-arbor-tools/use-this-package/restrict-tools-per-agent:
+  en: 90fbb9e40d131f3f
+  zh: ea492758b97874b5
+/musenli-arbor-tools/use-this-package/enforce-policy-on-calls:
+  en: cbfe8317565ac62d
+  zh: 1e71c66941e50881
+/musenli-arbor-tools/use-this-package/run-tools-on-execution-hosts:
+  en: 7eebba684b166c7f
+  zh: dacfe0528a0c8269
+/musenli-arbor-tools/use-this-package/host-presentation-descriptors:
+  en: c1ce51c93fe9d14b
+  zh: 1bc1f29d901e272e
+/musenli-arbor-tools/understand-the-implementation:
+  en: ce7e776e9d516bdb
+  zh: 59d2751743db7795
+/musenli-arbor-tools/understand-the-implementation/design-concept:
+  en: 0ded145ec0ea6ecd
+  zh: 5645a1a384d460ab
+/musenli-arbor-tools/understand-the-implementation/source-map:
+  en: c84248c82891c490
+  zh: c354880f522f9f3d
+/musenli-arbor-tools/understand-the-implementation/execution-and-cancellation:
+  en: 8933eb4cef11327c
+  zh: ce90fd731d32bbb6
+/musenli-arbor-tools/understand-the-implementation/ptc-mode:
+  en: 2baadead0899b11a
+  zh: 1b4ab6f2531f722d
+/musenli-arbor-tools/understand-the-implementation/extension-points:
+  en: 55b9c04939a49b6c
+  zh: 10541c35cd4d7e5d
+/musenli-arbor-tools/further-exploration:
+  en: 04c275381f82d539
+  zh: 5f56a333d6e022fb
+/musenli-arbor-tools/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-tools/model-experience/normal-tool-schemas:
+  en: 483b01d9bb2cb49a
+  zh: 1d95095e76fb0996
+/musenli-arbor-tools/model-experience/normal-tool-schemas/what-the-model-sees:
+  en: 3b0f4807a23e1cad
+  zh: b8957429f28a193f
+/musenli-arbor-tools/model-experience/normal-tool-schemas/token-effect:
+  en: d594b71ff5e4cc87
+  zh: dcec1ea0dd2a0fa6
+/musenli-arbor-tools/model-experience/normal-tool-schemas/kv-cache-effect:
+  en: 7c5e75964e020b2c
+  zh: d50d0402d15232d9
+/musenli-arbor-tools/model-experience/tool-call-history-and-results:
+  en: a8503137ad03720c
+  zh: 611a2dadf7c0c706
+/musenli-arbor-tools/model-experience/tool-call-history-and-results/what-the-model-sees:
+  en: 7c568da5a45e99ab
+  zh: 7e78f04448fc5450
+/musenli-arbor-tools/model-experience/tool-call-history-and-results/token-effect:
+  en: 8fe3f024f364ed9f
+  zh: 89c1d5d24c5f950b
+/musenli-arbor-tools/model-experience/tool-call-history-and-results/kv-cache-effect:
+  en: 2fbf2175168e8244
+  zh: ad59a120b54a0996
+/musenli-arbor-tools/known-limitations-and-deferred-work:
+  en: 675999a9d62a4374
+  zh: 7419c049bec42553
+/musenli-arbor-tools/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

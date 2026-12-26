@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/api/remote-access/README.md
+/:
+  en: bbd88553f12d4f3d
+  zh: c5fa4ac3f9746170
+/musenli-arbor-api-remote-access:
+  en: 04130cbfad90fc5f
+  zh: 8e921e83d01f8cc8
+/musenli-arbor-api-remote-access/summary:
+  en: 53fe8e0793cbfd36
+  zh: 9df04a597a36ed07
+/musenli-arbor-api-remote-access/table-of-contents:
+  en: a18ecc232e3c3933
+  zh: b8e43580403f6d77
+/musenli-arbor-api-remote-access/host-service-remoteaccessservice-ctx-key-remoteaccess:
+  en: 1f463d3f6140185b
+  zh: 307a8695a9931368
+/musenli-arbor-api-remote-access/client-face:
+  en: 6532818b1364b749
+  zh: d11aa07af3cca19d
+/musenli-arbor-api-remote-access/model-experience:
+  en: 8b07250cecacd3aa
+  zh: d28ab93980bdcdad
+/musenli-arbor-api-remote-access/model-experience/kv-cache-effect:
+  en: 60835eca1cee4e0e
+  zh: 3b5579ceccd5b5e7
+/musenli-arbor-api-remote-access/known-limitations-and-deferred-work:
+  en: 66b483bf5144ac46
+  zh: 84bde5e0b1af270b
+/musenli-arbor-api-remote-access/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/interaction/README.md
+/:
+  en: 58d959ac012a9bbf
+  zh: 79281fff8f4fe583
+/interaction-the-human-collaboration-plane:
+  en: ef53a05d6b6079af
+  zh: d26ca224289c34a3
+/interaction-the-human-collaboration-plane/summary:
+  en: b3d2ced329e2ccec
+  zh: 852f0e5f4f526ab5
+/interaction-the-human-collaboration-plane/table-of-contents:
+  en: 1eb35b015a6c423f
+  zh: a8a3dceee2c9e943
+/interaction-the-human-collaboration-plane/packages:
+  en: cdebe8ad5bd5f569
+  zh: 4fc1090e126eb0cd
+/interaction-the-human-collaboration-plane/related-documentation:
+  en: 5570c6aa054b48d1
+  zh: 2295377a11b871dc
+/interaction-the-human-collaboration-plane/dev-note:
+  en: 5de1d6304e00c58f
+  zh: 8d8225361cfa29e5

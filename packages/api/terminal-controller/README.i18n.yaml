@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/api/terminal-controller/README.md
+/:
+  en: 6a19f6d3fdfe0db2
+  zh: a361afe6b8cd3010
+/musenli-arbor-api-terminal-controller:
+  en: b0c45bcb36840c55
+  zh: 1666e5cc1728e929
+/musenli-arbor-api-terminal-controller/summary:
+  en: 5985b6f8e0dc3a0c
+  zh: 497c404ded3c0ff5
+/musenli-arbor-api-terminal-controller/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 1fa9a72d1ee045cc
+/musenli-arbor-api-terminal-controller/use-this-package:
+  en: 8ee53d0acf75ecf2
+  zh: c90b471ced426077
+/musenli-arbor-api-terminal-controller/use-this-package/agent-terminals:
+  en: 74693364f95feaee
+  zh: a8616995fa96b5c7
+/musenli-arbor-api-terminal-controller/understand-the-implementation:
+  en: a68a58fc4f7792bd
+  zh: dc451a649c2dcec2
+/musenli-arbor-api-terminal-controller/further-exploration:
+  en: 0e3b96095f460ada
+  zh: f11578b91a7e0c9a
+/musenli-arbor-api-terminal-controller/model-experience:
+  en: fb5f516513af2f6b
+  zh: b50c7f4bab7b92e2
+/musenli-arbor-api-terminal-controller/model-experience/kv-cache-effect:
+  en: baeb16690418f7a6
+  zh: bb4eea365b773b3e
+/musenli-arbor-api-terminal-controller/known-limitations-and-deferred-work:
+  en: 75160908851521f5
+  zh: 61ead8df66cf7ccf
+/musenli-arbor-api-terminal-controller/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 7aeea62eda52b83b

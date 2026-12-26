@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/llm/deepseek-llm-api-extensions/README.md
+/:
+  en: 8805672f8507e16d
+  zh: 07696ec60f8d86e8
+/musenli-arbor-deepseek-llm-api-extensions:
+  en: c83a76b7ae5a087e
+  zh: 840293feebde6a9e
+/musenli-arbor-deepseek-llm-api-extensions/summary:
+  en: a035828650d7c654
+  zh: 7edcce78db01059d
+/musenli-arbor-deepseek-llm-api-extensions/table-of-contents:
+  en: 6b7f62c318c9aad6
+  zh: 5e22d58884e60c87
+/musenli-arbor-deepseek-llm-api-extensions/service:
+  en: 598e288b2b4b66eb
+  zh: 462c42985220978b
+/musenli-arbor-deepseek-llm-api-extensions/model-experience:
+  en: 541394df352f8c4e
+  zh: ffb14d631ea54152
+/musenli-arbor-deepseek-llm-api-extensions/model-experience/kv-cache-effect:
+  en: 2a9a9c06d56e455d
+  zh: 2ae8aaa4ce4b8667
+/musenli-arbor-deepseek-llm-api-extensions/known-limitations-and-deferred-work:
+  en: 440169524f1a1323
+  zh: 935424afe40201b7
+/musenli-arbor-deepseek-llm-api-extensions/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

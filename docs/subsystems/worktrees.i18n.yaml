@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for worktrees.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/worktrees.md
+/git-worktrees:
+  en: d6816b0f9fd49c1e
+  zh: 0fe7d5a913f16b6a
+/git-worktrees/creation-and-retention:
+  en: da9bd55af587b212
+  zh: 598560eaea3d955d
+/git-worktrees/request-and-result:
+  en: de8e485bd465c722
+  zh: 393cf45533a37ac6
+/git-worktrees/session-worktrees:
+  en: c9cba94062b6cd91
+  zh: 6db5bd25783075f9
+/git-worktrees/worktree-surfaces:
+  en: 4d1edddccb72cf76
+  zh: 1eb4d4697deb01f9

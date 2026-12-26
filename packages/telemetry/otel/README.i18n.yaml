@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/telemetry/otel/README.md
+/:
+  en: 49f35d8bc0fe3689
+  zh: ef2fd903cca7d129
+/musenli-arbor-otel:
+  en: 5f825d608cd1ab6b
+  zh: e2c6ed76368aed9b
+/musenli-arbor-otel/summary:
+  en: e32c122f34c04593
+  zh: bea48183ab438454
+/musenli-arbor-otel/table-of-contents:
+  en: 23386452a66b2fbd
+  zh: 55b2121ae6059425
+/musenli-arbor-otel/use-this-package:
+  en: a725bb5039d76f58
+  zh: c831765b954b8ea7
+/musenli-arbor-otel/use-this-package/minimal-configuration:
+  en: 333ac0b1525f7429
+  zh: 006c2f16f50c0687
+/musenli-arbor-otel/understand-the-implementation:
+  en: 4e8908b7c6a86d4d
+  zh: 92e4531a53ded572
+/musenli-arbor-otel/further-exploration:
+  en: deff7a2727c3e216
+  zh: 22406aea968282bc
+/musenli-arbor-otel/model-experience:
+  en: 5b364b9451ced69f
+  zh: 025feb91ef96bdb8
+/musenli-arbor-otel/model-experience/kv-cache-effect:
+  en: 8be9251f0d5256ed
+  zh: d46143a02855c8bc
+/musenli-arbor-otel/known-limitations-and-deferred-work:
+  en: cb71e0b1e8a1fc02
+  zh: a0f4eb85d990a29d
+/musenli-arbor-otel/known-limitations-and-deferred-work/dev-note:
+  en: 0a1253c6f7b5e8b9
+  zh: 9f56528562c7c914

@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for api-gateway.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/api-gateway.md
+/api-gateway:
+  en: 08ee1e6608ef3e4a
+  zh: 746440068a7d5c26
+/api-gateway/programming-model:
+  en: 5a9f0772611b95e4
+  zh: fcc6f5bfcc117110
+/api-gateway/component-responsibilities:
+  en: d994d80e8e227eca
+  zh: f7d06b3375543105
+/api-gateway/strict-generation-pipeline:
+  en: 3f612ae594fb11f4
+  zh: 11140d7b2853bfe7
+/api-gateway/runtime-invocation:
+  en: 37b4858fa48a61b6
+  zh: 9a296a2171f1ab7d
+/api-gateway/src-development-fallback:
+  en: 9570ffe7a348e5ac
+  zh: 2b70b61b1ff1fbb0
+/api-gateway/development-mode:
+  en: c712d80edbbf7afc
+  zh: 687fc1125aab6c2d
+/api-gateway/boundaries:
+  en: 75a0c59b23b9e049
+  zh: 7c893551e6526609
+/api-gateway/boundaries/business-ownership:
+  en: 98dd821cb5a2f6dc
+  zh: 7c687eeaebf0ab64

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-12-15-liveshare-viewer-upload.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-12-15-liveshare-viewer-upload.md
+/agent-note-liveshare-viewer-image-and-file-uploads:
+  en: b0086e28fc85c567
+  zh: 8525441444ea32f7
+/agent-note-liveshare-viewer-image-and-file-uploads/problem:
+  en: 1919007bbb370a79
+  zh: 8db00243c13e51ff
+/agent-note-liveshare-viewer-image-and-file-uploads/decision:
+  en: e7bd70fd05b3d4bb
+  zh: 4eefb4020851034b
+/agent-note-liveshare-viewer-image-and-file-uploads/alternatives-considered:
+  en: c68c7278681271a8
+  zh: ed7adf02d5df7a30
+/agent-note-liveshare-viewer-image-and-file-uploads/consequences:
+  en: 4fe46e1af2de6395
+  zh: e6693c1750a1469e

@@ -1,0 +1,89 @@
+{
+  "name": "@musenli/arbor-client-ui-user-questions",
+  "description": "Web ask_user_question composer takeover and plan-review presentation UI",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/client/ui-user-questions"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "arbor": {
+    "client": {
+      "inject": [
+        "@musenli/arbor-api-remotes",
+        "@musenli/arbor-api-session-controller",
+        "@musenli/arbor-client-locale",
+        "@musenli/arbor-client-ui-conversation",
+        "@musenli/arbor-client-ui-renderer",
+        "@musenli/arbor-client-ui-session",
+        "@musenli/arbor-client-ui-chat"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-api-remotes": "workspace:*",
+    "@musenli/arbor-api-session-controller": "workspace:*",
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-client-locale": "workspace:*",
+    "@musenli/arbor-client-store": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-user-questions": "workspace:*",
+    "@musenli/arbor-client-ui-primitives": "workspace:*",
+    "@musenli/arbor-client-ui-slots": "workspace:*",
+    "@musenli/arbor-client-ui-renderer": "workspace:*",
+    "@musenli/arbor-client-ui-session": "workspace:*",
+    "@musenli/arbor-typert-protocol": "workspace:*",
+    "react": "^19.3.1",
+    "@musenli/arbor-client-ui-conversation": "workspace:*",
+    "@musenli/arbor-client-connection": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "clsx": "^2.0.0",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-client-ui-chat": "workspace:*",
+    "@musenli/arbor-client-ui-tool": "workspace:*",
+    "@musenli/arbor-tool-registry-ptc": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

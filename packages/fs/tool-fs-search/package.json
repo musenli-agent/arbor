@@ -1,0 +1,74 @@
+{
+  "name": "@musenli/arbor-tool-fs-search",
+  "description": "Model-facing filesystem discovery tools (glob, grep) backed by the packaged ripgrep binary (@vscode/ripgrep)",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/fs/tool-fs-search"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~",
+    "@musenli/arbor-util-ripgrep": "workspace:*",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-output-retention": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-spill": "workspace:*",
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-working-directory": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-subprocess-local": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-output-retention": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-spill": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tool-testkit": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-working-directory": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@vscode/ripgrep": "^1.18.0",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*",
+    "@musenli/arbor-exec-host": "workspace:*"
+  }
+}

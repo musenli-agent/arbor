@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/client-ui-read-aloud/README.md
+/:
+  en: 53bfbaa76ffa8574
+  zh: 634566f846736f61
+/musenli-arbor-client-ui-read-aloud:
+  en: a060448d8c9f8b36
+  zh: c47703043ffb63ac
+/musenli-arbor-client-ui-read-aloud/summary:
+  en: f08dd73628ff0dfe
+  zh: 837593c08eb95bc1
+/musenli-arbor-client-ui-read-aloud/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 364c80ee00a374ff
+/musenli-arbor-client-ui-read-aloud/use-this-package:
+  en: eac2e480388616d8
+  zh: 4c450516e8b299ee
+/musenli-arbor-client-ui-read-aloud/understand-the-implementation:
+  en: 834de5b505150da3
+  zh: 6efc4e568bab1fb4
+/musenli-arbor-client-ui-read-aloud/further-exploration:
+  en: 1949596a10fba3b4
+  zh: d0ad3e7b06ae36e6
+/musenli-arbor-client-ui-read-aloud/model-experience:
+  en: f82854c98d04c406
+  zh: 134035463327bf3e
+/musenli-arbor-client-ui-read-aloud/model-experience/kv-cache-effect:
+  en: 66be37e1b3abcae7
+  zh: a4b8524ebbb39ca9
+/musenli-arbor-client-ui-read-aloud/known-limitations-and-deferred-work:
+  en: bf469cdcea54044d
+  zh: 557122382f43649a
+/musenli-arbor-client-ui-read-aloud/known-limitations-and-deferred-work/dev-note:
+  en: 17b8fcbe7da13908
+  zh: c96b162f809c9bea

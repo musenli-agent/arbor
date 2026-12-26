@@ -1,0 +1,143 @@
+{
+  "name": "@musenli/arbor-subagent",
+  "description": "Abstract subagent seam (ctx.subagents): named-provider registry for delegating to child agents",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/subagent/subagent"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client.d.ts",
+      "default": "./lib/types/client.js"
+    },
+    "./typert": {
+      "types": "./lib/typert.host.d.ts",
+      "default": "./lib/typert.host.js"
+    },
+    "./remote": {
+      "types": "./lib/typert.remote-client.d.ts",
+      "default": "./lib/typert.remote-client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "lib/typert.host.js",
+    "lib/typert.host.d.ts",
+    "lib/typert.remote-client.js",
+    "lib/typert.remote-client.d.ts",
+    "lib/typert.remote-client.d.ts.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-chunked-list": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-preset-registry": "workspace:*",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-sandbox": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-data": "workspace:*",
+    "@musenli/arbor-session-persistence": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-session-query": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-typert-protocol": "workspace:*",
+    "@musenli/arbor-user-approval": "workspace:*",
+    "@musenli/arbor-util-time": "workspace:*",
+    "@musenli/arbor-permission-presets": "workspace:*",
+    "@musenli/arbor-workspace": "workspace:*",
+    "@musenli/arbor-working-directory": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@musenli/arbor-agent-preset-registry": {
+      "optional": true
+    },
+    "@musenli/arbor-permission-presets": {
+      "optional": true
+    },
+    "@musenli/arbor-sandbox": {
+      "optional": true
+    },
+    "@musenli/arbor-sandbox-policy": {
+      "optional": true
+    },
+    "@musenli/arbor-session-persistence": {
+      "optional": true
+    },
+    "@musenli/arbor-session-query": {
+      "optional": true
+    },
+    "@musenli/arbor-workspace": {
+      "optional": true
+    },
+    "@musenli/arbor-user-approval": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-preset-registry": "workspace:*",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-error": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-sandbox": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-data": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-persistence": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-session-query": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-typert-protocol": "workspace:*",
+    "@musenli/arbor-user-approval": "workspace:*",
+    "@musenli/arbor-util-time": "workspace:*",
+    "@musenli/arbor-permission-presets": "workspace:*",
+    "@musenli/arbor-workspace": "workspace:*",
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-fs-sandbox": "workspace:*",
+    "@musenli/arbor-tool-fs": "workspace:*",
+    "@musenli/arbor-session-persistence-jsonl": "workspace:*",
+    "@musenli/arbor-exec-host": "workspace:*",
+    "@musenli/arbor-exec-host-policy": "workspace:*",
+    "@musenli/arbor-working-directory": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*"
+  }
+}

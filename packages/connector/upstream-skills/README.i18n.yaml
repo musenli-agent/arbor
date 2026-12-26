@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/upstream-skills/README.md
+/:
+  en: 44d39edd12ad61e2
+  zh: 8acfe6fbcf1e5b2b
+/musenli-arbor-upstream-skills:
+  en: acdb240ca90987aa
+  zh: 2f76a58e87f0e473
+/musenli-arbor-upstream-skills/summary:
+  en: c4ed71e8af6972b6
+  zh: 8ad5edac6bb1b6ea
+/musenli-arbor-upstream-skills/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5b6bd00fce5371c3
+/musenli-arbor-upstream-skills/use-this-package:
+  en: 4fb803d56a5f4160
+  zh: a0746a984d3cb313
+/musenli-arbor-upstream-skills/use-this-package/when-to-choose-it:
+  en: 864a01de5a4ba7aa
+  zh: 06db4091df86a934
+/musenli-arbor-upstream-skills/use-this-package/minimal-configuration:
+  en: ee88945f2021dda1
+  zh: 767d2e640cc1e76b
+/musenli-arbor-upstream-skills/use-this-package/register-an-entry-skill:
+  en: 422a2d37980f64fd
+  zh: 2b6fbd239d061a4f
+/musenli-arbor-upstream-skills/use-this-package/kept-files-and-verification:
+  en: 0633b5470e6b4e6c
+  zh: 419916b5b305aa7d
+/musenli-arbor-upstream-skills/use-this-package/replaced-pins:
+  en: 36ce2479824ebde7
+  zh: 440502c397cd4bf2
+/musenli-arbor-upstream-skills/use-this-package/pinning-a-commit:
+  en: ea5587081cc3b471
+  zh: e0993a154ae79dc1
+/musenli-arbor-upstream-skills/understand-the-implementation:
+  en: 537457cf313ad305
+  zh: 758f4b2ad9dd219c
+/musenli-arbor-upstream-skills/further-exploration:
+  en: 81855354eed02511
+  zh: 641a587df0eb3d4a
+/musenli-arbor-upstream-skills/model-experience:
+  en: b07b630010101dc1
+  zh: ca9e621c112e3d46
+/musenli-arbor-upstream-skills/model-experience/kv-cache-effect:
+  en: 3224e8077c9184e4
+  zh: 2e9f0659a2cf25b9
+/musenli-arbor-upstream-skills/known-limitations-and-deferred-work:
+  en: c9dc49c2a45babcd
+  zh: ad314fab66d325fe
+/musenli-arbor-upstream-skills/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

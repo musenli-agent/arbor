@@ -1,0 +1,88 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/schedule/tool-schedule/README.md
+/:
+  en: d77b6ecc8e63e0f2
+  zh: 19ff500139aec118
+/musenli-arbor-tool-schedule:
+  en: d4feae2c3900cd18
+  zh: 2a9c691e9ae8a1ae
+/musenli-arbor-tool-schedule/summary:
+  en: cc222ffd79537761
+  zh: 4026a4182506c9a2
+/musenli-arbor-tool-schedule/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-tool-schedule/use-this-package:
+  en: d54bb40aa19d48e9
+  zh: 5ff029a30b4ee2c4
+/musenli-arbor-tool-schedule/use-this-package/when-to-choose-it:
+  en: 4dc86a19e5305cf2
+  zh: 33d4d6ca5b57c816
+/musenli-arbor-tool-schedule/use-this-package/user-authorization:
+  en: 0592da8f4fb25fd7
+  zh: 3d89e74735237026
+/musenli-arbor-tool-schedule/use-this-package/the-four-tools:
+  en: 4d51428cdba6d786
+  zh: e8a7943351879bd8
+/musenli-arbor-tool-schedule/use-this-package/minimal-configuration:
+  en: 4da5d0e7bff6f5b3
+  zh: 093699c732eacf72
+/musenli-arbor-tool-schedule/understand-the-implementation:
+  en: 4580221ad6a1f8b0
+  zh: 32b9cd6c3a7e05c4
+/musenli-arbor-tool-schedule/understand-the-implementation/source-map:
+  en: 9d899dc328be7e20
+  zh: f0c353326e644395
+/musenli-arbor-tool-schedule/further-exploration:
+  en: e8293562155d11d6
+  zh: c0d8a15507dff854
+/musenli-arbor-tool-schedule/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-tool-schedule/model-experience/shared-system-prompt:
+  en: eb7c154ebdf40bd7
+  zh: 40f739f10eb4c89e
+/musenli-arbor-tool-schedule/model-experience/shared-system-prompt/what-the-model-sees:
+  en: 71be47136d907e87
+  zh: f323b0d10f5fb650
+/musenli-arbor-tool-schedule/model-experience/shared-system-prompt/what-the-model-sees/task-authorization:
+  en: 286eac8fa217213b
+  zh: 805ac84224bc2140
+/musenli-arbor-tool-schedule/model-experience/shared-system-prompt/token-effect:
+  en: f943e9c303ec4c7b
+  zh: f44cb084c17b6d2b
+/musenli-arbor-tool-schedule/model-experience/shared-system-prompt/kv-cache-effect:
+  en: 8ecdb4f045cb35e5
+  zh: 46cd350ee096511d
+/musenli-arbor-tool-schedule/model-experience/tool-schemas:
+  en: 3039bc5e7a796b21
+  zh: 6b7a9eaf69c9ea53
+/musenli-arbor-tool-schedule/model-experience/tool-schemas/what-the-model-sees:
+  en: 83222fd0fa8ca276
+  zh: 70d767f3ca485ad8
+/musenli-arbor-tool-schedule/model-experience/tool-schemas/token-effect:
+  en: 70fb9094859d0804
+  zh: 30726b045484713c
+/musenli-arbor-tool-schedule/model-experience/tool-schemas/kv-cache-effect:
+  en: 332231fb9f1b8146
+  zh: eace0b2e789d1c0f
+/musenli-arbor-tool-schedule/model-experience/task-results:
+  en: c47b2272c94ac202
+  zh: 6a5bcfde187b3007
+/musenli-arbor-tool-schedule/model-experience/task-results/what-the-model-sees:
+  en: 18459cc1f3009e83
+  zh: 00a9e870dae49f58
+/musenli-arbor-tool-schedule/model-experience/task-results/token-effect:
+  en: 681160f74fec9bec
+  zh: c4cec94e94c56aa8
+/musenli-arbor-tool-schedule/model-experience/task-results/kv-cache-effect:
+  en: 2fbf2175168e8244
+  zh: 9c4c1964ae59e661
+/musenli-arbor-tool-schedule/known-limitations-and-deferred-work:
+  en: 0b438d65ca0e09ed
+  zh: b1d0894bfe0a4e8f
+/musenli-arbor-tool-schedule/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: b2ee0fbaa165910d

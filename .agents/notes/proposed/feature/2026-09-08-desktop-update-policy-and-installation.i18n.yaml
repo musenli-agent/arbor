@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for 2026-09-08-desktop-update-policy-and-installation.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/feature/2026-09-08-desktop-update-policy-and-installation.md
+/agent-note-desktop-update-policy-and-installation:
+  en: 33a3438d989e51f3
+  zh: db50a00d672b66d5
+/agent-note-desktop-update-policy-and-installation/problem:
+  en: 3cd672ca5292f231
+  zh: 622718b03bd58e3e
+/agent-note-desktop-update-policy-and-installation/proposal:
+  en: a96e70f5bc1334af
+  zh: e8987a54a8e669a8
+/agent-note-desktop-update-policy-and-installation/proposal/release-and-backend-qualification:
+  en: 2e8866f29d0808ff
+  zh: 86e752a0aac14d5c
+/agent-note-desktop-update-policy-and-installation/proposal/open-product-choices:
+  en: 02e9d2e81a440cd8
+  zh: cf7166a6cd6e2fb4
+/agent-note-desktop-update-policy-and-installation/proposal/cdn-and-capacity-qualification:
+  en: 024bce444d71e478
+  zh: d6b42d4029afa858
+/agent-note-desktop-update-policy-and-installation/alternatives-considered:
+  en: ff419f29cfc6702b
+  zh: dc79b9d3d9bef98f
+/agent-note-desktop-update-policy-and-installation/acceptance-criteria:
+  en: db7d20578a44d2ca
+  zh: 81b71132c9c08725
+/agent-note-desktop-update-policy-and-installation/risks:
+  en: c518abbbfd98b9ca
+  zh: 0d325d2b825eee87

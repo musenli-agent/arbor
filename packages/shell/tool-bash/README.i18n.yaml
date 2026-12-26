@@ -1,0 +1,136 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shell/tool-bash/README.md
+/:
+  en: aa0f6a31440050d2
+  zh: 388fc575115b9a4f
+/musenli-arbor-tool-bash:
+  en: fad29087aaae2300
+  zh: 4be79b2995da17e9
+/musenli-arbor-tool-bash/summary:
+  en: 8be83e120a07d2bb
+  zh: 0f14d103a01d3ac1
+/musenli-arbor-tool-bash/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-tool-bash/use-this-package:
+  en: 2f5e0119690ae382
+  zh: 57ead886005661c8
+/musenli-arbor-tool-bash/use-this-package/minimal-configuration:
+  en: c2e763ba2c49558f
+  zh: f90be271d7ac0681
+/musenli-arbor-tool-bash/use-this-package/running-a-command:
+  en: 1005c9f33b505fbc
+  zh: 878520f9278398ae
+/musenli-arbor-tool-bash/use-this-package/running-long-commands-in-the-background:
+  en: b9e13bd704becf7e
+  zh: 997f91901ba35f2a
+/musenli-arbor-tool-bash/use-this-package/foreground-commands-as-jobs:
+  en: 3da8441e282c995a
+  zh: cdaf247f1016425f
+/musenli-arbor-tool-bash/use-this-package/sandboxed-execution-and-escalation:
+  en: f2dc38f5169dc6cd
+  zh: 73cdbf252836c51e
+/musenli-arbor-tool-bash/use-this-package/running-on-a-remote-execution-host:
+  en: bb2c6d65371b5568
+  zh: d78fbdd071fcdc8f
+/musenli-arbor-tool-bash/use-this-package/remote-background-commands:
+  en: e4d4ac43a7f06d70
+  zh: f9584a66f79d3cc6
+/musenli-arbor-tool-bash/use-this-package/remote-confinement:
+  en: 10315f1d7c90fc67
+  zh: a7b5cbc6be1c7688
+/musenli-arbor-tool-bash/use-this-package/what-can-go-wrong:
+  en: 4acc16d9eb93223d
+  zh: 8bfcffc1dc9167e7
+/musenli-arbor-tool-bash/understand-the-implementation:
+  en: 165313776a851b51
+  zh: 828f48807036aff0
+/musenli-arbor-tool-bash/understand-the-implementation/design-philosophy:
+  en: d48955a059276d4a
+  zh: f1372910a64afcc1
+/musenli-arbor-tool-bash/understand-the-implementation/source-map:
+  en: 443196d4ee1a0242
+  zh: 537619839da82e91
+/musenli-arbor-tool-bash/understand-the-implementation/request-resolution:
+  en: 4ec549c109066c2b
+  zh: 5a6b2aba23f53bf1
+/musenli-arbor-tool-bash/understand-the-implementation/rendering-story:
+  en: 25f617d1e54bcff5
+  zh: 1d86e2e65295e4a2
+/musenli-arbor-tool-bash/further-exploration:
+  en: c5eb7f37d3af83d5
+  zh: 6760422d47f59881
+/musenli-arbor-tool-bash/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-tool-bash/model-experience/system-prompt:
+  en: cf78b9dd5596495f
+  zh: bd44560f8c2435e8
+/musenli-arbor-tool-bash/model-experience/system-prompt/what-the-model-sees:
+  en: f8173d0103e0c6b6
+  zh: ed8b92539ee74156
+/musenli-arbor-tool-bash/model-experience/system-prompt/what-the-model-sees/bash-guidance:
+  en: 2d65d6ca9b82df1d
+  zh: 016a14eee33eba62
+/musenli-arbor-tool-bash/model-experience/system-prompt/token-effect:
+  en: a38d59e3e6d8a1c9
+  zh: 96d60abecd38307b
+/musenli-arbor-tool-bash/model-experience/system-prompt/kv-cache-effect:
+  en: 06f29b209347522f
+  zh: 4dd39a5a3b738c59
+/musenli-arbor-tool-bash/model-experience/tool-schemas:
+  en: 3039bc5e7a796b21
+  zh: 6b7a9eaf69c9ea53
+/musenli-arbor-tool-bash/model-experience/tool-schemas/what-the-model-sees:
+  en: 5c7a9bc38cb593e2
+  zh: fcac651a8c074cfd
+/musenli-arbor-tool-bash/model-experience/tool-schemas/token-effect:
+  en: cdbd4262314e6856
+  zh: e8c12c0cf5492386
+/musenli-arbor-tool-bash/model-experience/tool-schemas/kv-cache-effect:
+  en: 8b821a8b34948af9
+  zh: 858244c080bfc5cb
+/musenli-arbor-tool-bash/model-experience/foreground-result:
+  en: d83f1f25a3719c54
+  zh: 445ca808e28dc936
+/musenli-arbor-tool-bash/model-experience/foreground-result/what-the-model-sees:
+  en: d50eab7503ef287d
+  zh: 4ed0816494e68c34
+/musenli-arbor-tool-bash/model-experience/foreground-result/token-effect:
+  en: b2018adbda15b8a7
+  zh: 79521073a45c7f80
+/musenli-arbor-tool-bash/model-experience/foreground-result/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 31911b4f3506d6c8
+/musenli-arbor-tool-bash/model-experience/background-job-context-and-results:
+  en: 38ce70c1818a5694
+  zh: ed3ad10f12ed1b8e
+/musenli-arbor-tool-bash/model-experience/background-job-context-and-results/what-the-model-sees:
+  en: e782b8472257f423
+  zh: fe33aabde8f37264
+/musenli-arbor-tool-bash/model-experience/background-job-context-and-results/token-effect:
+  en: 3a0d2d43640158d6
+  zh: 45ae711aedaa1d41
+/musenli-arbor-tool-bash/model-experience/background-job-context-and-results/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 31911b4f3506d6c8
+/musenli-arbor-tool-bash/model-experience/tool-errors:
+  en: 2d4f2c8605eccab3
+  zh: 67f1f0218f73c6bf
+/musenli-arbor-tool-bash/model-experience/tool-errors/what-the-model-sees:
+  en: a77cd5627ad6d86f
+  zh: bac4dcae815f9fe6
+/musenli-arbor-tool-bash/model-experience/tool-errors/token-effect:
+  en: a3a78ef476ec5e56
+  zh: dd2c8ad0f69e8ff1
+/musenli-arbor-tool-bash/model-experience/tool-errors/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 31911b4f3506d6c8
+/musenli-arbor-tool-bash/known-limitations-and-deferred-work:
+  en: 0e45ab83824b0e2d
+  zh: f59483c020a8587b
+/musenli-arbor-tool-bash/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,79 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/subagent/subagent-spawn-in-process/README.md
+/:
+  en: d510765ec1bebc28
+  zh: 35efb9f71f05f326
+/musenli-arbor-subagent-spawn-in-process:
+  en: d049dba6a6981968
+  zh: b86cccbe8da4473a
+/musenli-arbor-subagent-spawn-in-process/summary:
+  en: 980c1c1a44dfff81
+  zh: eada8585c1ce5e39
+/musenli-arbor-subagent-spawn-in-process/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-subagent-spawn-in-process/use-this-package:
+  en: 122739485b2b9d22
+  zh: 3e5354765adb9c6b
+/musenli-arbor-subagent-spawn-in-process/use-this-package/when-to-choose-it:
+  en: 3dd82b8d67e94f23
+  zh: 3e203cd79d432aa8
+/musenli-arbor-subagent-spawn-in-process/use-this-package/minimal-configuration:
+  en: 4aa44c3a1d0e2869
+  zh: 7f35766a2e91bea5
+/musenli-arbor-subagent-spawn-in-process/use-this-package/what-a-delegation-does:
+  en: a304a98a3f026b32
+  zh: cffc54a4abe8bc68
+/musenli-arbor-subagent-spawn-in-process/understand-the-implementation:
+  en: c35cc22d779c0aa8
+  zh: 9d9c107c145e3775
+/musenli-arbor-subagent-spawn-in-process/understand-the-implementation/design-concept:
+  en: f9c7ab6937861a0f
+  zh: 2a911318966d1409
+/musenli-arbor-subagent-spawn-in-process/understand-the-implementation/source-map:
+  en: 36ca9ec367e19d34
+  zh: c8d3b82dfaf84ac7
+/musenli-arbor-subagent-spawn-in-process/understand-the-implementation/run-flow:
+  en: b5ab4e8c7bf18ea8
+  zh: 25d52c140b6a7e2c
+/musenli-arbor-subagent-spawn-in-process/understand-the-implementation/ownership-and-scope:
+  en: 1288272d1eabfdc1
+  zh: 6efde7517f434179
+/musenli-arbor-subagent-spawn-in-process/further-exploration:
+  en: 3d6abb22ead21200
+  zh: f7881ca4a34d4f9a
+/musenli-arbor-subagent-spawn-in-process/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-subagent-spawn-in-process/model-experience/child-agent-request:
+  en: 05e6180f1498fdf9
+  zh: 2b05d2b97bfa67da
+/musenli-arbor-subagent-spawn-in-process/model-experience/child-agent-request/what-the-model-sees:
+  en: 84a5e689a55f5bec
+  zh: 89d6bcbe1a7fb6e7
+/musenli-arbor-subagent-spawn-in-process/model-experience/child-agent-request/token-effect:
+  en: eb373a4b35a4b548
+  zh: 9537d0e466e8bcd9
+/musenli-arbor-subagent-spawn-in-process/model-experience/child-agent-request/kv-cache-effect:
+  en: 6da85bad412c741e
+  zh: c9af9fd1b4e7eed2
+/musenli-arbor-subagent-spawn-in-process/model-experience/parent-tool-result-indirectly:
+  en: 75d061c2151624a7
+  zh: 71e58e020b60ff90
+/musenli-arbor-subagent-spawn-in-process/model-experience/parent-tool-result-indirectly/what-the-model-sees:
+  en: 74bfd2859964383a
+  zh: 4da76161cdc7a326
+/musenli-arbor-subagent-spawn-in-process/model-experience/parent-tool-result-indirectly/token-effect:
+  en: ff8045aa0f466c2a
+  zh: e38fc5c6af2ce076
+/musenli-arbor-subagent-spawn-in-process/model-experience/parent-tool-result-indirectly/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 3d6bc05b9eadfbc2
+/musenli-arbor-subagent-spawn-in-process/known-limitations-and-deferred-work:
+  en: 0ade5b7a561d5684
+  zh: 5eb2dd0ea1a86b15
+/musenli-arbor-subagent-spawn-in-process/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

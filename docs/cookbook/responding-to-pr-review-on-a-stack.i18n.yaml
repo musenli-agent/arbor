@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for responding-to-pr-review-on-a-stack.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cookbook/responding-to-pr-review-on-a-stack.md
+/responding-to-review-across-a-stacked-pr-chain:
+  en: 6a9e54affe428b49
+  zh: 93f35731c88647a3
+/responding-to-review-across-a-stacked-pr-chain/ground-rules:
+  en: c5032a3151a93c07
+  zh: c285e9c6cf39054c
+/responding-to-review-across-a-stacked-pr-chain/resolve-comments-through-the-stack:
+  en: 1bef03fd4a6717fe
+  zh: 1bcc5b4e40ac4979
+/responding-to-review-across-a-stacked-pr-chain/verify:
+  en: 07cfbae7602fc30e
+  zh: 19782f06ee3c4a74

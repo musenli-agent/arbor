@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/fs/fs/README.md
+/:
+  en: a94eb1470c498a2c
+  zh: cdd5faa0a8fcb562
+/musenli-arbor-fs:
+  en: 083703951b537831
+  zh: 37d78f1adb8ddaa0
+/musenli-arbor-fs/summary:
+  en: 4d473baf2746f270
+  zh: 762e9f3a34dd1e42
+/musenli-arbor-fs/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-fs/use-this-package:
+  en: deefcb64d33fbed2
+  zh: 998ab27ac3c18a7d
+/musenli-arbor-fs/use-this-package/choosing-and-mounting-a-backend:
+  en: 07ddc6a78527320d
+  zh: 8e0788663d8d080f
+/musenli-arbor-fs/use-this-package/what-the-service-lets-you-do:
+  en: 8fde28006b454081
+  zh: c7434dcf66f15d40
+/musenli-arbor-fs/understand-the-implementation:
+  en: 7e13d669ecc96d59
+  zh: b5fe7ae65812d926
+/musenli-arbor-fs/understand-the-implementation/design-philosophy:
+  en: c2cb22ba711ec7c8
+  zh: c1b5e99768d6d1e3
+/musenli-arbor-fs/understand-the-implementation/source-map:
+  en: 8ab63fdfa9f95759
+  zh: bb88918900d7458b
+/musenli-arbor-fs/understand-the-implementation/how-a-call-flows:
+  en: 3cefede64907731c
+  zh: 529ef3851c2fb5c1
+/musenli-arbor-fs/understand-the-implementation/the-fs-policy-events:
+  en: 23d3b4f561cd43a7
+  zh: f00e275002d01c6d
+/musenli-arbor-fs/understand-the-implementation/invariants:
+  en: 15b98bc9800b6eae
+  zh: 434d9dd05fa1a332
+/musenli-arbor-fs/further-exploration:
+  en: e4a88c51bf2a88db
+  zh: d40cda3661ce9be4
+/musenli-arbor-fs/model-experience:
+  en: 7bebe3a97ef99f17
+  zh: 65d90e544f2c7872
+/musenli-arbor-fs/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 0857e9b4dd363e0a
+/musenli-arbor-fs/known-limitations-and-deferred-work:
+  en: 314d6c2069162e5f
+  zh: f29520444a7a90bb
+/musenli-arbor-fs/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

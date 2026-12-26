@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-12-14-chat-session-stats.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/simplification/2026-12-14-chat-session-stats.md
+/agent-note-read-chat-activity-from-whole-session-statistics:
+  en: fe6d784d27fa4307
+  zh: d15233d87be0c58c
+/agent-note-read-chat-activity-from-whole-session-statistics/problem:
+  en: b8a59716996b19ba
+  zh: fe3822a1eda38947
+/agent-note-read-chat-activity-from-whole-session-statistics/decision:
+  en: 41e7a93e8d768633
+  zh: 496956057e38cf23
+/agent-note-read-chat-activity-from-whole-session-statistics/alternatives-considered:
+  en: 46f65badbb373ab6
+  zh: ad0d8d73600b86b9
+/agent-note-read-chat-activity-from-whole-session-statistics/consequences:
+  en: b0cc956cec0deabf
+  zh: 84fde776bd9b68e2
+/agent-note-read-chat-activity-from-whole-session-statistics/verification:
+  en: 75c283b7e50b9a11
+  zh: fcfd477f8f067c86

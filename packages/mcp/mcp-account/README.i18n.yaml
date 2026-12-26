@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/mcp/mcp-account/README.md
+/:
+  en: 70a732877b62b2ce
+  zh: 8b0603f007dcb53e
+/musenli-arbor-mcp-account:
+  en: 576b25f78306a466
+  zh: dc7abd48e5c8d041
+/musenli-arbor-mcp-account/summary:
+  en: 0b188163b487679f
+  zh: 138f33f1e1b12867
+/musenli-arbor-mcp-account/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5b6bd00fce5371c3
+/musenli-arbor-mcp-account/use-this-package:
+  en: 32a9a6c73f4de9b7
+  zh: f89f31928cc38161
+/musenli-arbor-mcp-account/use-this-package/what-the-section-shows:
+  en: ef7e267ec98fb8c9
+  zh: d70e28f5557b1ef3
+/musenli-arbor-mcp-account/understand-the-implementation:
+  en: 018642ea2f9b80fb
+  zh: 4354a1bbbcc0c39f
+/musenli-arbor-mcp-account/further-exploration:
+  en: 6ea77dd04d10633a
+  zh: 1327ba06400af337
+/musenli-arbor-mcp-account/model-experience:
+  en: 6a165deca1c0ba7f
+  zh: c39a92c3be7c7d0a
+/musenli-arbor-mcp-account/model-experience/kv-cache-effect:
+  en: 6f892e97e5702f38
+  zh: 8313f317ae847a4e
+/musenli-arbor-mcp-account/known-limitations-and-deferred-work:
+  en: 317096eba7461d0e
+  zh: f1e0b412fce3cc16
+/musenli-arbor-mcp-account/known-limitations-and-deferred-work/dev-note:
+  en: df33b77a86b1d1cb
+  zh: 6936bb9d4704a10b

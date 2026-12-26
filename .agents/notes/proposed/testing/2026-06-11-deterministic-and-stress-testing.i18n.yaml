@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-06-11-deterministic-and-stress-testing.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/testing/2026-06-11-deterministic-and-stress-testing.md
+/agent-note-loop-replay-and-scheduled-race-testing:
+  en: 03665f338f519637
+  zh: de9506f94cbf6f8c
+/agent-note-loop-replay-and-scheduled-race-testing/problem:
+  en: fe87d3f86a059d8b
+  zh: d46ccd075e857914
+/agent-note-loop-replay-and-scheduled-race-testing/proposal:
+  en: c39974fb5c3c0281
+  zh: 7522f2fe22649002
+/agent-note-loop-replay-and-scheduled-race-testing/alternatives-considered:
+  en: 840b45f2911ddc1f
+  zh: f8f81efb81cdc889
+/agent-note-loop-replay-and-scheduled-race-testing/acceptance-criteria:
+  en: 71c23039c06e51e1
+  zh: d2d928316d76d191
+/agent-note-loop-replay-and-scheduled-race-testing/risks:
+  en: cb5ebb441c0ccedf
+  zh: d57ed9d06215baad

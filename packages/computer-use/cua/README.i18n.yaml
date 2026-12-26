@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/computer-use/cua/README.md
+/:
+  en: ed2539c6d12f814a
+  zh: 55a6c9d7f0d21fb7
+/musenli-arbor-cua:
+  en: dba33b2499299946
+  zh: afc27b328f0ad1af
+/musenli-arbor-cua/summary:
+  en: 56ba95f443b330ae
+  zh: def59b312f3f1b3c
+/musenli-arbor-cua/table-of-contents:
+  en: 55c57ba6018bdde9
+  zh: 824ac31b2b6601f3
+/musenli-arbor-cua/use-this-package:
+  en: 3b6cb76c5a666e8b
+  zh: 8aef3e72a10cc6da
+/musenli-arbor-cua/use-this-package/action-rows-in-the-conversation:
+  en: 34526bddc57e24bb
+  zh: 2a0b80cadf3328f0
+/musenli-arbor-cua/use-this-package/permission-controls:
+  en: 0dff854d5892d5c3
+  zh: 783d669307aea1a9
+/musenli-arbor-cua/use-this-package/simulate-user-input:
+  en: 0e8e09f0e077fbec
+  zh: 1a2d428a8eebd847
+/musenli-arbor-cua/use-this-package/computer-use-skill-switch:
+  en: f68cf9a2c62a6737
+  zh: b3427a0ddd417298
+/musenli-arbor-cua/understand-the-implementation:
+  en: d9f5f860743f3000
+  zh: 6c11259762d95eed
+/musenli-arbor-cua/further-exploration:
+  en: 96abc489da6d375f
+  zh: 8f70936223721af6
+/musenli-arbor-cua/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-cua/model-experience/authorized-application-operations:
+  en: 0faf1e4d409d61aa
+  zh: 1866dd0b702f2a26
+/musenli-arbor-cua/model-experience/authorized-application-operations/what-the-model-sees:
+  en: 3ead8d6d7f39be37
+  zh: 2e4cd5f7b6e322d0
+/musenli-arbor-cua/model-experience/authorized-application-operations/token-effect:
+  en: b9b9827c0baf946d
+  zh: 137bf1a711bba968
+/musenli-arbor-cua/model-experience/authorized-application-operations/kv-cache-effect:
+  en: 2d5df52dafa1d940
+  zh: 06e815759b9150c3
+/musenli-arbor-cua/model-experience/computer-use-skill:
+  en: e439ee17abf4198c
+  zh: a30f902a8d2f1d30
+/musenli-arbor-cua/model-experience/computer-use-skill/what-the-model-sees:
+  en: 343a69e13fb6aa9a
+  zh: af5539ee984dba35
+/musenli-arbor-cua/model-experience/computer-use-skill/what-the-model-sees/catalog-description-verbatim:
+  en: a40fe6a294258114
+  zh: 982dec72b8a31ee1
+/musenli-arbor-cua/model-experience/computer-use-skill/token-effect:
+  en: 2083d63ef53f9c78
+  zh: 8d5aac0ac11fec92
+/musenli-arbor-cua/model-experience/computer-use-skill/kv-cache-effect:
+  en: 81c3a588450aae76
+  zh: aadfdd09a2ef3aa5
+/musenli-arbor-cua/known-limitations-and-deferred-work:
+  en: 40309832b6c1c3e2
+  zh: f212eb24df986b5a
+/musenli-arbor-cua/known-limitations-and-deferred-work/dev-note:
+  en: 0a1253c6f7b5e8b9
+  zh: 9f56528562c7c914

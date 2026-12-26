@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 03-services.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cordis-tutorial/03-services.md
+/3-services:
+  en: e227cb0f07dbad1c
+  zh: 423fb8a40e15fa18
+/3-services/provide-a-service:
+  en: 1b975d73d087bf41
+  zh: 40001a113113ed11
+/3-services/consume-a-service-with-inject:
+  en: 3007233be9cb90b2
+  zh: f30b9574dd5f39dc
+/3-services/dependencies-are-tracked-after-load:
+  en: e8ee9af8dac6b1cb
+  zh: a91017134fabf54d
+/3-services/optional-dependencies:
+  en: f765739ab1e2061a
+  zh: 71ddc054022b66a9
+/3-services/naming:
+  en: b69ea59a87884787
+  zh: a0a167182103bb02

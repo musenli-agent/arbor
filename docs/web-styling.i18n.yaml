@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for web-styling.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/web-styling.md
+/web-ui-style-reference:
+  en: 2e5c20e268746a34
+  zh: 4a64e8d1047bdb7d
+/web-ui-style-reference/ownership:
+  en: 82b525d46af95a02
+  zh: 30418b66651b0ea3
+/web-ui-style-reference/component-rules:
+  en: fd84320521f429b5
+  zh: db0717ba2294b1ff
+/web-ui-style-reference/input-capabilities:
+  en: 04f1d7cf42bc12ad
+  zh: 7f94dd4fe0212a5e
+/web-ui-style-reference/corner-radii-and-settings-cards:
+  en: a37e6720d435e04d
+  zh: d06ac6f42766e507
+/web-ui-style-reference/review-the-assembled-design:
+  en: 90b0f2a3b78b3361
+  zh: 1464a7d2754121a1
+/web-ui-style-reference/changing-the-system:
+  en: 5d1e91c8c7d8ca6d
+  zh: e0a244d82731605a

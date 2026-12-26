@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/skill/skill/README.md
+/:
+  en: ab82ac4bcc012854
+  zh: 3e2a2326e66f4bc3
+/musenli-arbor-skill:
+  en: d8d9a8ac73813d9d
+  zh: ed9c7f611b73dd42
+/musenli-arbor-skill/summary:
+  en: 5e7639c6c11ca82e
+  zh: 799ad6467569d621
+/musenli-arbor-skill/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-skill/use-this-package:
+  en: cb13ae81a3e0ae68
+  zh: e709d66f4b6b4dd5
+/musenli-arbor-skill/use-this-package/when-to-choose-it:
+  en: 6d41a1189448fb47
+  zh: 6e643a13d2f5ab02
+/musenli-arbor-skill/use-this-package/mount-and-configure:
+  en: f072683d6adde260
+  zh: f2a4206d866f42d3
+/musenli-arbor-skill/use-this-package/what-the-registry-gives-you:
+  en: 0cb7936c76a84e45
+  zh: a1fb8572481af54c
+/musenli-arbor-skill/use-this-package/observable-success-and-failures:
+  en: 46f81f14f5ccfcc1
+  zh: a74a1f8511a8de1e
+/musenli-arbor-skill/understand-the-implementation:
+  en: 89be1dad151abb04
+  zh: 9a1915c4d55bb9d2
+/musenli-arbor-skill/understand-the-implementation/design-concept:
+  en: c0fb1850f00f24b1
+  zh: 226883ab5635435d
+/musenli-arbor-skill/understand-the-implementation/source-map:
+  en: c7f6f2ecb227c68b
+  zh: b2e924975aec9692
+/musenli-arbor-skill/understand-the-implementation/catalog-collection:
+  en: bfa31912a9abe531
+  zh: b4457042a915ee38
+/musenli-arbor-skill/understand-the-implementation/loading-and-staleness:
+  en: e855d39692737103
+  zh: 396aa887a78989ec
+/musenli-arbor-skill/understand-the-implementation/invalidation:
+  en: d73258316127f5b5
+  zh: ddc6690f88922782
+/musenli-arbor-skill/further-exploration:
+  en: 5c519d76873bf44f
+  zh: 061af82fe914f19e
+/musenli-arbor-skill/model-experience:
+  en: 0daabd147f15b20f
+  zh: b08ec55d820789d4
+/musenli-arbor-skill/model-experience/kv-cache-effect:
+  en: 628a45ff9f6b0e74
+  zh: fda70b0eed2df1d7
+/musenli-arbor-skill/known-limitations-and-deferred-work:
+  en: c5456e001203fd7a
+  zh: 3cc6fa50700eec13
+/musenli-arbor-skill/known-limitations-and-deferred-work/dev-note:
+  en: 259ce6914314397d
+  zh: d500b1f988a83999

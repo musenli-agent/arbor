@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/mcp/mcp-manager/README.md
+/:
+  en: 706845526cca8ee3
+  zh: 8807cb31259da85a
+/musenli-arbor-mcp-manager:
+  en: fd25698ead254e36
+  zh: dd765d16edc3bf9c
+/musenli-arbor-mcp-manager/summary:
+  en: c8db11956ecb7f0a
+  zh: ebdfca46011ec394
+/musenli-arbor-mcp-manager/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: f14f34fce35a8d90
+/musenli-arbor-mcp-manager/use-this-package:
+  en: 5e76f394a1d98345
+  zh: 9edb981f85fadfbc
+/musenli-arbor-mcp-manager/use-this-package/when-to-choose-it:
+  en: e20221cec8d738b3
+  zh: 66dcd3f0bc9ce6c6
+/musenli-arbor-mcp-manager/use-this-package/minimal-configuration:
+  en: e92587a919bd9d84
+  zh: 1f87cb1ad346312e
+/musenli-arbor-mcp-manager/use-this-package/declaring-a-server-as-its-own-row:
+  en: f7500ef891e47383
+  zh: 185531609aa0e798
+/musenli-arbor-mcp-manager/use-this-package/managing-configured-servers:
+  en: ba5819f3623a5f90
+  zh: 139592da4f485a2f
+/musenli-arbor-mcp-manager/use-this-package/registering-a-server-from-a-plugin:
+  en: f39381880e3be29b
+  zh: bbf72968e33cac3b
+/musenli-arbor-mcp-manager/use-this-package/observing-and-recovering:
+  en: 025e8d130ca28266
+  zh: c2e39554e9ef0dc4
+/musenli-arbor-mcp-manager/use-this-package/oauth-authorization:
+  en: 1b744a9e23e47106
+  zh: feefc94255e146df
+/musenli-arbor-mcp-manager/use-this-package/remote-operations:
+  en: 335ba16547043685
+  zh: 2b1f8fa34999e2f5
+/musenli-arbor-mcp-manager/understand-the-implementation:
+  en: 8a74186fa5bfe79d
+  zh: c7c952876ca2992b
+/musenli-arbor-mcp-manager/understand-the-implementation/design-philosophy:
+  en: 11d1977fbb442b49
+  zh: e11948571f3a1266
+/musenli-arbor-mcp-manager/understand-the-implementation/source-map:
+  en: a3853c09381759f1
+  zh: f1674ac80026d90f
+/musenli-arbor-mcp-manager/understand-the-implementation/lifecycle-notes:
+  en: ca31d0c252cc42ac
+  zh: e9c4c537a6b10426
+/musenli-arbor-mcp-manager/further-exploration:
+  en: 6388ae801049ebbc
+  zh: b724a8dfd56d022b
+/musenli-arbor-mcp-manager/model-experience:
+  en: e4e024af4391b320
+  zh: 166d687a27f7b8e7
+/musenli-arbor-mcp-manager/model-experience/kv-cache-effect:
+  en: 7a8d0bf11425040b
+  zh: b39181f89ba4fbe8
+/musenli-arbor-mcp-manager/known-limitations-and-deferred-work:
+  en: 538bce8e410ceae0
+  zh: 7fb2bb2e87ae0486
+/musenli-arbor-mcp-manager/known-limitations-and-deferred-work/dev-note:
+  en: 2272617af014e5fd
+  zh: 76830af7fb3b1fbc

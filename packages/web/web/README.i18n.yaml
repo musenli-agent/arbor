@@ -1,0 +1,76 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/web/web/README.md
+/:
+  en: 31868a4f15364a93
+  zh: 86824e1a18e237a7
+/musenli-arbor-web:
+  en: 98810ce0da524c6c
+  zh: 12f8d8d7f8d0d713
+/musenli-arbor-web/summary:
+  en: e3370a3001f981bc
+  zh: 9977563bf8fa66c4
+/musenli-arbor-web/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-web/use-this-package:
+  en: 3cdf327cc891b4b4
+  zh: eee27aca9f719856
+/musenli-arbor-web/use-this-package/when-to-choose-it:
+  en: e9e304f225af5880
+  zh: 19d0f22331e8102b
+/musenli-arbor-web/use-this-package/minimal-configuration:
+  en: 0f4386d3ac1be1a9
+  zh: 517ea7fe9f25912f
+/musenli-arbor-web/use-this-package/searching-and-fetching:
+  en: 37f2fdfd61147df5
+  zh: e925c6127b31c61b
+/musenli-arbor-web/use-this-package/provider-selection:
+  en: 6218f2df18f7c269
+  zh: 0ad43e53b3d5affb
+/musenli-arbor-web/use-this-package/listing-providers:
+  en: f57d53b10af77afe
+  zh: 2348604b75e75ec6
+/musenli-arbor-web/use-this-package/listing-providers/add-another-provider:
+  en: 0522c8f3fd559a2c
+  zh: 8747c393b772a3f6
+/musenli-arbor-web/use-this-package/search-and-fetch-readiness:
+  en: cff2224205152c94
+  zh: 1608cb10cbc7c22d
+/musenli-arbor-web/use-this-package/failures-and-recovery:
+  en: d8d09ed3839f6474
+  zh: 7164d902f333592a
+/musenli-arbor-web/understand-the-implementation:
+  en: a3364d8193deb7f0
+  zh: d1c4afbf25a7ae4d
+/musenli-arbor-web/understand-the-implementation/design-philosophy:
+  en: 37cecf7386caa27c
+  zh: 11eb1701574cfa95
+/musenli-arbor-web/understand-the-implementation/source-map:
+  en: 2d8d315dba3b5f1e
+  zh: dca7443453d96ba7
+/musenli-arbor-web/understand-the-implementation/data-model:
+  en: 6708968f34c2e223
+  zh: f2c6dbb707af1514
+/musenli-arbor-web/understand-the-implementation/selection-flow:
+  en: 0472b53e93e9c7dc
+  zh: 63bd2d31724681e1
+/musenli-arbor-web/further-exploration:
+  en: b9d8b8e590960329
+  zh: 5a041b3a410dd2d8
+/musenli-arbor-web/model-experience:
+  en: 72bddbd4577a5a6c
+  zh: fcafac140cae8f00
+/musenli-arbor-web/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: d75d48f485447a74
+/musenli-arbor-web/known-limitations-and-deferred-work:
+  en: e1f751860275ef9c
+  zh: e6c5026609d3b634
+/musenli-arbor-web/known-limitations-and-deferred-work/dev-note:
+  en: 64ee46559b704be8
+  zh: 29e47b77c4e476e1
+/musenli-arbor-web/known-limitations-and-deferred-work/dev-note/future-observing-provider-state:
+  en: d1c4a0e55ec0603f
+  zh: 000f7c5af24d8f25

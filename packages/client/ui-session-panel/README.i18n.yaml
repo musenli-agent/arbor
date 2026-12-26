@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-session-panel/README.md
+/:
+  en: 9cfd79fbc4ba3dcb
+  zh: e5e498e99e2bebd2
+/musenli-arbor-client-ui-session-panel:
+  en: aaf3bf0e096ca7df
+  zh: fe950c67fb6007ab
+/musenli-arbor-client-ui-session-panel/summary:
+  en: b7c218e866af5624
+  zh: fb74e91766dfab67
+/musenli-arbor-client-ui-session-panel/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-session-panel/use-this-package:
+  en: 8d35154e6ad1092c
+  zh: 5c55fd57004d9ba4
+/musenli-arbor-client-ui-session-panel/use-this-package/docking-and-the-overlay:
+  en: 4c94dab176fd9524
+  zh: 1abf498f346a0a5c
+/musenli-arbor-client-ui-session-panel/use-this-package/section-order:
+  en: 490d729f297588ad
+  zh: f91c5c33f24ebe72
+/musenli-arbor-client-ui-session-panel/use-this-package/contribute-a-section:
+  en: 98703685e5c8a281
+  zh: adb73824113c65a4
+/musenli-arbor-client-ui-session-panel/use-this-package/session-activities-and-the-session-island:
+  en: 1f090c594972ef7a
+  zh: e36119bc43f06de9
+/musenli-arbor-client-ui-session-panel/understand-the-implementation:
+  en: 88171c5e5182992a
+  zh: 541516754a784fc6
+/musenli-arbor-client-ui-session-panel/further-exploration:
+  en: 39ec8456cc7be399
+  zh: 275de2638d842b05
+/musenli-arbor-client-ui-session-panel/model-experience:
+  en: 7e8bbe318a76fd54
+  zh: c60e87da2a37642a
+/musenli-arbor-client-ui-session-panel/model-experience/kv-cache-effect:
+  en: 47f982e326fe77fd
+  zh: 275b2ef7eec3ab19
+/musenli-arbor-client-ui-session-panel/known-limitations-and-deferred-work:
+  en: 8df91a043ae3bb61
+  zh: a3ecb8451f33b12e
+/musenli-arbor-client-ui-session-panel/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: b532016223ceceef

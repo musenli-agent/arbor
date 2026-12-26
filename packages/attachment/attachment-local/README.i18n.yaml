@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/attachment/attachment-local/README.md
+/:
+  en: c5907b627084f0de
+  zh: 882a81616ef710ae
+/musenli-arbor-attachment-local:
+  en: a7128937ca616333
+  zh: cc1d3e06e2f595d3
+/musenli-arbor-attachment-local/summary:
+  en: 2e4b0ba31895bb5f
+  zh: dbfaf570f5726290
+/musenli-arbor-attachment-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-attachment-local/use-this-package:
+  en: 912a19be4b59ff8a
+  zh: 9c14694cf2ebbaf2
+/musenli-arbor-attachment-local/use-this-package/minimal-configuration:
+  en: 406985362c562830
+  zh: c2bc9bb0f26f9aac
+/musenli-arbor-attachment-local/use-this-package/where-your-images-are-stored-and-how-long-they-last:
+  en: e5e1911e507519a1
+  zh: 802a784c448b59c8
+/musenli-arbor-attachment-local/use-this-package/what-happens-when-you-attach-an-image:
+  en: 75ba799b1e4edba4
+  zh: 06c5f76200e8da8a
+/musenli-arbor-attachment-local/use-this-package/request-image-byte-limits:
+  en: d2ad0b047828baf8
+  zh: 9c22a4b87fafdbec
+/musenli-arbor-attachment-local/use-this-package/what-can-go-wrong:
+  en: 377696b2dc08b170
+  zh: 6b831ef31c93f712
+/musenli-arbor-attachment-local/understand-the-implementation:
+  en: e44b0aa3e234a0ef
+  zh: b7dd6829478eb7f1
+/musenli-arbor-attachment-local/understand-the-implementation/design-decisions:
+  en: dcd9857653645420
+  zh: a27259a09f17465d
+/musenli-arbor-attachment-local/understand-the-implementation/write-and-read-paths:
+  en: 045a709b06c2bb83
+  zh: 0bda7558d60c0ff2
+/musenli-arbor-attachment-local/understand-the-implementation/source-map:
+  en: 05af85aa85934d01
+  zh: 1c89e80d496dc0a3
+/musenli-arbor-attachment-local/further-exploration:
+  en: 5c26bfc9b7162a0c
+  zh: fa132f7fc37844f2
+/musenli-arbor-attachment-local/model-experience:
+  en: 2e18b3dfbc5af126
+  zh: aaee1745632c561a
+/musenli-arbor-attachment-local/model-experience/kv-cache-effect:
+  en: 64670486210bdab7
+  zh: 44c988dd6268c1ff
+/musenli-arbor-attachment-local/known-limitations-and-deferred-work:
+  en: 46a33da5b3740127
+  zh: c3ac244228b81d8f
+/musenli-arbor-attachment-local/known-limitations-and-deferred-work/dev-note:
+  en: d56846da29ad869c
+  zh: 41e655e01351fd1d
+/musenli-arbor-attachment-local/known-limitations-and-deferred-work/dev-note/future-retention-and-remote-storage:
+  en: 73019f3c5453fe73
+  zh: 40d8a934e52d66a0

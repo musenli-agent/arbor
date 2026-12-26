@@ -1,0 +1,4 @@
+- id: sandbox
+  name: '@musenli/arbor-sandbox-local'
+- id: skills
+  name: '@musenli/arbor-skill'

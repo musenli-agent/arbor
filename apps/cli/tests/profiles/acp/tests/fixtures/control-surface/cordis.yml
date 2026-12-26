@@ -1,0 +1,21 @@
+# Keyless generic ACP v1 control-surface patch over `arbor --profile acp`.
+
+- id: llm-deepseek
+  name: '@musenli/arbor-llm-deepseek-api-key'
+  disabled: true
+
+- id: acp
+  name: '@musenli/arbor-acp'
+  config:
+    provider: control-fixture
+    model: alpha
+
+- id: session-persistence-jsonl
+  name: '@musenli/arbor-session-persistence-jsonl'
+  config:
+    root: !!js process.env.ARBOR_CONFORMANCE_PERSISTENCE_ROOT
+    compression: none
+
+- insert:
+    - id: control-surface-llm
+      name: './control-surface-llm.ts'

@@ -1,0 +1,112 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/compaction/compaction-basic/README.md
+/:
+  en: 4c3172f95eb524e1
+  zh: dd92ec1300ad9cbe
+/musenli-arbor-compaction-basic:
+  en: ebefeafd2fe36a29
+  zh: ac892e58f71db635
+/musenli-arbor-compaction-basic/summary:
+  en: bb2d817d247acd9d
+  zh: 24d361ec9da443ce
+/musenli-arbor-compaction-basic/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: bda879a892f240f0
+/musenli-arbor-compaction-basic/use-this-package:
+  en: 65107df0bd56a0d5
+  zh: ed9bcbb717ef948f
+/musenli-arbor-compaction-basic/use-this-package/what-you-get:
+  en: c0289842c870259f
+  zh: 01527dab8ef49168
+/musenli-arbor-compaction-basic/use-this-package/smallest-working-composition:
+  en: 55c4f73f7c948dc1
+  zh: f613283f2855a3c5
+/musenli-arbor-compaction-basic/use-this-package/tuning-when-condensation-starts:
+  en: 275c4365da6e048a
+  zh: 06cfbc1039008b5a
+/musenli-arbor-compaction-basic/use-this-package/what-happens-when-condensation-runs:
+  en: 8c5cf5921bb9b131
+  zh: 73fc4ed962fe01b1
+/musenli-arbor-compaction-basic/use-this-package/when-the-summary-request-does-not-fit:
+  en: a347bfe7d2f53680
+  zh: f64d64075eaa0cdb
+/musenli-arbor-compaction-basic/use-this-package/when-a-reply-does-not-fit:
+  en: 65ca67eb22fc46b0
+  zh: 2f10ff567f1702cd
+/musenli-arbor-compaction-basic/use-this-package/switching-models:
+  en: 70fa0dc06df566a4
+  zh: 975ecabc1e049674
+/musenli-arbor-compaction-basic/use-this-package/on-demand-condensation-with-compact:
+  en: 95c268d03d07313d
+  zh: 8470f17fc772ea03
+/musenli-arbor-compaction-basic/use-this-package/trimming-oversized-tool-outputs:
+  en: abc837cdc34c7e11
+  zh: 5d0547e892cf837a
+/musenli-arbor-compaction-basic/understand-the-implementation:
+  en: deb655b3b1860576
+  zh: 79f56e41a9dfe01f
+/musenli-arbor-compaction-basic/understand-the-implementation/design-philosophy:
+  en: 18097a5987564067
+  zh: ed1bda515fa725b4
+/musenli-arbor-compaction-basic/understand-the-implementation/automatic-triggers-and-overflow-recovery:
+  en: 180600a2fb75ded0
+  zh: d03e17c17170da56
+/musenli-arbor-compaction-basic/understand-the-implementation/summarization-mechanics:
+  en: 23b4f29ad2603fbb
+  zh: 1bd35b1b9ecbc5d0
+/musenli-arbor-compaction-basic/understand-the-implementation/the-region-transaction:
+  en: 034fd2aeceae9480
+  zh: a761d6e866ad92e5
+/musenli-arbor-compaction-basic/understand-the-implementation/config-resolution:
+  en: 4855f637553c80e6
+  zh: 70e41731d5909d2f
+/musenli-arbor-compaction-basic/understand-the-implementation/source-map:
+  en: 3508bf98c8cfc641
+  zh: 8cc6453ac2ff63af
+/musenli-arbor-compaction-basic/further-exploration:
+  en: 312d541d5cc4a996
+  zh: 0f6057d4efb715ad
+/musenli-arbor-compaction-basic/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-compaction-basic/model-experience/conversation-history:
+  en: 2e1148dd0f39a281
+  zh: cd68c9fff63534af
+/musenli-arbor-compaction-basic/model-experience/conversation-history/what-the-model-sees:
+  en: c1b9b20600c37da3
+  zh: f9828e13ee59eeec
+/musenli-arbor-compaction-basic/model-experience/conversation-history/what-the-model-sees/conversation-checkpoint-preamble:
+  en: 129d1eaba2519330
+  zh: 3ec517bdc6cb5ae3
+/musenli-arbor-compaction-basic/model-experience/conversation-history/what-the-model-sees/recent-messages-note:
+  en: 5e2e1ad74aab23bd
+  zh: 222d72649e42cf88
+/musenli-arbor-compaction-basic/model-experience/conversation-history/token-effect:
+  en: 629f244f5ca4912e
+  zh: 1d340f86851eb7d2
+/musenli-arbor-compaction-basic/model-experience/conversation-history/kv-cache-effect:
+  en: 2a66321bac5519fa
+  zh: 2de38c014363668f
+/musenli-arbor-compaction-basic/model-experience/auxiliary-summarizer-request:
+  en: 7169bd02a7a6c396
+  zh: 7c62e3d4a97c73f7
+/musenli-arbor-compaction-basic/model-experience/auxiliary-summarizer-request/what-the-model-sees:
+  en: b137f39cfd8d1eb4
+  zh: c4583b1622862200
+/musenli-arbor-compaction-basic/model-experience/auxiliary-summarizer-request/what-the-model-sees/compaction-instruction-final-user-message:
+  en: 39a362ee4890dbdb
+  zh: 3b98699120b1548e
+/musenli-arbor-compaction-basic/model-experience/auxiliary-summarizer-request/token-effect:
+  en: 5b4a4f3a4cf82c6f
+  zh: 74c0f659e96114f9
+/musenli-arbor-compaction-basic/model-experience/auxiliary-summarizer-request/kv-cache-effect:
+  en: af711a02cc321745
+  zh: 5a19655f6212178c
+/musenli-arbor-compaction-basic/known-limitations-and-deferred-work:
+  en: b235d058cc0bab39
+  zh: 12eb912c6ba644a5
+/musenli-arbor-compaction-basic/known-limitations-and-deferred-work/dev-note:
+  en: d5606ebf7d0e1b56
+  zh: 7309230458406034

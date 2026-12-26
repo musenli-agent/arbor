@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for python-sdk.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/python-sdk.md
+/get-started-with-the-python-sdk:
+  en: 45245555cf36d4f3
+  zh: d6c7bcfc350ae212
+/get-started-with-the-python-sdk/prerequisites:
+  en: b5a921f7d6c4a420
+  zh: ef51283857d18c64
+/get-started-with-the-python-sdk/install-the-sdk:
+  en: 5e76d365c405f685
+  zh: 852c8a34eb6c00bf
+/get-started-with-the-python-sdk/run-the-checked-in-example:
+  en: 5c14acc0d7dcb64c
+  zh: 0a25e53112e9b348
+/get-started-with-the-python-sdk/use-the-sdk-in-your-program:
+  en: 1815295d01bbff2a
+  zh: d09dceb8d550ac7c
+/get-started-with-the-python-sdk/install-or-define-plugins:
+  en: 07a918685a97d762
+  zh: 0b4443ce44aadbc2
+/get-started-with-the-python-sdk/install-or-define-plugins/opt-in-to-str-replace-editor:
+  en: 2d2a26fbd22213e6
+  zh: 2e4b4dbdef5eba67
+/get-started-with-the-python-sdk/install-or-define-plugins/enable-team-mode:
+  en: 81e5ab9035dc4a8e
+  zh: a67f5c8ab29c615e
+/get-started-with-the-python-sdk/understand-the-minimal-profile:
+  en: ec7fd22184973ee6
+  zh: cbefa1c01a1b9456

@@ -1,0 +1,87 @@
+{
+  "name": "@musenli/arbor-web-frontend",
+  "description": "Web application entry: vite build over the @musenli/arbor-client-web shell library; dist/ served by apps/cli's arbor web",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "apps/web"
+  },
+  "type": "module",
+  "exports": {
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "!dist/preview.html",
+    "!dist/preview",
+    "src"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "watch": "vite build --watch --no-emptyOutDir",
+    "build:preview": "pnpm --filter @musenli/arbor-experimental-webworker-runtime exec tsdown && pnpm --filter @musenli/arbor-experimental-webworker-packer exec tsdown && vite build && arbor-pack-vfs-image --out dist/preview/vfs-image.tar.gz",
+    "serve:preview": "http-server dist -a 0.0.0.0 -p 4173 -c-1",
+    "render:app-icons": "tsx scripts/render-app-icons.ts"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-device-hub": "workspace:*",
+    "zod": "4.6.6",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-cordis-plugin-group": "workspace:~",
+    "@musenli/arbor-client-modules": "workspace:*",
+    "@musenli/arbor-client-store": "workspace:*",
+    "@musenli/arbor-llm-mock-server": "workspace:*",
+    "@musenli/arbor-client-test-runtime": "workspace:*",
+    "@musenli/arbor-client-ui-deliverables": "workspace:*",
+    "@musenli/arbor-client-ui-dockkit": "workspace:*",
+    "@musenli/arbor-client-ui-primitives": "workspace:*",
+    "@musenli/arbor-client-ui-slots": "workspace:*",
+    "@musenli/arbor-client-web": "workspace:*",
+    "@musenli/arbor-cmdline": "workspace:*",
+    "@musenli/arbor-pwsh-local": "workspace:*",
+    "@musenli/arbor-agent-team": "workspace:*",
+    "@musenli/arbor-experimental-webworker-packer": "workspace:*",
+    "@musenli/arbor-experimental-webworker-runtime": "workspace:*",
+    "@musenli/arbor-remote-mock": "workspace:*",
+    "@musenli/arbor-session-projection-cache": "workspace:*",
+    "@musenli/arbor-tool-testkit": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*",
+    "@types/node": "^22.20.1",
+    "@types/ws": "8.18.1",
+    "http-server": "^14.1.1",
+    "fflate": "^0.8.2",
+    "playwright": "^1.49.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "0.35.5",
+    "typescript": "^6.0.3",
+    "vite": "^6.4.3",
+    "vitest": "^4.1.11",
+    "ws": "8.21.3",
+    "@musenli/arbor-client-ui-theme": "workspace:*",
+    "@musenli/arbor-launch-environment": "workspace:*",
+    "@musenli/arbor-workspace-changes": "workspace:*",
+    "@musenli/arbor-subprocess-local": "workspace:*",
+    "@musenli/arbor-experimental-auto-review": "workspace:*",
+    "@musenli/arbor-experimental-speech-to-text": "workspace:*",
+    "@musenli/arbor-experimental-voice-input-bundle": "workspace:*",
+    "@musenli/arbor-read-aloud-bundle": "workspace:*",
+    "@musenli/arbor-experimental-cot-translation-bundle": "workspace:*",
+    "@musenli/arbor-experimental-worktree": "workspace:*",
+    "@musenli/arbor-experimental-plugin-market-bundle": "workspace:*",
+    "@musenli/arbor-experimental-forge-bundle": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-message-quotes": "workspace:*"
+  }
+}

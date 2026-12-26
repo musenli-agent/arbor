@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for desktop-uninstall-cleanup.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/desktop-uninstall-cleanup.md
+/uninstall-arbor-desktop:
+  en: 0f9664416c703a57
+  zh: c54014a1f05de647
+/uninstall-arbor-desktop/1-uninstall-the-app:
+  en: 7fb1820fa56c8704
+  zh: 46c29fbd9738974b
+/uninstall-arbor-desktop/2-clean-up-local-data:
+  en: a5fb224f602e8abf
+  zh: c6f49a9f1bea2da4
+/uninstall-arbor-desktop/3-verify-cleanup:
+  en: 396bdba7cd24b278
+  zh: 2488dc9721081aee

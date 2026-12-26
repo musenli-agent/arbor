@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.3.0-rc.4/compaction-basic-retain-keys/guide.md
+/:
+  en: 00e13242602be668
+  zh: bf48f18e1519ee6d
+/musenli-arbor-compaction-basic-quotes-recent-dialogue-in-the-checkpoint-and-drops-compactionretries:
+  en: f9f4293383aaf91c
+  zh: 4b25086ffe828921
+/musenli-arbor-compaction-basic-quotes-recent-dialogue-in-the-checkpoint-and-drops-compactionretries/change:
+  en: 3d0f20d918b2b415
+  zh: cbcea3cd5c2ce577
+/musenli-arbor-compaction-basic-quotes-recent-dialogue-in-the-checkpoint-and-drops-compactionretries/migration:
+  en: c6625f036a29f807
+  zh: b020b5934e332ab8

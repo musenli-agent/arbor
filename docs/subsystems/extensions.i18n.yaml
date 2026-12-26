@@ -1,0 +1,7 @@
+# Bilingual-pair consistency record for extensions.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/extensions.md
+/extensions:
+  en: 7b4d141f64186cc7
+  zh: 7c9f0bfde404f5ee

@@ -1,0 +1,85 @@
+{
+  "name": "@musenli/arbor-spill-policy",
+  "description": "Token-budgeted tool-result retention with recoverable text and image paths",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/spill/spill-policy"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./notice": {
+      "types": "./lib/types/notice.d.ts",
+      "default": "./lib/types/notice.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-output-retention": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-spill": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-fs": "workspace:*",
+    "@musenli/arbor-token-meter": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-ptc-runtime-node": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-output-retention": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-spill": "workspace:*",
+    "@musenli/arbor-tool-testkit": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-fs-local": "workspace:*",
+    "@musenli/arbor-subprocess-local": "workspace:*",
+    "@musenli/arbor-sandbox-local": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-fs": "workspace:*",
+    "@musenli/arbor-token-meter": "workspace:*",
+    "@musenli/arbor-mcp-client": "workspace:*",
+    "@musenli/arbor-spill-local": "workspace:*",
+    "@musenli/arbor-llm-deepseek": "workspace:*",
+    "@musenli/arbor-ptc-runtime": "workspace:*",
+    "@musenli/arbor-attachment-local": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-tool-registry-ptc": "workspace:*",
+    "@musenli/arbor-tool-fs": "workspace:*",
+    "sharp": "0.35.5",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*"
+  }
+}

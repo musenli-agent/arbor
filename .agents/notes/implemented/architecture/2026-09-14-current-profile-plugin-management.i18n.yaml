@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-09-14-current-profile-plugin-management.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-14-current-profile-plugin-management.md
+/agent-note-current-profile-plugin-management-shares-cli-transactions:
+  en: dbdd415633e4d919
+  zh: 816ff921e5662170
+/agent-note-current-profile-plugin-management-shares-cli-transactions/problem:
+  en: 6bb727a659ba1503
+  zh: d2ebf5c8164a807e
+/agent-note-current-profile-plugin-management-shares-cli-transactions/decision:
+  en: a5acdb7a87b19ce9
+  zh: 72dae65465d67944
+/agent-note-current-profile-plugin-management-shares-cli-transactions/alternatives-considered:
+  en: 1d17c9c9a013221d
+  zh: d939a0311e0db2c4
+/agent-note-current-profile-plugin-management-shares-cli-transactions/consequences:
+  en: a51baa71aa3fe3f4
+  zh: 291db9e4ba5723d2

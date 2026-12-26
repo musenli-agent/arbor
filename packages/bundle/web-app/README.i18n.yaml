@@ -1,0 +1,109 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/web-app/README.md
+/:
+  en: 0f79d3a1effbe666
+  zh: 919de6bb62b2e6fb
+/musenli-arbor-web-app:
+  en: ce55a8326afe098a
+  zh: 9830e7d43778576b
+/musenli-arbor-web-app/summary:
+  en: 76e4b94adc9bf447
+  zh: 44e07482ff359798
+/musenli-arbor-web-app/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-web-app/use-this-package:
+  en: 1933e66a2eb91a3c
+  zh: c7114c43ccc06301
+/musenli-arbor-web-app/use-this-package/starting-the-web-gui:
+  en: 2451f656d5f4c672
+  zh: 91ad582f08ef3916
+/musenli-arbor-web-app/use-this-package/configuration:
+  en: c4d891c9c8a27826
+  zh: 8845b60eca5b1be0
+/musenli-arbor-web-app/use-this-package/listening-trust-and-public-deployments:
+  en: e5e42380fe03c792
+  zh: 4655b75c4b67f437
+/musenli-arbor-web-app/use-this-package/running-over-ssh:
+  en: 756faed94d27370b
+  zh: 782af7ea3ed73730
+/musenli-arbor-web-app/use-this-package/per-session-agent-setup:
+  en: df7112591458b97b
+  zh: 9b5e417e17b788c8
+/musenli-arbor-web-app/understand-the-implementation:
+  en: d3d237f2391bb31a
+  zh: 58495b808faa7d6f
+/musenli-arbor-web-app/understand-the-implementation/patch-semantics:
+  en: 546fd6fbac5ad310
+  zh: ef224714fbb1e466
+/musenli-arbor-web-app/understand-the-implementation/advertised-application-url:
+  en: 87a1227986933cd7
+  zh: 5b90b9d739d900cd
+/musenli-arbor-web-app/understand-the-implementation/readiness:
+  en: 7877e9da8aaa5151
+  zh: 3e96acf88f81baf2
+/musenli-arbor-web-app/understand-the-implementation/source-map:
+  en: 7b804e6ce5e6042a
+  zh: 67ef0fcab8337f6c
+/musenli-arbor-web-app/further-exploration:
+  en: 4bcfcc867771b00d
+  zh: b33e818bb2d773f4
+/musenli-arbor-web-app/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-web-app/model-experience/arbor-documentation-skill:
+  en: ee7c9d399f63dee2
+  zh: 85475faa21cab76a
+/musenli-arbor-web-app/model-experience/arbor-documentation-skill/what-the-model-sees:
+  en: 43efcac7dd3d5e0e
+  zh: a76b7b5778434185
+/musenli-arbor-web-app/model-experience/arbor-documentation-skill/token-effect:
+  en: a639f2167f49dd3d
+  zh: 7b627d16829f1c75
+/musenli-arbor-web-app/model-experience/arbor-documentation-skill/kv-cache-effect:
+  en: f4c47481baa2ab03
+  zh: 31360e2558fca7f5
+/musenli-arbor-web-app/model-experience/creator-persona:
+  en: da4ec024b0def1bd
+  zh: 79dc1eae53f87aa5
+/musenli-arbor-web-app/model-experience/creator-persona/what-the-model-sees:
+  en: 0584744fe8cc53e0
+  zh: 666e8c9656509015
+/musenli-arbor-web-app/model-experience/creator-persona/token-effect:
+  en: ba18342fd9e04f77
+  zh: 8d7a8af6f07becb0
+/musenli-arbor-web-app/model-experience/creator-persona/kv-cache-effect:
+  en: d0825b48e8703dcd
+  zh: 4afb139ba7da5bbe
+/musenli-arbor-web-app/model-experience/web-runtime-variable:
+  en: 623bf8a0bf05599d
+  zh: 398ded2e7b20c1ea
+/musenli-arbor-web-app/model-experience/web-runtime-variable/what-the-model-sees:
+  en: 8173ebc666d7455b
+  zh: adbca8ac6f286a16
+/musenli-arbor-web-app/model-experience/web-runtime-variable/token-effect:
+  en: 449fbfa3986f98f0
+  zh: a7d66333594ab2dd
+/musenli-arbor-web-app/model-experience/web-runtime-variable/kv-cache-effect:
+  en: 37542a8b81a744f5
+  zh: c0048aaadecae296
+/musenli-arbor-web-app/model-experience/office-skills:
+  en: 8732b94114bef9e0
+  zh: ab5f53bf541fae12
+/musenli-arbor-web-app/model-experience/office-skills/what-the-model-sees:
+  en: 7d7421bc9dca73d1
+  zh: 760792575bc35b50
+/musenli-arbor-web-app/model-experience/office-skills/token-effect:
+  en: fca58c25961aa355
+  zh: 97ee6c1c728aee4f
+/musenli-arbor-web-app/model-experience/office-skills/kv-cache-effect:
+  en: ecb5707b0a2559a4
+  zh: 5639ca40f8af453f
+/musenli-arbor-web-app/known-limitations-and-deferred-work:
+  en: 6908b1755250c5c7
+  zh: d124df38932b2b47
+/musenli-arbor-web-app/known-limitations-and-deferred-work/dev-note:
+  en: 3f81b4f3beb74a0d
+  zh: 2e377ca40822d093

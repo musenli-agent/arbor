@@ -1,0 +1,88 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/dingtalk/README.md
+/:
+  en: 01bcdf13f44a048e
+  zh: 3e03f91a092e6300
+/musenli-arbor-dingtalk:
+  en: 8fe873aadd769822
+  zh: 4524eb0f2f9f544b
+/musenli-arbor-dingtalk/summary:
+  en: 49327ed06461fa77
+  zh: 765b7eb0d69fb2db
+/musenli-arbor-dingtalk/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-dingtalk/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/musenli-arbor-dingtalk/use-this-package/install-into-a-profile:
+  en: 3783174f60a94e75
+  zh: e8333eaee56cdd53
+/musenli-arbor-dingtalk/use-this-package/what-you-get:
+  en: 6ae1c6cfc0b6cd5d
+  zh: 21ccf1e0f9312a4f
+/musenli-arbor-dingtalk/use-this-package/account-operations:
+  en: 8a1ee664705830cd
+  zh: 0412361e3db0b311
+/musenli-arbor-dingtalk/use-this-package/configure:
+  en: b26c3bc3bd491f6e
+  zh: 93ba57e66f0870b7
+/musenli-arbor-dingtalk/understand-the-implementation:
+  en: 96dfeb141c8b6db9
+  zh: 0ea99994938a85ab
+/musenli-arbor-dingtalk/further-exploration:
+  en: a4c7182da54ba204
+  zh: 5e65afcfae81a05c
+/musenli-arbor-dingtalk/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-dingtalk/model-experience/skill-catalog-entries:
+  en: 7265024b55daf9ef
+  zh: e99e8d5639c268d9
+/musenli-arbor-dingtalk/model-experience/skill-catalog-entries/what-the-model-sees:
+  en: 54a4339eb76f9ed6
+  zh: 5abdee68c500f37b
+/musenli-arbor-dingtalk/model-experience/skill-catalog-entries/token-effect:
+  en: 7448b8025cac4857
+  zh: dddee8822f9354fd
+/musenli-arbor-dingtalk/model-experience/skill-catalog-entries/kv-cache-effect:
+  en: c755079b7e47e8a7
+  zh: d76f6f3e2679f9f3
+/musenli-arbor-dingtalk/model-experience/loaded-skill-body:
+  en: 8955ac196848e69f
+  zh: 698bcd0773a8f094
+/musenli-arbor-dingtalk/model-experience/loaded-skill-body/what-the-model-sees:
+  en: fc97cddc8e52b9c8
+  zh: 4150e23a9c8ab2d3
+/musenli-arbor-dingtalk/model-experience/loaded-skill-body/token-effect:
+  en: f34b2cc1b1d56086
+  zh: c9d5f94dcc390f45
+/musenli-arbor-dingtalk/model-experience/loaded-skill-body/kv-cache-effect:
+  en: 1f6b842a95e14ce4
+  zh: d32b51405eabddc4
+/musenli-arbor-dingtalk/model-experience/cli-path:
+  en: b5fed52af6c0d771
+  zh: 25b7aa5297583030
+/musenli-arbor-dingtalk/model-experience/cli-path/what-the-model-sees:
+  en: 9348a38f93d92e2d
+  zh: 08b7e969527335e4
+/musenli-arbor-dingtalk/model-experience/cli-path/what-the-model-sees/runtime-context-entry:
+  en: c91314832f78f460
+  zh: aac156ea0b5b816a
+/musenli-arbor-dingtalk/model-experience/cli-path/what-the-model-sees/runtime-context-entry-on-windows:
+  en: 54f899bbaf7ed198
+  zh: 31256473a192427b
+/musenli-arbor-dingtalk/model-experience/cli-path/token-effect:
+  en: 9f6cf4e3a33996fe
+  zh: fb5f8830b63783d2
+/musenli-arbor-dingtalk/model-experience/cli-path/kv-cache-effect:
+  en: 2cd0ec39868022b9
+  zh: 21eaed1a363a3416
+/musenli-arbor-dingtalk/known-limitations-and-deferred-work:
+  en: 858d7179fb782e90
+  zh: 2c89a94dcb9277bc
+/musenli-arbor-dingtalk/known-limitations-and-deferred-work/dev-note:
+  en: 7267122aef746a1c
+  zh: a5f28e38bd85d44f

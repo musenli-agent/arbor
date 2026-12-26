@@ -1,0 +1,106 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/core/session-store/README.md
+/:
+  en: 54dedea99ec5492c
+  zh: 23b29cb5d738dadb
+/musenli-arbor-session-store:
+  en: f7cdf54852f0bbc1
+  zh: ca132e48a26d4f95
+/musenli-arbor-session-store/summary:
+  en: 4e6bf2f72ec13f42
+  zh: f03e75c932a5e9d2
+/musenli-arbor-session-store/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-session-store/use-this-package:
+  en: 20ce450bef952329
+  zh: 95044ae20af8e106
+/musenli-arbor-session-store/use-this-package/when-to-choose-it:
+  en: 4b40a038a7f78188
+  zh: e6f4fe3ddc4f0c17
+/musenli-arbor-session-store/use-this-package/minimal-configuration:
+  en: e460815229e5b76a
+  zh: d617f788cb62bf22
+/musenli-arbor-session-store/use-this-package/exports:
+  en: fee170cce453d88f
+  zh: 2d45ba37dfbe7f3c
+/musenli-arbor-session-store/use-this-package/create-and-inspect-sessions:
+  en: 3154d51706eea404
+  zh: f1f86c7f833cc021
+/musenli-arbor-session-store/use-this-package/interface-and-class-names:
+  en: c6a8df1c82e995f3
+  zh: 50f67512033c75c7
+/musenli-arbor-session-store/use-this-package/validate-a-log:
+  en: f7331ceb0b3334f7
+  zh: 92b207f657e75060
+/musenli-arbor-session-store/use-this-package/append-and-derive:
+  en: 48170fef1e15efe1
+  zh: 8cd73e69fa998c2d
+/musenli-arbor-session-store/use-this-package/read-the-log:
+  en: 81abb9eccde58b74
+  zh: 7c31a344e4f86ef8
+/musenli-arbor-session-store/use-this-package/write-experimental-plugin-records:
+  en: ccc3bc4f674cde7a
+  zh: 460867d65c226e22
+/musenli-arbor-session-store/use-this-package/fork-a-session:
+  en: fec3b9c539d694b2
+  zh: e15e1848b3e0046b
+/musenli-arbor-session-store/use-this-package/flush-durable-state:
+  en: 70a7673145c851ad
+  zh: 0dd1667d9518993d
+/musenli-arbor-session-store/understand-the-implementation:
+  en: ce7e776e9d516bdb
+  zh: 59d2751743db7795
+/musenli-arbor-session-store/understand-the-implementation/design-concept:
+  en: 45399e9efb4c51a7
+  zh: 1a9b2dc3497c1e39
+/musenli-arbor-session-store/understand-the-implementation/source-map:
+  en: c42512b80162b149
+  zh: 0e33e4092533e150
+/musenli-arbor-session-store/understand-the-implementation/append-validation:
+  en: 6a3c112126fb8db7
+  zh: 995e299f87426ceb
+/musenli-arbor-session-store/understand-the-implementation/derived-history:
+  en: 6aa69c1f3935a832
+  zh: 94ec18a6ad49a9d3
+/musenli-arbor-session-store/understand-the-implementation/the-request-header:
+  en: 62056d72ff5c78be
+  zh: 2024bc62bc381bc1
+/musenli-arbor-session-store/further-exploration:
+  en: d71e9146683b010b
+  zh: 3c924d82a57a9338
+/musenli-arbor-session-store/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-session-store/model-experience/derived-message-history:
+  en: 3005f28ded3b28ea
+  zh: daaddc6df470b396
+/musenli-arbor-session-store/model-experience/derived-message-history/what-the-model-sees:
+  en: 30ccd8296306b132
+  zh: 19efa5a43745585c
+/musenli-arbor-session-store/model-experience/derived-message-history/token-effect:
+  en: 05e088199dac7f98
+  zh: 35868b5fb768e240
+/musenli-arbor-session-store/model-experience/derived-message-history/kv-cache-effect:
+  en: 6c8079c7de029ed4
+  zh: 634d6f93ce6373c4
+/musenli-arbor-session-store/model-experience/logged-request-header:
+  en: 5397f067293a55cd
+  zh: 1dcc30d0c214f175
+/musenli-arbor-session-store/model-experience/logged-request-header/what-the-model-sees:
+  en: a12dc8e1bf74f244
+  zh: 7f4a3d4ef8379925
+/musenli-arbor-session-store/model-experience/logged-request-header/token-effect:
+  en: 310b8f36a86443e5
+  zh: 906c4da8d03c5966
+/musenli-arbor-session-store/model-experience/logged-request-header/kv-cache-effect:
+  en: 5eb30cfb410d52c0
+  zh: da56365b8ab896da
+/musenli-arbor-session-store/known-limitations-and-deferred-work:
+  en: e8b2f9f1899b827e
+  zh: 0d4d0656a4ee8de3
+/musenli-arbor-session-store/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 07-into-the-harness.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cordis-tutorial/07-into-the-harness.md
+/7-into-the-harness:
+  en: ee3b268f9c7515e5
+  zh: 0e10931b4fe0e689
+/7-into-the-harness/a-tool-plugin:
+  en: 747f7abdec976e72
+  zh: 46bd4bd18128ba11
+/7-into-the-harness/an-observer-plugin:
+  en: 88d17ff9a43730e4
+  zh: b92796076910738c
+/7-into-the-harness/compose-and-run:
+  en: 253c17f2bc07f367
+  zh: 3570c61e517591a0
+/7-into-the-harness/from-here-to-a-full-agent:
+  en: fc257737e4ef4f5c
+  zh: f3b2ddd00c736ae5

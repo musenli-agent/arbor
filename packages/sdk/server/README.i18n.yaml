@@ -1,0 +1,127 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/sdk/server/README.md
+/:
+  en: 6380136d39b8ac01
+  zh: e36ca5cce1286afe
+/musenli-arbor-sdk-jsonrpc-server:
+  en: 16d35f623a4b5ae7
+  zh: ea9a6dadbf79d79c
+/musenli-arbor-sdk-jsonrpc-server/summary:
+  en: f21ae47f9e9f6056
+  zh: d610d1bbdacfc7a4
+/musenli-arbor-sdk-jsonrpc-server/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-sdk-jsonrpc-server/use-this-package:
+  en: b2ed1e8b26f69ad0
+  zh: ec9f636546a986ae
+/musenli-arbor-sdk-jsonrpc-server/use-this-package/wiring:
+  en: 47a33e9397e36e15
+  zh: e6d173820f9ea6e5
+/musenli-arbor-sdk-jsonrpc-server/use-this-package/configuration:
+  en: 56d91be9cd615dad
+  zh: 4a4b49bfca1814b7
+/musenli-arbor-sdk-jsonrpc-server/use-this-package/stdout-is-the-protocol:
+  en: 784b68b5a498f2d5
+  zh: 2c3c5a1490845179
+/musenli-arbor-sdk-jsonrpc-server/use-this-package/what-sdk-clients-can-do:
+  en: 06318778fa251f41
+  zh: 546c707ea7b807e5
+/musenli-arbor-sdk-jsonrpc-server/use-this-package/native-user-questions:
+  en: bc0b779853cc54d1
+  zh: 09c9b7f4ff569d3d
+/musenli-arbor-sdk-jsonrpc-server/use-this-package/shutdown-and-exit:
+  en: bce68765edfb2234
+  zh: f6ebd47a067b5d90
+/musenli-arbor-sdk-jsonrpc-server/use-this-package/requests-for-a-disposed-agent:
+  en: 88e3905a28a5bf59
+  zh: 1a204018ca53d5fb
+/musenli-arbor-sdk-jsonrpc-server/understand-the-implementation:
+  en: eca39e7027d67d8f
+  zh: dd3f494276322857
+/musenli-arbor-sdk-jsonrpc-server/understand-the-implementation/design-concept:
+  en: e11a792182bfca4e
+  zh: 3ea7fe2a774d085b
+/musenli-arbor-sdk-jsonrpc-server/understand-the-implementation/source-map:
+  en: ac30da58386e08c3
+  zh: d33b972f0d341c5e
+/musenli-arbor-sdk-jsonrpc-server/understand-the-implementation/request-flow:
+  en: 2658804b2f90b135
+  zh: 085aa00c8f0bbbcd
+/musenli-arbor-sdk-jsonrpc-server/understand-the-implementation/teardown:
+  en: 7e4403a7b1da7ff4
+  zh: ef75ee9411486b90
+/musenli-arbor-sdk-jsonrpc-server/further-exploration:
+  en: 7be46def5cadea04
+  zh: c1fe47d4dc07289b
+/musenli-arbor-sdk-jsonrpc-server/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-sdk-jsonrpc-server/model-experience/sdk-user-message:
+  en: 04d1b73cd8e06dfe
+  zh: cd67fbbfdf39f776
+/musenli-arbor-sdk-jsonrpc-server/model-experience/sdk-user-message/what-the-model-sees:
+  en: a9a81a1a2005cc09
+  zh: f7850de4ca81add9
+/musenli-arbor-sdk-jsonrpc-server/model-experience/sdk-user-message/token-effect:
+  en: 372ed851986b76d2
+  zh: 075b94a565275368
+/musenli-arbor-sdk-jsonrpc-server/model-experience/sdk-user-message/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: f681f89596f500f5
+/musenli-arbor-sdk-jsonrpc-server/model-experience/manual-compaction:
+  en: fa59bcc530a2f385
+  zh: 4b17b38c0b30e85f
+/musenli-arbor-sdk-jsonrpc-server/model-experience/manual-compaction/what-the-model-sees:
+  en: d5042a30cbcfe5cd
+  zh: a22a3dfdc0070a8c
+/musenli-arbor-sdk-jsonrpc-server/model-experience/manual-compaction/token-effect:
+  en: 8f0d7b5a80cc1240
+  zh: 2c28370ab2ff5556
+/musenli-arbor-sdk-jsonrpc-server/model-experience/manual-compaction/kv-cache-effect:
+  en: 6575950aede7f71e
+  zh: bfbfbba8b10fc448
+/musenli-arbor-sdk-jsonrpc-server/model-experience/session-permission-changes:
+  en: 9a6bbed77944026e
+  zh: 0cf9e179dddeeeb5
+/musenli-arbor-sdk-jsonrpc-server/model-experience/session-permission-changes/what-the-model-sees:
+  en: 0fa0edf91c6ed55f
+  zh: b359ce23f7fb9fb3
+/musenli-arbor-sdk-jsonrpc-server/model-experience/session-permission-changes/token-effect:
+  en: 6fd7b795a324c0e9
+  zh: e13a949d27e91e4d
+/musenli-arbor-sdk-jsonrpc-server/model-experience/session-permission-changes/kv-cache-effect:
+  en: a6c8c78f7e558ed1
+  zh: 410aef8f5f230d67
+/musenli-arbor-sdk-jsonrpc-server/model-experience/plan-commands:
+  en: 6714c05c148b2a6e
+  zh: e85929c987561499
+/musenli-arbor-sdk-jsonrpc-server/model-experience/plan-commands/what-the-model-sees:
+  en: 375b63ac2a854bff
+  zh: 37863dc5dce21ed7
+/musenli-arbor-sdk-jsonrpc-server/model-experience/plan-commands/token-effect:
+  en: 915597a108a3e579
+  zh: 22f818fa1e6a5e1c
+/musenli-arbor-sdk-jsonrpc-server/model-experience/plan-commands/kv-cache-effect:
+  en: 1403de19597c9bfd
+  zh: a3d41798c45577cb
+/musenli-arbor-sdk-jsonrpc-server/model-experience/goal-commands:
+  en: 00f1a91f6d15e4a0
+  zh: cad13107ea16b3de
+/musenli-arbor-sdk-jsonrpc-server/model-experience/goal-commands/what-the-model-sees:
+  en: 5d2a00eb65d38b2e
+  zh: 792c642c1fd75a8d
+/musenli-arbor-sdk-jsonrpc-server/model-experience/goal-commands/token-effect:
+  en: 7a4c40ba3c812bca
+  zh: 8ba8e1c5e1a1c58d
+/musenli-arbor-sdk-jsonrpc-server/model-experience/goal-commands/kv-cache-effect:
+  en: f4edb02fb1124718
+  zh: 0f70aae68553eb5a
+/musenli-arbor-sdk-jsonrpc-server/known-limitations-and-deferred-work:
+  en: 3dda88ce128d7c4c
+  zh: 3595a67f406b72ef
+/musenli-arbor-sdk-jsonrpc-server/known-limitations-and-deferred-work/dev-note:
+  en: 583a835f84c55c33
+  zh: a4377e2c9bea8c4e

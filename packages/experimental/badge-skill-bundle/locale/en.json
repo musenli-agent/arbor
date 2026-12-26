@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Arbor badge skill",
+    "description": "Let agents add a “powered by arbor” badge to documents, pull requests, and other outputs.",
+    "detail": "docs/DETAIL.md"
+  }
+}

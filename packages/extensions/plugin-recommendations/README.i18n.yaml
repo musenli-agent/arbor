@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/extensions/plugin-recommendations/README.md
+/:
+  en: 4afb0a8ae73c91cc
+  zh: 91fcce1c95ff04fd
+/musenli-arbor-plugin-recommendations:
+  en: 3b509908e8a900a0
+  zh: 023f0c6c97e955b3
+/musenli-arbor-plugin-recommendations/summary:
+  en: c07267c2b817a6a0
+  zh: 56ab8cada7e1f3c9
+/musenli-arbor-plugin-recommendations/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 59094206ec49ad20
+/musenli-arbor-plugin-recommendations/use-this-package:
+  en: cce3a1c157393d67
+  zh: 80cb597fb0e372cb
+/musenli-arbor-plugin-recommendations/use-this-package/outcomes-and-recovery:
+  en: 7c44ef11365bd7b7
+  zh: 7bc4d1cab6210838
+/musenli-arbor-plugin-recommendations/understand-the-implementation:
+  en: e5c70a36efa132ee
+  zh: 34ab455b8bdfeba8
+/musenli-arbor-plugin-recommendations/further-exploration:
+  en: ef47e2ee4405c874
+  zh: 4ceb1c4bcce6bd74
+/musenli-arbor-plugin-recommendations/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-plugin-recommendations/model-experience/official-plugin-recommendations:
+  en: 79e932b35e50619a
+  zh: 821b4d95d6ce1d22
+/musenli-arbor-plugin-recommendations/model-experience/official-plugin-recommendations/what-the-model-sees:
+  en: ce395de3110c9484
+  zh: 73b3fb796b7d66c5
+/musenli-arbor-plugin-recommendations/model-experience/official-plugin-recommendations/token-effect:
+  en: 5fdfdc815e1017b2
+  zh: 1c3e12c030389f12
+/musenli-arbor-plugin-recommendations/model-experience/official-plugin-recommendations/kv-cache-effect:
+  en: 1299ba3eb71ee0e7
+  zh: 14573c491466b918
+/musenli-arbor-plugin-recommendations/known-limitations-and-deferred-work:
+  en: 6c78ab0627d6a543
+  zh: 39057e69177bbc78
+/musenli-arbor-plugin-recommendations/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

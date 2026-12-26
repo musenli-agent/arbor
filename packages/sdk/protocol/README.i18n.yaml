@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/sdk/protocol/README.md
+/:
+  en: f7e65364dfe462b8
+  zh: 20d2b8f84f10f681
+/musenli-arbor-sdk-protocol:
+  en: 716f7e1210cb45c1
+  zh: b89435e987cdd5fd
+/musenli-arbor-sdk-protocol/summary:
+  en: 4d2e7621ad586a4a
+  zh: 558169defa5f9c46
+/musenli-arbor-sdk-protocol/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-sdk-protocol/use-this-package:
+  en: 4e8a8a89c1e2c0c3
+  zh: 68b555e03ed73374
+/musenli-arbor-sdk-protocol/use-this-package/framing-and-transport:
+  en: be53c71505c0d1b4
+  zh: 6210dee577715539
+/musenli-arbor-sdk-protocol/use-this-package/the-sdk-methods:
+  en: 86c1a2861eb5097a
+  zh: 1bb3bc0f349cd85c
+/musenli-arbor-sdk-protocol/use-this-package/native-user-questions:
+  en: 65ea66231b17b6cf
+  zh: 8e1c57d0c27f842f
+/musenli-arbor-sdk-protocol/use-this-package/payload-semantics:
+  en: 14c7d211c70b9f0c
+  zh: 851f385d1fca03c3
+/musenli-arbor-sdk-protocol/understand-the-implementation:
+  en: a11b136d8296deda
+  zh: 85081da5be53c9e1
+/musenli-arbor-sdk-protocol/understand-the-implementation/design-concept:
+  en: bc4b8dfc36ed4565
+  zh: 6a707eff1a4bbf2f
+/musenli-arbor-sdk-protocol/understand-the-implementation/source-map:
+  en: b62c1e92501ebc93
+  zh: d1ac1a11653e97ed
+/musenli-arbor-sdk-protocol/understand-the-implementation/frame-dispatch:
+  en: eaf7d095810481c8
+  zh: 92767f908500be5e
+/musenli-arbor-sdk-protocol/further-exploration:
+  en: b7e2567416f823fc
+  zh: 15c29bd1c83e75e4
+/musenli-arbor-sdk-protocol/model-experience:
+  en: 1c3205c59385b059
+  zh: 9198a341567beca0
+/musenli-arbor-sdk-protocol/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: 696d26adaf4eda6d
+/musenli-arbor-sdk-protocol/known-limitations-and-deferred-work:
+  en: 176e99687f03c42f
+  zh: f8c926d811350832
+/musenli-arbor-sdk-protocol/known-limitations-and-deferred-work/dev-note:
+  en: 951fa06249790ac1
+  zh: da66e7f53df3ab00

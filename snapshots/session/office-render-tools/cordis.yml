@@ -1,0 +1,20 @@
+- insert:
+    - id: office-kit
+      name: '@musenli/arbor-office-kit'
+      config:
+        outputDirectory: !!js dshHomePath('office-kit', 'outputs')
+
+    - id: tool-document
+      name: '@musenli/arbor-tool-document'
+
+    - id: skill-office
+      name: '@musenli/arbor-skill-office'
+      config:
+        assetRoot: !!js process.cwd() + '/office-skills'
+        pythonEnvironment: user
+
+- id: tool-bash
+  disabled: true
+
+- id: tool-pwsh
+  disabled: true

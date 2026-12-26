@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.4/app-cast-frame-rate/guide.md
+/:
+  en: 67e6f200da1e167c
+  zh: 7a2f2c060264aaea
+/live-app-cast-previews-refresh-at-15-frames-per-second-by-default:
+  en: 1e974e4ac9c4bb0a
+  zh: c79fc631ec7a4386
+/live-app-cast-previews-refresh-at-15-frames-per-second-by-default/change:
+  en: 02d3f44205d61763
+  zh: e64162b0ec9261a9
+/live-app-cast-previews-refresh-at-15-frames-per-second-by-default/migration:
+  en: 99bfb2af92291549
+  zh: 23ff8b4f559777ca

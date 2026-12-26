@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-user-questions/README.md
+/:
+  en: a2cca66a447c7432
+  zh: 36a377c60c144888
+/musenli-arbor-client-ui-user-questions:
+  en: 09b305b19de91351
+  zh: 9ca336977d536cad
+/musenli-arbor-client-ui-user-questions/summary:
+  en: 1aa6291852d48a08
+  zh: 414eed268fb2cf1f
+/musenli-arbor-client-ui-user-questions/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-user-questions/use-this-package:
+  en: 6dbd638e3bd98347
+  zh: 2009f93cc7f004d5
+/musenli-arbor-client-ui-user-questions/use-this-package/answering:
+  en: 8900fbf9cbd72083
+  zh: 67a951d58a029a58
+/musenli-arbor-client-ui-user-questions/use-this-package/reading-a-settled-question-back:
+  en: d51f61aec8981c28
+  zh: 9973db6ce3fe6b72
+/musenli-arbor-client-ui-user-questions/use-this-package/the-plan-review-card:
+  en: 1bc9417540623713
+  zh: e4a0ea4f734db155
+/musenli-arbor-client-ui-user-questions/use-this-package/failure-and-recovery:
+  en: fcd9c0b9ffb6b187
+  zh: b4a63e85dfa6ef6f
+/musenli-arbor-client-ui-user-questions/understand-the-implementation:
+  en: 77e1b2585acdf67b
+  zh: d433ec185c6b8f57
+/musenli-arbor-client-ui-user-questions/understand-the-implementation/reopening-a-panel:
+  en: 30c37a54c61a6233
+  zh: b227fa8e235d09e4
+/musenli-arbor-client-ui-user-questions/understand-the-implementation/intent-surface-election:
+  en: 126a889edbc42edd
+  zh: 7e08968cd61d42a2
+/musenli-arbor-client-ui-user-questions/understand-the-implementation/copy-and-locale:
+  en: e428b89bd6515d55
+  zh: 0c09e0c3dca5f27c
+/musenli-arbor-client-ui-user-questions/further-exploration:
+  en: 8935f8be3f176ddd
+  zh: 0ac91e154eaec37c
+/musenli-arbor-client-ui-user-questions/model-experience:
+  en: 35ac2653bf20ed1d
+  zh: d47972a7bc982fc8
+/musenli-arbor-client-ui-user-questions/model-experience/kv-cache-effect:
+  en: c4e11b9f09478c50
+  zh: ae54519909678682
+/musenli-arbor-client-ui-user-questions/known-limitations-and-deferred-work:
+  en: 6b6a0286c3c2e883
+  zh: e30134fd0439fc6f
+/musenli-arbor-client-ui-user-questions/known-limitations-and-deferred-work/dev-note:
+  en: 4ff0c667c1b130df
+  zh: 3f42eaff797dc46d

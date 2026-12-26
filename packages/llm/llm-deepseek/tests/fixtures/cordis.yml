@@ -1,0 +1,25 @@
+- name: '@musenli/arbor-llm'
+- name: '@musenli/arbor-session-store'
+- name: '@musenli/arbor-session-data-persisted'
+- name: '@musenli/arbor-session-projection'
+- name: '@musenli/arbor-system-prompt'
+- name: '@musenli/arbor-tools'
+- name: '@musenli/arbor-tool-registry-native'
+- name: '@musenli/arbor-agent'
+- name: '@musenli/arbor-agent-loop'
+- name: '@musenli/arbor-credentials-local'
+  config:
+    path: {{credentials}}
+    watch: false
+- name: '@musenli/arbor-deepseek-auth'
+- name: '@musenli/arbor-llm-deepseek-api-key'
+  config:
+    apiKeyEnv: DEEPSEEK_API_KEY
+    baseURL: {{endpoint}}
+    thinking: enabled
+    reasoningEffort: high
+    maxTokens: 256000
+    streamIdleTimeoutMs: 300000
+- name: '@musenli/arbor-llm-deepseek-account'
+  config:
+    baseURL: {{endpoint}}

@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-plugin-manager/README.md
+/:
+  en: 65c981be6a40344b
+  zh: 468873de4e2db85f
+/musenli-arbor-client-ui-plugin-manager:
+  en: 806eff26d7adab9c
+  zh: a38065f31a0a8b87
+/musenli-arbor-client-ui-plugin-manager/summary:
+  en: 3c168fb38c18d523
+  zh: 13c37617819af3fe
+/musenli-arbor-client-ui-plugin-manager/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-plugin-manager/use-this-package:
+  en: b6c65f6d4568b595
+  zh: 45df181ea55c0fce
+/musenli-arbor-client-ui-plugin-manager/use-this-package/installing-a-bundle:
+  en: 7c50943e90ec2c3c
+  zh: 205b93b970f13179
+/musenli-arbor-client-ui-plugin-manager/use-this-package/updating-a-bundle:
+  en: 1122cd27373a273a
+  zh: 5d8160daa32ac88c
+/musenli-arbor-client-ui-plugin-manager/use-this-package/switching-a-bundle:
+  en: 7bab4b3289c1c38d
+  zh: b4acf7364a39fb41
+/musenli-arbor-client-ui-plugin-manager/use-this-package/switching-one-row-of-a-bundle:
+  en: 151a9906751337ce
+  zh: 7d022698cac886af
+/musenli-arbor-client-ui-plugin-manager/use-this-package/configuration-pages:
+  en: 3fa83af6efd0ee92
+  zh: a185aeb145950f47
+/musenli-arbor-client-ui-plugin-manager/use-this-package/detail-page-extension-points:
+  en: 16dbfb0ab558c951
+  zh: adf098c0751a7144
+/musenli-arbor-client-ui-plugin-manager/use-this-package/page-tabs:
+  en: 59124e4b2c0b1544
+  zh: d509f233c47c5dbf
+/musenli-arbor-client-ui-plugin-manager/understand-the-implementation:
+  en: 203168fc87e939bd
+  zh: 72d0ccd2c54f3f44
+/musenli-arbor-client-ui-plugin-manager/understand-the-implementation/registration:
+  en: 31d620d11f7f20bb
+  zh: 1d8b7d42377fb2c7
+/musenli-arbor-client-ui-plugin-manager/understand-the-implementation/the-store:
+  en: ef7ab41b4119c7b9
+  zh: 3166661bf84415e5
+/musenli-arbor-client-ui-plugin-manager/understand-the-implementation/configuration-slots:
+  en: 1052f80d72372775
+  zh: 2995328b95552ee6
+/musenli-arbor-client-ui-plugin-manager/further-exploration:
+  en: 0c4904b47107537a
+  zh: 8d715335fb4066bc
+/musenli-arbor-client-ui-plugin-manager/model-experience:
+  en: 8dcc6c6fbfb567d2
+  zh: 43690ae350f1d6a7
+/musenli-arbor-client-ui-plugin-manager/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: 2064958b0754647e
+/musenli-arbor-client-ui-plugin-manager/known-limitations-and-deferred-work:
+  en: 0ea9e4fbf93c315d
+  zh: b003cbecb0770680
+/musenli-arbor-client-ui-plugin-manager/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,88 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/core/system-prompt/README.md
+/:
+  en: 51d99b2500db958f
+  zh: 91f2b113ba7989fd
+/musenli-arbor-system-prompt:
+  en: 0731122112773fdd
+  zh: 72cab4af0d511191
+/musenli-arbor-system-prompt/summary:
+  en: 3eff210b7ffed3d4
+  zh: 73392081ea8b3e80
+/musenli-arbor-system-prompt/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-system-prompt/use-this-package:
+  en: 4491673ade0e8339
+  zh: 3cbfb4e68136b451
+/musenli-arbor-system-prompt/use-this-package/configure-the-prompt:
+  en: 18b14c6edecf8679
+  zh: 0e80a95b6241a62e
+/musenli-arbor-system-prompt/use-this-package/contribute-a-prompt-section:
+  en: 50c6736ecfd55739
+  zh: 258ec355b30b475b
+/musenli-arbor-system-prompt/use-this-package/contribute-a-prompt-variable:
+  en: 79b1a9e691e6ee2d
+  zh: e9d1536e57ab792c
+/musenli-arbor-system-prompt/use-this-package/contribute-tool-schemas:
+  en: 009ef267dac2f270
+  zh: e79c24bff5cd836f
+/musenli-arbor-system-prompt/use-this-package/suppress-runtime-context:
+  en: a664608a3b37f8d7
+  zh: d6dd60772f4d72b8
+/musenli-arbor-system-prompt/understand-the-implementation:
+  en: ce7e776e9d516bdb
+  zh: 59d2751743db7795
+/musenli-arbor-system-prompt/understand-the-implementation/design-concept:
+  en: c91963b89a866fed
+  zh: ef9ef4940145778f
+/musenli-arbor-system-prompt/understand-the-implementation/source-map:
+  en: b6137db955fa60b1
+  zh: fe9aa6ce2caa3461
+/musenli-arbor-system-prompt/understand-the-implementation/assembly-and-rendering:
+  en: 840393daa4e402bc
+  zh: 3a26ac474c93a0a2
+/musenli-arbor-system-prompt/understand-the-implementation/scoping:
+  en: 0a06d7f96d3098cb
+  zh: d34698ba2d95542b
+/musenli-arbor-system-prompt/further-exploration:
+  en: 38c7bf1e28f85abf
+  zh: ceffc90cfb8bf81c
+/musenli-arbor-system-prompt/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-system-prompt/model-experience/system-prompt:
+  en: cf78b9dd5596495f
+  zh: bd44560f8c2435e8
+/musenli-arbor-system-prompt/model-experience/system-prompt/what-the-model-sees:
+  en: c49684e6e91eabc4
+  zh: 422b359f07067803
+/musenli-arbor-system-prompt/model-experience/system-prompt/what-the-model-sees/harness-identity:
+  en: 40effd71cb503319
+  zh: 9969356237a4f398
+/musenli-arbor-system-prompt/model-experience/system-prompt/token-effect:
+  en: 3ac0b13bbde8a090
+  zh: 3036d6d3495d1270
+/musenli-arbor-system-prompt/model-experience/system-prompt/kv-cache-effect:
+  en: 4a3825cd79d6c834
+  zh: df427d4ead72fb59
+/musenli-arbor-system-prompt/model-experience/tool-schemas:
+  en: 3039bc5e7a796b21
+  zh: 6b7a9eaf69c9ea53
+/musenli-arbor-system-prompt/model-experience/tool-schemas/what-the-model-sees:
+  en: 315256b95aa1dff0
+  zh: ccd54076e435366f
+/musenli-arbor-system-prompt/model-experience/tool-schemas/token-effect:
+  en: f3a7d374c55e1720
+  zh: 0ee48af678cb875f
+/musenli-arbor-system-prompt/model-experience/tool-schemas/kv-cache-effect:
+  en: ebd329e360f0d143
+  zh: 9d67fe503a6a095a
+/musenli-arbor-system-prompt/known-limitations-and-deferred-work:
+  en: ff3aad2a7ca161fc
+  zh: c055ba905d9a6995
+/musenli-arbor-system-prompt/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

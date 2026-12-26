@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for forge.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/forge.md
+/forges:
+  en: 3e01c3cf1f6136bc
+  zh: c18d574737ce49de
+/forges/providers-and-change-requests:
+  en: ef1335232f8e2156
+  zh: b19c42e7f8671b01
+/forges/status-polling:
+  en: 69008d180aae37cb
+  zh: 7c37aeaf42fa14ea
+/forges/change-request-actions:
+  en: 87d5b34c9f09ce46
+  zh: 59c1337c6890e291
+/forges/review-threads:
+  en: 28ac78729cf38256
+  zh: 75189dc498b3e049
+/forges/overview-and-viewed-marks:
+  en: 682c92fb91f0f51d
+  zh: 3372466ca8b8f96d
+/forges/viewer-lists-and-descriptions:
+  en: 07acc4259ce1be2e
+  zh: a9df776878466ffe
+/forges/activity-and-comments:
+  en: da00a7684a8eb3b5
+  zh: bbc79e1a660074ee
+/forges/session-bindings:
+  en: 30e57b3335175bd1
+  zh: 4915b35df2d106f9
+/forges/panel:
+  en: fe7b71782f852a8f
+  zh: 4577670a474b3ccb
+/forges/panel/review-page:
+  en: 7d1eb65273eb8bd5
+  zh: 95c45cd7555f3a75
+/forges/extension-api:
+  en: d742ba2febd0be88
+  zh: 2e06c5be612796b6

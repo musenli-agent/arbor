@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/sdk-minimal/README.md
+/:
+  en: fc5b41208f75ea67
+  zh: 787c784d813be1dc
+/musenli-arbor-sdk-minimal:
+  en: 827edd3f17a0c92c
+  zh: 35681f1261df9b21
+/musenli-arbor-sdk-minimal/summary:
+  en: fc0e4666f44e4576
+  zh: f160e790beab523c
+/musenli-arbor-sdk-minimal/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-sdk-minimal/use-this-package:
+  en: 96ee318e75d20877
+  zh: 8856862eab13dfd9
+/musenli-arbor-sdk-minimal/understand-the-implementation:
+  en: ff258e0787a2f2de
+  zh: 74213d0c1a0d3de1
+/musenli-arbor-sdk-minimal/understand-the-implementation/source-map:
+  en: 3784c554e96ab004
+  zh: 0a05d4fe1e26b3b1
+/musenli-arbor-sdk-minimal/further-exploration:
+  en: 6767dc226e20084b
+  zh: 5c44a1f581375687
+/musenli-arbor-sdk-minimal/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-sdk-minimal/model-experience/minimal-coding-agent-composition:
+  en: bd87e16b0c6e0506
+  zh: c8ee5e3b4578754e
+/musenli-arbor-sdk-minimal/model-experience/minimal-coding-agent-composition/what-the-model-sees:
+  en: fbb02ae05ecc86e9
+  zh: 02f63784bfbd95d2
+/musenli-arbor-sdk-minimal/model-experience/minimal-coding-agent-composition/token-effect:
+  en: b73b2a3965031646
+  zh: b496138a2bac95e0
+/musenli-arbor-sdk-minimal/model-experience/minimal-coding-agent-composition/kv-cache-effect:
+  en: dd887b6519f40ab3
+  zh: a98e56411fdc79df
+/musenli-arbor-sdk-minimal/known-limitations-and-deferred-work:
+  en: 1ce645eee74327ec
+  zh: 7735f4ca4fbe1e84
+/musenli-arbor-sdk-minimal/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

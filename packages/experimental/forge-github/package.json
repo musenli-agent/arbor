@@ -1,0 +1,70 @@
+{
+  "name": "@musenli/arbor-experimental-forge-github",
+  "description": "GitHub provider for the experimental forge registry, read through the GitHub CLI on the host",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/forge-github"
+  },
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*",
+    "execa": "^10.0.1",
+    "which-command": "^0.1.0",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-experimental-forge": "workspace:*",
+    "@musenli/arbor-experimental-forge-session": "workspace:*",
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-settings": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-experimental-forge": "workspace:*",
+    "@musenli/arbor-experimental-forge-session": "workspace:*",
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-settings": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@musenli/arbor-experimental-forge-session": {
+      "optional": true
+    },
+    "@musenli/arbor-cordis-plugin-loader": {
+      "optional": true
+    },
+    "@musenli/arbor-settings": {
+      "optional": true
+    }
+  }
+}

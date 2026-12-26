@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for architecture.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/architecture.md
+/arbor-architecture:
+  en: 7b28a53873509890
+  zh: 30abf739efe2d51c
+/arbor-architecture/cordis:
+  en: 326b9101faeefeb0
+  zh: 55611c804f558338
+/arbor-architecture/profiles-and-bundles:
+  en: 3cab0da60bda8db1
+  zh: 2bf3804513467ee7
+/arbor-architecture/application-launch:
+  en: 7aa07c12ed2a0817
+  zh: 03038dd7cc355a2f
+/arbor-architecture/desktop-application:
+  en: 543f64623bdc6bfc
+  zh: b10e85fb3cee8a8b
+/arbor-architecture/core-packages:
+  en: dd11b8ff8cf5bd1b
+  zh: 61141f22fad69502
+/arbor-architecture/events:
+  en: 9baca20729b7884d
+  zh: d80880a772dd882d
+/arbor-architecture/turn-flow:
+  en: 77b47a2c468f80e6
+  zh: 59e30b8610825802
+/arbor-architecture/session-log:
+  en: a01a04c38c81b432
+  zh: fbdcb2bef88488dc
+/arbor-architecture/capability-seams:
+  en: f712fd6d0eb5dae2
+  zh: 5b6f4db7ae77aaed
+/arbor-architecture/where-new-behavior-goes:
+  en: b325ce1d7a7e2c0c
+  zh: 22f44c4891f85f87

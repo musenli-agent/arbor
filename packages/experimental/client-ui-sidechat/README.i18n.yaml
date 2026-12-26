@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/client-ui-sidechat/README.md
+/:
+  en: 0684f9356eeec00f
+  zh: d9d4f02fb0502c5a
+/musenli-arbor-client-ui-sidechat:
+  en: b514cc537a8ba9bc
+  zh: 88bbf86adfc32c8b
+/musenli-arbor-client-ui-sidechat/summary:
+  en: 0627f328876ebf74
+  zh: 22c0aa1b4cb64499
+/musenli-arbor-client-ui-sidechat/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 5d3dac343897acf0
+/musenli-arbor-client-ui-sidechat/use-this-package:
+  en: 70e0ee71c51c098c
+  zh: dd15d0b0db850d0d
+/musenli-arbor-client-ui-sidechat/understand-the-implementation:
+  en: bbb334b251a563f0
+  zh: 5e4a08eed0ebd7b9
+/musenli-arbor-client-ui-sidechat/further-exploration:
+  en: 712b402882ca194e
+  zh: 7dc714e0cb5ef6b3
+/musenli-arbor-client-ui-sidechat/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-client-ui-sidechat/model-experience/side-conversation-policy-system-prompt:
+  en: cb7c1e2dfd664b2d
+  zh: 5aec6408b36a65d4
+/musenli-arbor-client-ui-sidechat/model-experience/side-conversation-policy-system-prompt/what-the-model-sees:
+  en: dc856c3e21d5eb8c
+  zh: f90254c2c17a0182
+/musenli-arbor-client-ui-sidechat/model-experience/side-conversation-policy-system-prompt/what-the-model-sees/active-sidechat-policy-section:
+  en: 0ad3c29bbaeec5de
+  zh: ef3cb21685ae8124
+/musenli-arbor-client-ui-sidechat/model-experience/side-conversation-policy-system-prompt/what-the-model-sees/withdrawal-notice-on-a-non-side-branch:
+  en: 34ba7c6f2cde9d42
+  zh: c8226095d3720624
+/musenli-arbor-client-ui-sidechat/model-experience/side-conversation-policy-system-prompt/what-the-model-sees/retirement-notice-on-plugin-unload:
+  en: bea69f7d48ef1919
+  zh: 2bd0ebe141ede259
+/musenli-arbor-client-ui-sidechat/model-experience/side-conversation-policy-system-prompt/token-effect:
+  en: 2b7798b7d42a0ef0
+  zh: 3616586d4023eb55
+/musenli-arbor-client-ui-sidechat/model-experience/side-conversation-policy-system-prompt/kv-cache-effect:
+  en: d278de3f9df613a6
+  zh: 0bbb12161ccce9b1
+/musenli-arbor-client-ui-sidechat/known-limitations-and-deferred-work:
+  en: f81e5720aee72d64
+  zh: ba2186ca68a5cb61
+/musenli-arbor-client-ui-sidechat/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 4c879960b94cc733

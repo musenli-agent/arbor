@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/session-environment/README.md
+/:
+  en: 561e43507659513a
+  zh: 0181c85afe185c50
+/musenli-arbor-session-environment:
+  en: 3f73b7825a1a29be
+  zh: 0072449ffc83a24a
+/musenli-arbor-session-environment/summary:
+  en: 394b2657c15ae443
+  zh: 4fb97bd061396494
+/musenli-arbor-session-environment/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-session-environment/use-this-package:
+  en: ac9c9327ac11c4ee
+  zh: 388116d77aa552c2
+/musenli-arbor-session-environment/use-this-package/which-directories-a-session-may-use:
+  en: 107adb21402f8af0
+  zh: 080d4b7e3bcdbdbc
+/musenli-arbor-session-environment/use-this-package/when-the-directories-are-listed-and-inspected:
+  en: 47575e471b189484
+  zh: 38235a1cc1bc8625
+/musenli-arbor-session-environment/use-this-package/when-the-environment-is-recorded:
+  en: b451ad071ee0f52f
+  zh: f5c60b54b82224e4
+/musenli-arbor-session-environment/understand-the-implementation:
+  en: b78a479736e52930
+  zh: 28e15bd7b665b717
+/musenli-arbor-session-environment/further-exploration:
+  en: 363838e392310653
+  zh: 2357a1ecbf26d2fc
+/musenli-arbor-session-environment/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-session-environment/model-experience/other-directories-of-a-session:
+  en: 52438215eb16d123
+  zh: e8aa76fce12054dc
+/musenli-arbor-session-environment/model-experience/other-directories-of-a-session/what-the-model-sees:
+  en: 09b80388d4c030df
+  zh: c906409aff47339b
+/musenli-arbor-session-environment/model-experience/other-directories-of-a-session/token-effect:
+  en: e7087f3435fa3c1f
+  zh: f3dead467c42cb31
+/musenli-arbor-session-environment/model-experience/other-directories-of-a-session/kv-cache-effect:
+  en: ddafa476135435ef
+  zh: 06d4761d27d9b9a7
+/musenli-arbor-session-environment/known-limitations-and-deferred-work:
+  en: 21f5f16e61b10173
+  zh: 075e708dd7060f87
+/musenli-arbor-session-environment/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

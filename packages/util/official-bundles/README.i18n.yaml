@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/official-bundles/README.md
+/:
+  en: 4187779cdeb9892c
+  zh: b75a76df69929ce8
+/musenli-arbor-official-bundles:
+  en: 301cb983378d383f
+  zh: b397c0972ef1e340
+/musenli-arbor-official-bundles/summary:
+  en: 09aa788710a50963
+  zh: aa05696ae623646d
+/musenli-arbor-official-bundles/table-of-contents:
+  en: 80b31a934611cb4a
+  zh: 05f3f7f9cb2fd881
+/musenli-arbor-official-bundles/use-this-package:
+  en: 1cb89d16a6de115c
+  zh: 75925ae7a16278ad
+/musenli-arbor-official-bundles/use-this-package/profile-templates:
+  en: 590f04faa5e76205
+  zh: 7e568f27d46384b5
+/musenli-arbor-official-bundles/use-this-package/optional-and-retired-bundles:
+  en: 12259a1e6c7438ec
+  zh: 923157a7c90336e4
+/musenli-arbor-official-bundles/use-this-package/plugin-manager-lists:
+  en: bae439b0837cce9c
+  zh: 58aac04c875420de
+/musenli-arbor-official-bundles/use-this-package/on-demand-bundles:
+  en: 7a0bc908348c4677
+  zh: 0963551c94797b7d
+/musenli-arbor-official-bundles/use-this-package/connector-bundles:
+  en: b95b23a153c2a94b
+  zh: 407aafe4d19e81a1
+/musenli-arbor-official-bundles/understand-the-implementation:
+  en: 7799e9dfe2a83cbe
+  zh: 46064459a23d458d
+/musenli-arbor-official-bundles/understand-the-implementation/source-map:
+  en: 808a93cd55975c8c
+  zh: 850298ea886b2b34
+/musenli-arbor-official-bundles/further-exploration:
+  en: eeed4d7517bf6d0b
+  zh: 9c7adc57085ffc08
+/musenli-arbor-official-bundles/known-limitations-and-deferred-work:
+  en: aab44775d1cbc3f2
+  zh: e176582d29c2fb6f
+/musenli-arbor-official-bundles/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

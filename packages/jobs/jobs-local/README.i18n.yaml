@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/jobs/jobs-local/README.md
+/:
+  en: 0abe764a4bc3e3db
+  zh: 280ff3a1c1a8bc5c
+/musenli-arbor-jobs-local:
+  en: b4b29491405a5ea5
+  zh: 110b42ddd19874ca
+/musenli-arbor-jobs-local/summary:
+  en: fc1449601eb95b27
+  zh: 9eeba191fc3f5987
+/musenli-arbor-jobs-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-jobs-local/use-this-package:
+  en: 29d67f2dfcb61191
+  zh: 0da64d0af56644d8
+/musenli-arbor-jobs-local/use-this-package/when-to-choose-it:
+  en: 17479310883edc0a
+  zh: f1cea41c704dabe2
+/musenli-arbor-jobs-local/use-this-package/minimal-configuration:
+  en: 2a62743d2ae3cc27
+  zh: 2867d278d3960ac8
+/musenli-arbor-jobs-local/use-this-package/what-each-owner-gets:
+  en: 9ab66aa770694092
+  zh: 38de930bcfbc132c
+/musenli-arbor-jobs-local/use-this-package/lifecycle:
+  en: 91dd372f742dcdb8
+  zh: 58eeee0254d33cd1
+/musenli-arbor-jobs-local/use-this-package/session-timing-records:
+  en: 614b5d48a6369759
+  zh: 5fb50a8c6111f233
+/musenli-arbor-jobs-local/use-this-package/what-can-go-wrong:
+  en: 1fae65df12a2b13f
+  zh: e2feb7e4bec4e0a4
+/musenli-arbor-jobs-local/understand-the-implementation:
+  en: f782557ca8da3138
+  zh: e8f0082b9692cacc
+/musenli-arbor-jobs-local/understand-the-implementation/design-philosophy:
+  en: b92e6e5415553e2e
+  zh: c3e0be579af4c7fb
+/musenli-arbor-jobs-local/understand-the-implementation/source-map:
+  en: cf99103141ed9f13
+  zh: 3a650aa8c4019156
+/musenli-arbor-jobs-local/understand-the-implementation/scope-layers:
+  en: 2c53e11a60965985
+  zh: 63adc1628c71e62e
+/musenli-arbor-jobs-local/understand-the-implementation/admission-and-settlement:
+  en: ed997039966fb9e5
+  zh: 1edb4addb8f4f63d
+/musenli-arbor-jobs-local/understand-the-implementation/teardown:
+  en: 49e8bd5e2c1f6ffd
+  zh: ad3e1aa712fd59b3
+/musenli-arbor-jobs-local/further-exploration:
+  en: dd5c47feafd352a5
+  zh: 039790f4fa08bbda
+/musenli-arbor-jobs-local/model-experience:
+  en: b7b6096e202f7650
+  zh: d46acacfeb44ba7c
+/musenli-arbor-jobs-local/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: d75d48f485447a74
+/musenli-arbor-jobs-local/known-limitations-and-deferred-work:
+  en: 8b3e2d5505caf2cd
+  zh: 46435d6a6b3c9aff
+/musenli-arbor-jobs-local/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

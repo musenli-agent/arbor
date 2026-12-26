@@ -1,0 +1,109 @@
+{
+  "name": "@musenli/arbor-sdk-jsonrpc-server",
+  "description": "Stdio JSON-RPC server plugin for out-of-process Arbor SDK clients",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/sdk/server"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-schemastery": "workspace:~",
+    "@musenli/arbor-timeout": "workspace:*"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-commands": "workspace:*",
+    "@musenli/arbor-goal": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-llm-deepseek-api-key": "workspace:*",
+    "@musenli/arbor-permission-presets": "workspace:*",
+    "@musenli/arbor-schedule": "workspace:*",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-sdk-protocol": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-user-approval": "workspace:*",
+    "@musenli/arbor-user-questions": "workspace:*",
+    "@musenli/arbor-util-time": "workspace:*",
+    "@musenli/arbor-working-directory": "workspace:*",
+    "@musenli/arbor-deepseek-auth": "workspace:*",
+    "@musenli/arbor-mcp-manager": "workspace:*",
+    "@musenli/arbor-agent-preset-registry": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@musenli/arbor-mcp-manager": {
+      "optional": true
+    },
+    "@musenli/arbor-agent-preset-registry": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-command-compact": "workspace:*",
+    "@musenli/arbor-command-goal": "workspace:*",
+    "@musenli/arbor-commands": "workspace:*",
+    "@musenli/arbor-compaction-basic": "workspace:*",
+    "@musenli/arbor-fs": "workspace:*",
+    "@musenli/arbor-goal": "workspace:*",
+    "@musenli/arbor-goal-round-driver": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-llm-deepseek-api-key": "workspace:*",
+    "@musenli/arbor-permission-presets": "workspace:*",
+    "@musenli/arbor-plan-mode": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-schedule": "workspace:*",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-sdk-protocol": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*",
+    "@musenli/arbor-session-persistence-jsonl": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-shell": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-token-meter": "workspace:*",
+    "@musenli/arbor-tool-goal": "workspace:*",
+    "@musenli/arbor-tools": "workspace:*",
+    "@musenli/arbor-user-approval": "workspace:*",
+    "@musenli/arbor-user-questions": "workspace:*",
+    "@musenli/arbor-util-time": "workspace:*",
+    "@musenli/arbor-working-directory": "workspace:*",
+    "@musenli/arbor-deepseek-auth": "workspace:*",
+    "@musenli/arbor-mcp-manager": "workspace:*",
+    "@musenli/arbor-agent-preset-registry": "workspace:*"
+  }
+}

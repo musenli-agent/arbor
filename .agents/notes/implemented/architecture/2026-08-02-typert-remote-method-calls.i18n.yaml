@@ -1,0 +1,76 @@
+# Bilingual-pair consistency record for 2026-08-02-typert-remote-method-calls.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-02-typert-remote-method-calls.md
+/agent-note-typert-gateway-targeted-method-calls:
+  en: f289b0b9eec90a8f
+  zh: 91f36b0cf9a061e1
+/agent-note-typert-gateway-targeted-method-calls/problem:
+  en: 14a83a0440499136
+  zh: 15587f8e821c5a17
+/agent-note-typert-gateway-targeted-method-calls/decision:
+  en: 235059391c7080fb
+  zh: 644569904eeda74a
+/agent-note-typert-gateway-targeted-method-calls/components-and-cordis-services:
+  en: be82c6523abcbb51
+  zh: 1ad0e153722dae62
+/agent-note-typert-gateway-targeted-method-calls/business-declarations:
+  en: 4fb8e187f1ea12bf
+  zh: 46b35ea341c9742d
+/agent-note-typert-gateway-targeted-method-calls/decorators-and-the-explicit-gateway-facet:
+  en: fc742f3d04f30e5c
+  zh: 0dde27fa2d189fec
+/agent-note-typert-gateway-targeted-method-calls/lookup-and-remote-scope-registration:
+  en: 9f7448898cf5cadc
+  zh: 419573c589ed6f7d
+/agent-note-typert-gateway-targeted-method-calls/invocationdescriptor:
+  en: 0407f901ae60f116
+  zh: 3acf5aef6bd28c09
+/agent-note-typert-gateway-targeted-method-calls/typert-runtime-registry:
+  en: 14ad652e20e699ca
+  zh: 9272bc04a35e3c6a
+/agent-note-typert-gateway-targeted-method-calls/canonical-types-symbols-and-zod:
+  en: 5878ec938bc32e7e
+  zh: 40a9e729c54db5fa
+/agent-note-typert-gateway-targeted-method-calls/three-artifact-kinds-and-two-typescript-programs:
+  en: e4dcceafb8309083
+  zh: 5663a150869fba2e
+/agent-note-typert-gateway-targeted-method-calls/the-remote-package-entry:
+  en: 876995a1c10a26d4
+  zh: 7b657808aba783fa
+/agent-note-typert-gateway-targeted-method-calls/strict-consumer-api-types:
+  en: 52c9b047780ee56c
+  zh: e2a34d0c75229788
+/agent-note-typert-gateway-targeted-method-calls/client-typert-and-the-api-gateway-client-face:
+  en: 6de280969e05012a
+  zh: 3bf9f41c8f26111d
+/agent-note-typert-gateway-targeted-method-calls/cross-environment-isomorphism-constraints:
+  en: 5d14e1b7afc53efb
+  zh: e2f4b5814083738f
+/agent-note-typert-gateway-targeted-method-calls/src-and-lib-operating-modes:
+  en: f1b8426d1cfaed35
+  zh: a370376923c98d6e
+/agent-note-typert-gateway-targeted-method-calls/host-gateway-resolution:
+  en: 88a95d7ab4621caf
+  zh: 89b63fb6440fca79
+/agent-note-typert-gateway-targeted-method-calls/the-shared-api-call-chain:
+  en: 1f6dcc262139fc6c
+  zh: 8c9eeff68162f82d
+/agent-note-typert-gateway-targeted-method-calls/connection-and-protocol-boundaries:
+  en: e8f9d48c42e27fb6
+  zh: 445bc192d67c71f1
+/agent-note-typert-gateway-targeted-method-calls/package-boundaries:
+  en: 4ec8228223566a66
+  zh: 60480ade08e545e0
+/agent-note-typert-gateway-targeted-method-calls/shipped-scope-and-deferred-work:
+  en: fa62524c4fe88c3a
+  zh: 3c069a7a8c959ccb
+/agent-note-typert-gateway-targeted-method-calls/alternatives-considered:
+  en: eaa3ffe5ca14005c
+  zh: 1f0b455e30ade872
+/agent-note-typert-gateway-targeted-method-calls/verification:
+  en: 2a220ae4db861b9a
+  zh: 6202748aded9523a
+/agent-note-typert-gateway-targeted-method-calls/consequences:
+  en: abab48251550f584
+  zh: 2568c46d78dbefdf

@@ -1,0 +1,60 @@
+{
+  "name": "@musenli/arbor-llm-deepseek-api-key",
+  "description": "DeepSeek api-key provider authentication and discovery",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/llm/llm-deepseek-api-key"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-llm-deepseek": "workspace:*",
+    "@musenli/arbor-launch-environment": "workspace:*",
+    "@musenli/arbor-credentials": "workspace:*",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-deepseek-auth": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-llm-deepseek": "workspace:*",
+    "@musenli/arbor-launch-environment": "workspace:*",
+    "@musenli/arbor-credentials": "workspace:*",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-deepseek-auth": "workspace:*"
+  },
+  "peerDependenciesMeta": {
+    "@musenli/arbor-cordis-plugin-loader": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~"
+  }
+}

@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-open-in-app/README.md
+/:
+  en: 8caca7252f2cf5c7
+  zh: 47a157352d33265e
+/musenli-arbor-client-ui-open-in-app:
+  en: ad5f5153fee01f95
+  zh: 93abf1ee88ae8feb
+/musenli-arbor-client-ui-open-in-app/summary:
+  en: 8ced28865a68afd2
+  zh: 9119a3b86d66aa2c
+/musenli-arbor-client-ui-open-in-app/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 725b47765ee8f30b
+/musenli-arbor-client-ui-open-in-app/use-this-package:
+  en: 1f46906726cdb302
+  zh: 47927bdabe3e18e6
+/musenli-arbor-client-ui-open-in-app/use-this-package/what-to-expect:
+  en: af2a1a1739d8ccb0
+  zh: dcf40e0898c01118
+/musenli-arbor-client-ui-open-in-app/understand-the-implementation:
+  en: 2af578266405bcec
+  zh: 8f290db5880f8fd4
+/musenli-arbor-client-ui-open-in-app/further-exploration:
+  en: 28363b3b93c05b12
+  zh: d9ebe158349801f5
+/musenli-arbor-client-ui-open-in-app/model-experience:
+  en: aad141aa922e23f7
+  zh: 18432b4f70971fa7
+/musenli-arbor-client-ui-open-in-app/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: c2241315dc0c89c9
+/musenli-arbor-client-ui-open-in-app/known-limitations-and-deferred-work:
+  en: 0c3f58522d287d39
+  zh: 9c494f4f3768ddcb
+/musenli-arbor-client-ui-open-in-app/known-limitations-and-deferred-work/dev-note:
+  en: 84f92568fc74adf1
+  zh: 286b47e6b5b1a556

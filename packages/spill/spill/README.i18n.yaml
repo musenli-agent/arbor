@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/spill/spill/README.md
+/:
+  en: 0ddb7676fe45581a
+  zh: 245f536e58988853
+/musenli-arbor-spill:
+  en: 16f0b85eb9c62502
+  zh: e46d4a9aa278e67b
+/musenli-arbor-spill/summary:
+  en: db16c8921b65fe21
+  zh: 01b923ab67719fc1
+/musenli-arbor-spill/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-spill/use-this-package:
+  en: 15904dfe9f3295a7
+  zh: 64ec371e699cf47a
+/musenli-arbor-spill/use-this-package/when-to-choose-it:
+  en: b16ef40f98105af7
+  zh: 44a4ec686474f3a7
+/musenli-arbor-spill/use-this-package/smallest-working-composition:
+  en: 6f5ac80b98eaae27
+  zh: 2278dfb2c7c6c9b7
+/musenli-arbor-spill/use-this-package/saving-text:
+  en: c7f4d4d531766982
+  zh: 8f6f4b57d8df1828
+/musenli-arbor-spill/use-this-package/ownership-and-boundaries:
+  en: 59d9880807abdbc1
+  zh: a484e95b459e99ed
+/musenli-arbor-spill/use-this-package/failures-and-recovery:
+  en: b687b5ba90973291
+  zh: c1b818aceab81cee
+/musenli-arbor-spill/understand-the-implementation:
+  en: a3364d8193deb7f0
+  zh: 38ca428f37fc7190
+/musenli-arbor-spill/understand-the-implementation/design-philosophy:
+  en: 707cf7d77d6079f4
+  zh: 86e4663b0d1749e3
+/musenli-arbor-spill/understand-the-implementation/source-map:
+  en: c24cc87afcef2824
+  zh: c5138e85650eb20e
+/musenli-arbor-spill/understand-the-implementation/data-model:
+  en: 7b1480904f62a1a8
+  zh: c51e680012536f2b
+/musenli-arbor-spill/understand-the-implementation/lifecycle:
+  en: e66fa489470c595c
+  zh: a1870ddc42a846af
+/musenli-arbor-spill/further-exploration:
+  en: f23a632a5911548d
+  zh: 7af5082a1672c80f
+/musenli-arbor-spill/model-experience:
+  en: 76d7dd75ff4784d9
+  zh: ef5c2e7a943923b8
+/musenli-arbor-spill/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: d75d48f485447a74
+/musenli-arbor-spill/known-limitations-and-deferred-work:
+  en: eeb7f53fb1d76905
+  zh: 5519325032645483
+/musenli-arbor-spill/known-limitations-and-deferred-work/dev-note:
+  en: a06f45acc8cb962a
+  zh: e314617f8a2309d4
+/musenli-arbor-spill/known-limitations-and-deferred-work/dev-note/future-executor-spill-file-integration:
+  en: 5b00dc738a94b860
+  zh: e364132be532e584
+/musenli-arbor-spill/known-limitations-and-deferred-work/dev-note/future-non-local-backends-and-cleanup:
+  en: f1da92af71e5337b
+  zh: 9523abe47f518f90

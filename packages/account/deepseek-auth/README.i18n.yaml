@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/account/deepseek-auth/README.md
+/:
+  en: 72aa9af5bb4b9d47
+  zh: 0474d8db22dbf845
+/musenli-arbor-deepseek-auth:
+  en: 4f43c202e5f3d089
+  zh: 8a3ccd3294bf0d10
+/musenli-arbor-deepseek-auth/summary:
+  en: 98f522e62042aee5
+  zh: 3d653eda261df182
+/musenli-arbor-deepseek-auth/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-deepseek-auth/use-this-package:
+  en: 475c8fce4a8aa18f
+  zh: c5a2b3c20dc3ee53
+/musenli-arbor-deepseek-auth/use-this-package/when-to-use-it:
+  en: 5ae5865ce8e74ca9
+  zh: f35aa7f2742a1e76
+/musenli-arbor-deepseek-auth/use-this-package/authorizing-a-request:
+  en: 5616b569cf2f2705
+  zh: 89e77bc1e90e0a9d
+/musenli-arbor-deepseek-auth/use-this-package/where-each-kind-s-credential-and-deployment-come-from:
+  en: 9ec87cef81986e11
+  zh: a0b5fb917dcc9c31
+/musenli-arbor-deepseek-auth/use-this-package/what-can-go-wrong:
+  en: 6b4a01982c7a435b
+  zh: 188c13fea190a619
+/musenli-arbor-deepseek-auth/understand-the-implementation:
+  en: 6133f3219e92d614
+  zh: d4f47c8fe96bbb83
+/musenli-arbor-deepseek-auth/understand-the-implementation/design-philosophy:
+  en: 781040be419e91c6
+  zh: fd7cfff0a180a6ca
+/musenli-arbor-deepseek-auth/understand-the-implementation/source-map:
+  en: 28159a33fcde18a3
+  zh: 8e29411be0a9efe7
+/musenli-arbor-deepseek-auth/understand-the-implementation/lifecycle:
+  en: 410428e4e26f97ee
+  zh: b0fff475dfebe3ad
+/musenli-arbor-deepseek-auth/further-exploration:
+  en: 1c8277319518ff0c
+  zh: 5192c61ebddcab72
+/musenli-arbor-deepseek-auth/model-experience:
+  en: fe5289b96181fa86
+  zh: 186fd56ec8423081
+/musenli-arbor-deepseek-auth/model-experience/kv-cache-effect:
+  en: 8d28a9884785f30c
+  zh: b1c45c04e1a543d7
+/musenli-arbor-deepseek-auth/known-limitations-and-deferred-work:
+  en: d2fd57e36ce7b03a
+  zh: f105c8dbd169db9e
+/musenli-arbor-deepseek-auth/known-limitations-and-deferred-work/dev-note:
+  en: 6d39f71b2cf208dd
+  zh: 34471a30d8074ebd

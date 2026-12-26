@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/tencent-docs/README.md
+/:
+  en: f2aa025c1a83f5d1
+  zh: cd338274e8c0369d
+/musenli-arbor-tencent-docs:
+  en: fdd1e175a6ba608c
+  zh: d24601dcd62faf61
+/musenli-arbor-tencent-docs/summary:
+  en: 62d3df130cee1aee
+  zh: 78f6c52edca0c971
+/musenli-arbor-tencent-docs/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-tencent-docs/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/musenli-arbor-tencent-docs/use-this-package/install-into-a-profile:
+  en: 897408b2de295992
+  zh: 957ba820b6633c8c
+/musenli-arbor-tencent-docs/use-this-package/authorize-and-sign-out:
+  en: adc2efa745fc6b9f
+  zh: 65c2752f2785d03e
+/musenli-arbor-tencent-docs/use-this-package/turn-off-and-uninstall:
+  en: 0505a2b341fcf65e
+  zh: 16cdc5ef115a5e0f
+/musenli-arbor-tencent-docs/use-this-package/configure:
+  en: eb158f4beabb7ab8
+  zh: e24ff5ea8333e436
+/musenli-arbor-tencent-docs/understand-the-implementation:
+  en: 6401e218c39ff3be
+  zh: 7f9b6a11e5eee119
+/musenli-arbor-tencent-docs/further-exploration:
+  en: 350e7941669c6026
+  zh: 728871b991929afb
+/musenli-arbor-tencent-docs/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-tencent-docs/model-experience/naming-and-connection-guidance:
+  en: 01b6ec6d681e457b
+  zh: 7fe0d1c9d1037bd4
+/musenli-arbor-tencent-docs/model-experience/naming-and-connection-guidance/what-the-model-sees:
+  en: 88651686be8bfac8
+  zh: 565d22517eb75caa
+/musenli-arbor-tencent-docs/model-experience/naming-and-connection-guidance/what-the-model-sees/guidance-text:
+  en: 8f57292f6821da96
+  zh: b2d3bc7e5c9cbc05
+/musenli-arbor-tencent-docs/model-experience/naming-and-connection-guidance/token-effect:
+  en: 84d7d1b6d163d9c7
+  zh: 67702d3c0af1e71b
+/musenli-arbor-tencent-docs/model-experience/naming-and-connection-guidance/kv-cache-effect:
+  en: 9c7a599f4647412c
+  zh: 673c0dff65e62cd8
+/musenli-arbor-tencent-docs/model-experience/tencent-docs-server-tools-and-instructions:
+  en: 9b36d4220cb15c69
+  zh: c4a42cf41e188a96
+/musenli-arbor-tencent-docs/model-experience/tencent-docs-server-tools-and-instructions/what-the-model-sees:
+  en: 912cc2e97339e02c
+  zh: 778f03e389fa7cf5
+/musenli-arbor-tencent-docs/model-experience/tencent-docs-server-tools-and-instructions/token-effect:
+  en: 8ceb21f84d4c6830
+  zh: 3522e4cf67f5bf99
+/musenli-arbor-tencent-docs/model-experience/tencent-docs-server-tools-and-instructions/kv-cache-effect:
+  en: d6b3fe12b86e3a45
+  zh: 99646f9b9f20e3fb
+/musenli-arbor-tencent-docs/known-limitations-and-deferred-work:
+  en: 6b6ef52c01e70cee
+  zh: f4c3331f8e10d222
+/musenli-arbor-tencent-docs/known-limitations-and-deferred-work/dev-note:
+  en: 4fa2f13da1b0f858
+  zh: c66d6c8e3bd8bc34

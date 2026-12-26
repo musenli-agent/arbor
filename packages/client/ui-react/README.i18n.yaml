@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-react/README.md
+/:
+  en: 01a66d7a7f8a08b0
+  zh: 6c2c573ef54105b0
+/musenli-arbor-client-ui-react:
+  en: 0a4c03beec058675
+  zh: 62813462cb3dd407
+/musenli-arbor-client-ui-react/summary:
+  en: 6c14d2174a05cec0
+  zh: 053317f0ffad60a6
+/musenli-arbor-client-ui-react/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 43ad67236ccda19a
+/musenli-arbor-client-ui-react/use-this-package:
+  en: 9233adcbd436ed0f
+  zh: 992bb29a968d9fd0
+/musenli-arbor-client-ui-react/use-this-package/when-to-choose-it:
+  en: 59b2e481597fe9b0
+  zh: 5faf1fadc8542c48
+/musenli-arbor-client-ui-react/use-this-package/minimal-configuration:
+  en: 64196a2f2c2be2eb
+  zh: fb3f58db0d3a2975
+/musenli-arbor-client-ui-react/use-this-package/provided-modules:
+  en: 0527c0d68a3ed8ff
+  zh: ffc3592676f334e6
+/musenli-arbor-client-ui-react/use-this-package/dependencies-of-a-plugin-package:
+  en: 82a8a50391e9fcc8
+  zh: 52a72552699a23b8
+/musenli-arbor-client-ui-react/use-this-package/providing-is-restricted-to-this-row-s-tier:
+  en: 20bc7f552f78234f
+  zh: cf1669202221427b
+/musenli-arbor-client-ui-react/understand-the-implementation:
+  en: 0481bd24f5539235
+  zh: 6034de3a3812f59e
+/musenli-arbor-client-ui-react/further-exploration:
+  en: 396204ebf4521804
+  zh: 0a623410bd4b56f8
+/musenli-arbor-client-ui-react/model-experience:
+  en: a6820ca41f5ab06a
+  zh: 6eff09e55ffa7bdd
+/musenli-arbor-client-ui-react/model-experience/kv-cache-effect:
+  en: 07edafd31a032dcc
+  zh: 617803c558367430
+/musenli-arbor-client-ui-react/known-limitations-and-deferred-work:
+  en: c93c56198c61f211
+  zh: e4cd5d1619eebb5e
+/musenli-arbor-client-ui-react/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

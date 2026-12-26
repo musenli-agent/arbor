@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/working-directory/README.md
+/:
+  en: 62b1b5d5379281b5
+  zh: fda4256037cacb81
+/musenli-arbor-working-directory:
+  en: fca2eed775e24b57
+  zh: 6e532383507844bb
+/musenli-arbor-working-directory/summary:
+  en: 62000d818ec2a98a
+  zh: 5a33dbefc59d22b9
+/musenli-arbor-working-directory/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 87d7d2dbd7777429
+/musenli-arbor-working-directory/use-this-package:
+  en: 893c11e1e786f4ba
+  zh: ffca2a9e8d32407a
+/musenli-arbor-working-directory/understand-the-implementation:
+  en: 2a6496b112cf7e60
+  zh: 69f2e86ab6e9b70b
+/musenli-arbor-working-directory/further-exploration:
+  en: 3cb744ddfdb91f4a
+  zh: 3a8502c5cad72b82
+/musenli-arbor-working-directory/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-working-directory/model-experience/directory-change-notices:
+  en: e108589313605397
+  zh: 1137c34bc144ab95
+/musenli-arbor-working-directory/model-experience/directory-change-notices/what-the-model-sees:
+  en: 32e6a477445e3c0c
+  zh: 8b742e88d234ce4b
+/musenli-arbor-working-directory/model-experience/directory-change-notices/token-effect:
+  en: dd389905dfaf447f
+  zh: e76195c39b36c943
+/musenli-arbor-working-directory/model-experience/directory-change-notices/kv-cache-effect:
+  en: a835733e2e717407
+  zh: 976c4e24be0ef861
+/musenli-arbor-working-directory/known-limitations-and-deferred-work:
+  en: 3feeae9b4d723912
+  zh: e390ce5abdc837ba
+/musenli-arbor-working-directory/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: a4b126f9a4eaca6f

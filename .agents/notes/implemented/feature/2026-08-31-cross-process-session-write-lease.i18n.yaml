@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-08-31-cross-process-session-write-lease.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-31-cross-process-session-write-lease.md
+/agent-note-cross-process-session-write-lease:
+  en: 407592ce5224fc42
+  zh: 0fe4b63aad99104a
+/agent-note-cross-process-session-write-lease/problem:
+  en: fa5063a7f8ec786f
+  zh: f3f7f955d146f00c
+/agent-note-cross-process-session-write-lease/decision:
+  en: fb9a9a40f5be5ab0
+  zh: 27c92a4970c26e22
+/agent-note-cross-process-session-write-lease/alternatives-considered:
+  en: a49e298d844dd95d
+  zh: 66883b62bc481a01
+/agent-note-cross-process-session-write-lease/consequences:
+  en: d2a681fa574ebd04
+  zh: 4af2e372011bbd59

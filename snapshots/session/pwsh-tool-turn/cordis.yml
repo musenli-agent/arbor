@@ -1,0 +1,81 @@
+# Minimal live counterpart for the pwsh-tool-turn snapshot composition.
+- id: llm-deepseek
+  name: '@musenli/arbor-llm-deepseek-api-key'
+  config:
+    models:
+      - id: deepseek-v4-pro
+
+- id: subprocess
+  name: '@musenli/arbor-subprocess-local'
+
+- id: bash-sandbox
+  name: '@musenli/arbor-bash-sandbox'
+  disabled: true
+
+- id: pwsh-sandbox
+  name: '@musenli/arbor-pwsh-sandbox'
+  disabled: false
+
+- id: shell-env
+  name: '@musenli/arbor-shell-env'
+
+- id: agent-default-model
+  name: '@musenli/arbor-agent-default-model'
+  config:
+    provider: deepseek-official
+    model: deepseek-v4-pro
+
+- id: session-persistence-jsonl
+  name: '@musenli/arbor-session-persistence-jsonl'
+  config:
+    root: !!js dshHomePath('sessions')
+    compression: !!js 'process.env.ARBOR_SNAPSHOT === undefined ? ''zstd'' : ''none'''
+
+- id: agent-instructions
+  name: '@musenli/arbor-agent-instructions'
+  disabled: true
+
+- id: system-prompt
+  name: '@musenli/arbor-system-prompt'
+  config:
+    personaPrefix: You are a concise snapshot agent.
+
+- id: goal
+  name: '@musenli/arbor-goal'
+  disabled: true
+
+- id: goal-round-driver
+  name: '@musenli/arbor-goal-round-driver'
+  disabled: true
+
+- id: command-goal
+  name: '@musenli/arbor-command-goal'
+  disabled: true
+
+- id: tool-goal
+  name: '@musenli/arbor-tool-goal'
+  disabled: true
+
+- id: skill
+  name: '@musenli/arbor-skill'
+  disabled: true
+
+- id: skill-filesystem
+  name: '@musenli/arbor-skill-filesystem'
+  disabled: true
+
+- id: tool-skill
+  name: '@musenli/arbor-tool-skill'
+  disabled: true
+
+- id: upstream-skills
+  name: '@musenli/arbor-upstream-skills'
+  disabled: true
+
+- id: tool-bash
+  name: '@musenli/arbor-tool-bash'
+  disabled: true
+
+- id: tool-pwsh
+  name: '@musenli/arbor-tool-pwsh'
+  disabled: false

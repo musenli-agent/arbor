@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/sdk-app/README.md
+/:
+  en: 8148fef9eb6f852e
+  zh: f4419bed153c9760
+/musenli-arbor-sdk-app:
+  en: 66f1ae4df7efca9c
+  zh: ee28be1db517f3ee
+/musenli-arbor-sdk-app/summary:
+  en: 2ff090d12cb850f3
+  zh: 5baa1c4a56654fd9
+/musenli-arbor-sdk-app/table-of-contents:
+  en: 4e53164159b5ce41
+  zh: 89582dc0294d0776
+/musenli-arbor-sdk-app/use-this-package:
+  en: 5c52cd3c86b7e5b5
+  zh: 32046012c4b98f13
+/musenli-arbor-sdk-app/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-sdk-app/model-experience/sdk-model-context:
+  en: 4f88e647c6df4f42
+  zh: 2bd3e4b0bdfe9412
+/musenli-arbor-sdk-app/model-experience/sdk-model-context/what-the-model-sees:
+  en: c0ed6c592c35a736
+  zh: 848fc1022df90a45
+/musenli-arbor-sdk-app/model-experience/sdk-model-context/token-effect:
+  en: af262f182f3e2791
+  zh: d0250860880acc5e
+/musenli-arbor-sdk-app/model-experience/sdk-model-context/kv-cache-effect:
+  en: 31a1bb17bea307f1
+  zh: 69a8c02d1b80f3ef
+/musenli-arbor-sdk-app/known-limitations-and-deferred-work:
+  en: 4a3f983e0baae27f
+  zh: 1fe09f4aeab20406
+/musenli-arbor-sdk-app/known-limitations-and-deferred-work/dev-note:
+  en: d4728807367f8c1c
+  zh: f610e8c78eb71683

@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/preset/agent-preset-registry/README.md
+/:
+  en: e984a1ae0ffb6b97
+  zh: f1246772a5b47191
+/musenli-arbor-agent-preset-registry:
+  en: 94c5892f40f6c734
+  zh: 57b868d4035414b5
+/musenli-arbor-agent-preset-registry/summary:
+  en: a451ec1d5b54b334
+  zh: 777d5043e9c2e9eb
+/musenli-arbor-agent-preset-registry/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: b3ad7867f23dad1c
+/musenli-arbor-agent-preset-registry/use-this-package:
+  en: bbff250eba0f1b89
+  zh: b20a47f82d8ab6e0
+/musenli-arbor-agent-preset-registry/use-this-package/minimal-configuration:
+  en: 3ef477ce4cfc7dae
+  zh: 0f38d3e66b355980
+/musenli-arbor-agent-preset-registry/understand-the-implementation:
+  en: f815ae27f4bc02d3
+  zh: a432f562a677d5f3
+/musenli-arbor-agent-preset-registry/further-exploration:
+  en: 07560b3b2b8176f4
+  zh: 5a170c64186dbc2a
+/musenli-arbor-agent-preset-registry/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-agent-preset-registry/model-experience/preset-selection:
+  en: 9c05062c86e3d148
+  zh: 2e894dd9d93b65ba
+/musenli-arbor-agent-preset-registry/model-experience/preset-selection/what-the-model-sees:
+  en: 9266e780cd183409
+  zh: b07bfe9fdb8b6f45
+/musenli-arbor-agent-preset-registry/model-experience/preset-selection/token-effect:
+  en: 5bc14d87cbb67afd
+  zh: 99f62bdfcb31ab90
+/musenli-arbor-agent-preset-registry/model-experience/preset-selection/kv-cache-effect:
+  en: 472331e9829898f1
+  zh: 6b6d47c405b635ad
+/musenli-arbor-agent-preset-registry/known-limitations-and-deferred-work:
+  en: 8a32adf5c133fca3
+  zh: a066085a05e9b103
+/musenli-arbor-agent-preset-registry/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

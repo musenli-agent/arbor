@@ -1,0 +1,9 @@
+version: 1
+scenario: subagent-arbor-sdk-empty-route
+profile: sdk
+composition: sdk-arbor-sdk-dynamic-route
+recording: authored
+header:
+  class: sdk-arbor-sdk-dynamic-route
+  childSystemPrompts: [1]
+  childToolSchemas: [1]

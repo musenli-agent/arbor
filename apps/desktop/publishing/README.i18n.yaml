@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write apps/desktop/publishing/README.md
+/:
+  en: 32f414f3e27d5afd
+  zh: e16c49177f708c47
+/desktop-publication:
+  en: 1951f5d2f3526190
+  zh: 57955e761d6b5ea6
+/desktop-publication/summary:
+  en: 722633597f74ace6
+  zh: 5303bcf5567a8511
+/desktop-publication/table-of-contents:
+  en: 5751fd2b79955961
+  zh: 00dec36f45ab44de
+/desktop-publication/publication-prerequisites:
+  en: 173d08470f3f11fb
+  zh: a255490dd80edcab
+/desktop-publication/deployment-and-test-release-identity:
+  en: 42a25f3ddf55ac3c
+  zh: 0d7a6224e99d7a3b
+/desktop-publication/publish-installers-and-update-feeds:
+  en: 42bc99f105339bf3
+  zh: e2142629eaa7e5c0
+/desktop-publication/fixed-installer-downloads:
+  en: d45bedea983756bc
+  zh: 120bab2aac555972
+/desktop-publication/upload-credentials:
+  en: 47442fb912fa4d5d
+  zh: a21a0d67cd01724b
+/desktop-publication/upload-audit-and-recovery:
+  en: ec85f43ece09a5e3
+  zh: 2de5bf801c9c9e39
+/desktop-publication/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

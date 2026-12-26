@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-07-26-dependencies-over-hand-rolling.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-07-26-dependencies-over-hand-rolling.md
+/agent-note-prefer-maintained-dependencies-over-hand-rolling:
+  en: 00c36da9dbb65a5c
+  zh: eb9d73a3e9b327b1
+/agent-note-prefer-maintained-dependencies-over-hand-rolling/problem:
+  en: 42cc4295b353bc33
+  zh: e9345ce3c1c5e26b
+/agent-note-prefer-maintained-dependencies-over-hand-rolling/decision:
+  en: 11089f741acca3bc
+  zh: 4dd5371672020347
+/agent-note-prefer-maintained-dependencies-over-hand-rolling/alternatives-considered:
+  en: c3575c5c8b4a6e51
+  zh: f20aa07eefed8a3b
+/agent-note-prefer-maintained-dependencies-over-hand-rolling/consequences:
+  en: a282bc8dd1e06969
+  zh: be94318894a73d87

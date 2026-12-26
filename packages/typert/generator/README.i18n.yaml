@@ -1,0 +1,67 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/typert/generator/README.md
+/:
+  en: 3fe330c4d51197ec
+  zh: 5874f3bcd419dbbc
+/musenli-arbor-typert-generator:
+  en: c299e9882e52c8ce
+  zh: 211871fe7bfce639
+/musenli-arbor-typert-generator/summary:
+  en: cd593f152d0198ef
+  zh: e65506112a836fc0
+/musenli-arbor-typert-generator/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-typert-generator/use-this-package:
+  en: 949dec3bb987644a
+  zh: 0ed333a6067465dc
+/musenli-arbor-typert-generator/use-this-package/publishing-typert-artifacts-from-a-package:
+  en: 38021dc31b98ab8e
+  zh: f83af9f43a7df242
+/musenli-arbor-typert-generator/use-this-package/ordinary-remote-metadata:
+  en: 297de734a6dee3dd
+  zh: c5877fb987e81532
+/musenli-arbor-typert-generator/use-this-package/analyzing-a-workspace-statically:
+  en: 0a4f5896df9f2fab
+  zh: e7d0d6cddd7a59e7
+/musenli-arbor-typert-generator/use-this-package/running-generation-inside-a-tsdown-build:
+  en: 15ecce4f32b7a8c0
+  zh: c7d6b449d7b20338
+/musenli-arbor-typert-generator/use-this-package/generating-without-a-bundler:
+  en: cf6893be24bdc495
+  zh: dafc23e2d2e8553e
+/musenli-arbor-typert-generator/understand-the-implementation:
+  en: b90762df7a978580
+  zh: 123ab225a2b5df2a
+/musenli-arbor-typert-generator/understand-the-implementation/design-concept:
+  en: 0a515742229bf442
+  zh: dfd2c5eddd943af9
+/musenli-arbor-typert-generator/understand-the-implementation/source-map:
+  en: 89d9205446b496a6
+  zh: d7bcae876c1905ec
+/musenli-arbor-typert-generator/understand-the-implementation/analysis-and-faces:
+  en: 21a87f2b7d5d83b9
+  zh: 1e4495cc65aa3990
+/musenli-arbor-typert-generator/understand-the-implementation/emission-and-publication-contract:
+  en: 125d85e30685abe4
+  zh: c4a0a5e828054b96
+/musenli-arbor-typert-generator/understand-the-implementation/catalog-projection:
+  en: 6efd3c8c4d479aba
+  zh: 141203e1c1b386ca
+/musenli-arbor-typert-generator/further-exploration:
+  en: 72aa669687f2a669
+  zh: 162b32495fd8ad3d
+/musenli-arbor-typert-generator/model-experience:
+  en: e6641e8b5e5f42ca
+  zh: 2fdc0d3fde7e9216
+/musenli-arbor-typert-generator/model-experience/kv-cache-effect:
+  en: 09310605f7d136d4
+  zh: 3535ec7eba83b90f
+/musenli-arbor-typert-generator/known-limitations-and-deferred-work:
+  en: fdc6707a82ceb4c3
+  zh: 91fb8cab9fcf56bc
+/musenli-arbor-typert-generator/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

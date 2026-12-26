@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/preset/agent-preset/README.md
+/:
+  en: a3eb6ca39858c3d0
+  zh: 6fc16750d5f06034
+/musenli-arbor-agent-preset:
+  en: 6f8352ec3eaf1be1
+  zh: f4908782292d5e1d
+/musenli-arbor-agent-preset/summary:
+  en: af8933f035049563
+  zh: ab7a5f3dc562e84d
+/musenli-arbor-agent-preset/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: b3ad7867f23dad1c
+/musenli-arbor-agent-preset/use-this-package:
+  en: c780ad089dcfd817
+  zh: 34b9b728cc6f765a
+/musenli-arbor-agent-preset/understand-the-implementation:
+  en: 8724d5e5ed575872
+  zh: 35d38caa17d5d983
+/musenli-arbor-agent-preset/further-exploration:
+  en: 07560b3b2b8176f4
+  zh: 5a170c64186dbc2a
+/musenli-arbor-agent-preset/model-experience:
+  en: e982cd210104c513
+  zh: cbde971d870c7ca5
+/musenli-arbor-agent-preset/model-experience/kv-cache-effect:
+  en: 4644bd5f0c865667
+  zh: 9aedc8ac43fb8b61
+/musenli-arbor-agent-preset/known-limitations-and-deferred-work:
+  en: d4dbce86236e8e91
+  zh: 11766aef5d0ff536
+/musenli-arbor-agent-preset/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

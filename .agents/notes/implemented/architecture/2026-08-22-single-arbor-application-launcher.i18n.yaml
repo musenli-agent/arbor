@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for 2026-08-22-single-arbor-application-launcher.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-22-single-arbor-application-launcher.md
+/agent-note-one-arbor-launcher-for-application-profiles:
+  en: c69e0642c5a255ca
+  zh: f173bc439433e4a1
+/agent-note-one-arbor-launcher-for-application-profiles/problem:
+  en: c5d3e5aabaa0c987
+  zh: 60797a575565d4c2
+/agent-note-one-arbor-launcher-for-application-profiles/decision:
+  en: a15c7c13f167e5ac
+  zh: a15c7c13f167e5ac
+/agent-note-one-arbor-launcher-for-application-profiles/decision/launch-scope:
+  en: 1792fa1539a1f1f7
+  zh: 26366c892f77399f
+/agent-note-one-arbor-launcher-for-application-profiles/decision/profile-applications:
+  en: e700afb4fb7cf60e
+  zh: b83b84d320950c1b
+/agent-note-one-arbor-launcher-for-application-profiles/decision/typescript-sdk-customization:
+  en: 2bfe6b15f216aa46
+  zh: b5172246ddb28f90
+/agent-note-one-arbor-launcher-for-application-profiles/decision/python-runtime:
+  en: e6a3706101b275e3
+  zh: bdfa029ab984904d
+/agent-note-one-arbor-launcher-for-application-profiles/decision/enforcement:
+  en: 1d399f963f76579e
+  zh: 8208171ccaaa682e
+/agent-note-one-arbor-launcher-for-application-profiles/existing-decisions-and-supersession:
+  en: 2dbc7a9cf506d74b
+  zh: 80d951eedbd3699c
+/agent-note-one-arbor-launcher-for-application-profiles/alternatives-considered:
+  en: 20a3dc60ac59b519
+  zh: 1fa765283f516916
+/agent-note-one-arbor-launcher-for-application-profiles/verification:
+  en: d0aa5c75ba2c36bd
+  zh: 0d5928ef72537929
+/agent-note-one-arbor-launcher-for-application-profiles/consequences:
+  en: 95760fdb3b5a31f8
+  zh: fd7c4d27ccd6c99e

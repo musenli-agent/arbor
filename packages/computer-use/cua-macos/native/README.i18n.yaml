@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/computer-use/cua-macos/native/README.md
+/:
+  en: 43b5e4e8cad52456
+  zh: 657b0fc9d4391135
+/arbor-cua-native-helper:
+  en: 7906b996a53defb6
+  zh: ff1f0b1e263d63ce
+/arbor-cua-native-helper/summary:
+  en: 77932e97f4675ccd
+  zh: 7ea800f4f0b3a45d
+/arbor-cua-native-helper/table-of-contents:
+  en: e8cbc43d38786c40
+  zh: 52b3ba85d98011b9
+/arbor-cua-native-helper/build-and-service:
+  en: 4f77c8df41eb6303
+  zh: 2ce81f108472cc16
+/arbor-cua-native-helper/request-protocol:
+  en: 2843315ceaf84227
+  zh: 85e54a0f5e1ef0fe
+/arbor-cua-native-helper/observation-and-input:
+  en: 984abe4087af3cbd
+  zh: d6e32b274d7a95eb
+/arbor-cua-native-helper/verification:
+  en: 66b7833fc288db74
+  zh: 170b7e2af7951903
+/arbor-cua-native-helper/further-exploration:
+  en: bb91b4c10d87015f
+  zh: 6a5b19efc5edcbbc
+/arbor-cua-native-helper/dev-note:
+  en: b75c8458928b72b9
+  zh: 003ba4e17b4b5269

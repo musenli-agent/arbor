@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-alpha.3/office-kit-package/guide.md
+/:
+  en: 72ead0d063474f1c
+  zh: d0ff9c621bf7c507
+/musenli-arbor-office-kit-replaces-musenli-arbor-office-to-pdf:
+  en: cb4aad725d1a1832
+  zh: dd40c84759f6bb2d
+/musenli-arbor-office-kit-replaces-musenli-arbor-office-to-pdf/change:
+  en: f0938db0c5bfc4d1
+  zh: a16eb5396476d75e
+/musenli-arbor-office-kit-replaces-musenli-arbor-office-to-pdf/migration:
+  en: 7efc769b40d95e1d
+  zh: 5b9d648cc9be7ca1

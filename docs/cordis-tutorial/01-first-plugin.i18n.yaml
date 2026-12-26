@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 01-first-plugin.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cordis-tutorial/01-first-plugin.md
+/1-your-first-plugin:
+  en: 15c2b7e05ac184a3
+  zh: 4ba985acddc20216
+/1-your-first-plugin/write-the-plugin:
+  en: 76774bd0c6e1e812
+  zh: 1ee29db07740ed13
+/1-your-first-plugin/compose-the-app:
+  en: 98e9bcfb41ab5c78
+  zh: d3ff7ed8c446b5a7
+/1-your-first-plugin/run-it:
+  en: b9757a61f29515fc
+  zh: ad95d7792cc3e7ae
+/1-your-first-plugin/the-two-other-plugin-shapes:
+  en: a24071f478952734
+  zh: 281abe4a5d873aab
+/1-your-first-plugin/try-breaking-it:
+  en: 0bd114ffcb39cf9f
+  zh: dbbc7b23ff5cd605

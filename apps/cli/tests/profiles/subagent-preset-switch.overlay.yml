@@ -1,0 +1,27 @@
+- insert:
+    - id: preset-delegate-a
+      name: '@musenli/arbor-agent-preset'
+      config:
+        id: delegate-a
+        plugins:
+          - name: '@musenli/arbor-tool-subagent'
+            config:
+              provider: spawn
+              allowedAgentPresets: [standard, ptc, minimal]
+          - name: '@musenli/arbor-tool-subagent'
+            config:
+              provider: fork
+              toolName: subagent_fork
+    - id: preset-delegate-b
+      name: '@musenli/arbor-agent-preset'
+      config:
+        id: delegate-b
+        plugins:
+          - name: '@musenli/arbor-tool-subagent'
+            config:
+              provider: spawn
+              allowedAgentPresets: [standard, ptc, minimal]
+          - name: '@musenli/arbor-tool-subagent'
+            config:
+              provider: fork
+              toolName: subagent_fork

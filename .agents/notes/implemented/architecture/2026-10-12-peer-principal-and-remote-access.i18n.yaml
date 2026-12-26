@@ -1,0 +1,91 @@
+# Bilingual-pair consistency record for 2026-10-12-peer-principal-and-remote-access.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-12-peer-principal-and-remote-access.md
+/agent-note-peer-principals-and-method-level-remote-access-control:
+  en: 41918166cf5e9495
+  zh: d60ff581f6f40a38
+/agent-note-peer-principals-and-method-level-remote-access-control/problem:
+  en: f5b70ee2c0a3e32a
+  zh: 68776a916cb41f11
+/agent-note-peer-principals-and-method-level-remote-access-control/decision:
+  en: a15c7c13f167e5ac
+  zh: 63bcc2ef60c2f344
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/scope:
+  en: 45859dd0fe4ec1b8
+  zh: de9d1978d0887f62
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/two-layers-principal-and-peer:
+  en: 6663ea33561eee82
+  zh: 722fd3b8fae0ef90
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/peer-model:
+  en: d9ac7c94e40c2494
+  zh: fa6f5e6690b2fb90
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/identity-types:
+  en: 31430c5b95295ead
+  zh: 8f4ba35b4406558d
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/peer-lifetime-and-revocation:
+  en: a01ac57fc71a84f0
+  zh: 3e488ef3da5e4b8c
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control:
+  en: cf8d24af7b0232ab
+  zh: 4ecb263f6c70c090
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/correspondence-with-rbac:
+  en: a78a2410eb52f777
+  zh: a868bf1b0e690c9f
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/resources-and-resource-readers-musenli-arbor-typert-protocol-musenli-arbor-typert-registry:
+  en: 6fbb4b2ad1ea5b51
+  zh: 310401d66d69a1c4
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/endpoint-resources:
+  en: 3fde82429a6813c0
+  zh: d9a483938ba27b93
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/roles-bindings-and-policies-musenli-arbor-api-remote-access:
+  en: 9d4d777d63410dfe
+  zh: 5d1b0538313853fb
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/example-share-viewer:
+  en: 3c911f57f0f6ca4b
+  zh: 1509781eeda4c922
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/host-access-check-order:
+  en: 2d97a251cc4c9db0
+  zh: df072d5a96a9e82f
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/forwarded-events:
+  en: 5fe34ee5ec31942a
+  zh: ef39b020b0539b8f
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/list-and-aggregate-methods:
+  en: 7865e159528e2d30
+  zh: 1399d54632f4d926
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/access-snapshot-stream:
+  en: a928a63e8c36177c
+  zh: c943c1fdc8c4bb45
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/method-level-access-control/client-face:
+  en: a1445ae09ab39559
+  zh: fcb9c084e651b998
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/security-invariants:
+  en: 317ab636d0ce548c
+  zh: b972ad3fc6af6b68
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/recording-the-message-source:
+  en: 5346a8d6ddc22077
+  zh: 2400448b9b199cba
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/code-review-rule-and-documentation:
+  en: 88e035c6dd4f569a
+  zh: d7d159c0c689cbb9
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/out-of-scope-and-future-work:
+  en: 658a0b0de059b7e6
+  zh: 81bcd36d27db2e63
+/agent-note-peer-principals-and-method-level-remote-access-control/decision/relation-to-existing-notes:
+  en: 7000aecd548be196
+  zh: a676b562b8adace0
+/agent-note-peer-principals-and-method-level-remote-access-control/alternatives-considered:
+  en: 60da38bca6e9c3d6
+  zh: 61ea578fe8185b61
+/agent-note-peer-principals-and-method-level-remote-access-control/consequences:
+  en: 89452c3c3f042e75
+  zh: 9bcad00a60c65303
+/agent-note-peer-principals-and-method-level-remote-access-control/consequences/verification:
+  en: d7d0909974609247
+  zh: 6ebf20714f8d545b
+/agent-note-peer-principals-and-method-level-remote-access-control/consequences/costs-and-limits:
+  en: 1e254cec680b1a37
+  zh: 06a31e057ba965aa
+/agent-note-peer-principals-and-method-level-remote-access-control/consequences/migration-list-for-pr-5945:
+  en: f904c62b68d46bb5
+  zh: 34eb45b97302badb

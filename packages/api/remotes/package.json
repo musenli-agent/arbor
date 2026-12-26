@@ -1,0 +1,116 @@
+{
+  "name": "@musenli/arbor-api-remotes",
+  "description": "Remote BFF assembly for application-selected Host capabilities",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/api/remotes"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./types": {
+      "types": "./lib/types/types.d.ts",
+      "default": "./lib/types/types.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "arbor": {
+    "client": {
+      "inject": [
+        "@musenli/arbor-api-gateway"
+      ],
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "dependencies": {
+    "@musenli/arbor-deque": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-scope": "workspace:*"
+  },
+  "devDependencies": {
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*",
+    "@musenli/arbor-agent-preset-registry": "workspace:*",
+    "@musenli/arbor-api-gateway": "workspace:*",
+    "@musenli/arbor-api-job-controller": "workspace:*",
+    "@musenli/arbor-api-session-controller": "workspace:*",
+    "@musenli/arbor-api-settings-controller": "workspace:*",
+    "@musenli/arbor-api-workspace-controller": "workspace:*",
+    "@musenli/arbor-api-workspace-files": "workspace:*",
+    "@musenli/arbor-client-connection": "workspace:*",
+    "@musenli/arbor-client-file-upload": "workspace:*",
+    "@musenli/arbor-commands": "workspace:*",
+    "@musenli/arbor-cordis-host-runner": "workspace:*",
+    "@musenli/arbor-credentials": "workspace:*",
+    "@musenli/arbor-file-reference": "workspace:*",
+    "@musenli/arbor-goal": "workspace:*",
+    "@musenli/arbor-host-plugin-inventory": "workspace:*",
+    "@musenli/arbor-auxiliary-model": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-message-feedback": "workspace:*",
+    "@musenli/arbor-permission-presets": "workspace:*",
+    "@musenli/arbor-schedule": "workspace:*",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-reference": "workspace:*",
+    "@musenli/arbor-settings": "workspace:*",
+    "@musenli/arbor-subagent": "workspace:*",
+    "@musenli/arbor-typert-protocol": "workspace:*",
+    "@musenli/arbor-user-approval": "workspace:*",
+    "@musenli/arbor-user-questions": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~",
+    "zod": "4.6.6",
+    "@musenli/arbor-command-feedback": "workspace:*",
+    "@musenli/arbor-api-terminal-controller": "workspace:*",
+    "@musenli/arbor-plugin-manager": "workspace:*",
+    "@musenli/arbor-mcp-manager": "workspace:*",
+    "@musenli/arbor-plugin-market": "workspace:*",
+    "@musenli/arbor-client-ui-connector-account": "workspace:*",
+    "@musenli/arbor-client-ui-plugin-manager": "workspace:*",
+    "@musenli/arbor-office-kit": "workspace:*",
+    "@musenli/arbor-deepseek-account": "workspace:*",
+    "@musenli/arbor-client-product-analytics": "workspace:*",
+    "@musenli/arbor-client-ui-session-status": "workspace:*",
+    "@musenli/arbor-agent-team": "workspace:*",
+    "@musenli/arbor-client-ui-trajectory": "workspace:*",
+    "@musenli/arbor-web": "workspace:*",
+    "@musenli/arbor-action-cards": "workspace:*",
+    "@musenli/arbor-plugin-recommendations": "workspace:*"
+  }
+}

@@ -1,0 +1,100 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/web/web-search-deepseek/README.md
+/:
+  en: d3ed4f8639422b9d
+  zh: 35c2ac10b0158bd3
+/musenli-arbor-web-search-deepseek:
+  en: e4a0ff901519e345
+  zh: 516f4a904a123f82
+/musenli-arbor-web-search-deepseek/summary:
+  en: 5dfc581224817615
+  zh: e8aafa0702c76121
+/musenli-arbor-web-search-deepseek/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-web-search-deepseek/use-this-package:
+  en: 26529745baf81ff8
+  zh: 3cdd961bb8dfc2a4
+/musenli-arbor-web-search-deepseek/use-this-package/when-to-choose-it:
+  en: 60c58e847abc01ab
+  zh: 730e65a38783002a
+/musenli-arbor-web-search-deepseek/use-this-package/minimal-configuration:
+  en: 76a8367d3ec98630
+  zh: b7265af50b02cf8b
+/musenli-arbor-web-search-deepseek/use-this-package/authentication:
+  en: 29b71396b08fdeea
+  zh: e86a44c09258bfca
+/musenli-arbor-web-search-deepseek/use-this-package/what-a-search-returns:
+  en: 8f852321e5c111a7
+  zh: ae43d88540e0ccde
+/musenli-arbor-web-search-deepseek/use-this-package/request-logging:
+  en: 467b8238cf7e140c
+  zh: 85a519c8811557aa
+/musenli-arbor-web-search-deepseek/use-this-package/failures-and-recovery:
+  en: 64814d2b8679eb05
+  zh: 0234a8494663fc4e
+/musenli-arbor-web-search-deepseek/understand-the-implementation:
+  en: 9842c69ad3636bb3
+  zh: 3cdc3f816cbdd0cb
+/musenli-arbor-web-search-deepseek/understand-the-implementation/design-philosophy:
+  en: e4ad49ef66f73a8e
+  zh: 13bbf09a8bc9f396
+/musenli-arbor-web-search-deepseek/understand-the-implementation/source-map:
+  en: 6488e1c85646339f
+  zh: 2b5ca1c6b5939a8c
+/musenli-arbor-web-search-deepseek/understand-the-implementation/request-flow:
+  en: 54b031f2994e0683
+  zh: d1d13185a94b1657
+/musenli-arbor-web-search-deepseek/further-exploration:
+  en: faf8d009943c35b7
+  zh: 64d9d63204adf10a
+/musenli-arbor-web-search-deepseek/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-web-search-deepseek/model-experience/auxiliary-deepseek-search-request:
+  en: 722e4bf02953e236
+  zh: b3432958beb7b60f
+/musenli-arbor-web-search-deepseek/model-experience/auxiliary-deepseek-search-request/what-the-model-sees:
+  en: 6b2b2909347efee8
+  zh: 664c3e210ec75cfd
+/musenli-arbor-web-search-deepseek/model-experience/auxiliary-deepseek-search-request/token-effect:
+  en: 9b079b978c305dd8
+  zh: af2c3f39976b34de
+/musenli-arbor-web-search-deepseek/model-experience/auxiliary-deepseek-search-request/kv-cache-effect:
+  en: 2bac9662f1792a79
+  zh: 556d9baabd79f9cb
+/musenli-arbor-web-search-deepseek/model-experience/conversation-tool-result-indirectly:
+  en: 666f5753c99783ab
+  zh: b44328e99bcc45c9
+/musenli-arbor-web-search-deepseek/model-experience/conversation-tool-result-indirectly/what-the-model-sees:
+  en: aee74ff5712e2c91
+  zh: 4369182b58d9a586
+/musenli-arbor-web-search-deepseek/model-experience/conversation-tool-result-indirectly/token-effect:
+  en: 01ec43a9b616139d
+  zh: 0a5b7c28fde34bcf
+/musenli-arbor-web-search-deepseek/model-experience/conversation-tool-result-indirectly/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: f681f89596f500f5
+/musenli-arbor-web-search-deepseek/model-experience/conversation-tool-list-indirectly:
+  en: ddcce72a4a4e0def
+  zh: 338aa339f5708d7d
+/musenli-arbor-web-search-deepseek/model-experience/conversation-tool-list-indirectly/what-the-model-sees:
+  en: eb3c3cf70717e3ca
+  zh: 107d3f08662f5d9a
+/musenli-arbor-web-search-deepseek/model-experience/conversation-tool-list-indirectly/token-effect:
+  en: fc3904d8f90cc055
+  zh: 60f82b8a3b894e7a
+/musenli-arbor-web-search-deepseek/model-experience/conversation-tool-list-indirectly/kv-cache-effect:
+  en: c1cb403b067569aa
+  zh: 6fe6de860d36a8fa
+/musenli-arbor-web-search-deepseek/known-limitations-and-deferred-work:
+  en: 04fe11c0c932cb9c
+  zh: 658ffde045f4773e
+/musenli-arbor-web-search-deepseek/known-limitations-and-deferred-work/dev-note:
+  en: 64ee46559b704be8
+  zh: 29e47b77c4e476e1
+/musenli-arbor-web-search-deepseek/known-limitations-and-deferred-work/dev-note/dedicated-retrieval-endpoint:
+  en: de35374a98cc0a88
+  zh: 9058d2036979160a

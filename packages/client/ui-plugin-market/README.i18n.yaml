@@ -1,0 +1,34 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-plugin-market/README.md
+/:
+  en: 3685af81d8cbfba4
+  zh: 2ec4eeb51778e2c8
+/musenli-arbor-client-ui-plugin-market:
+  en: a03e042872126baa
+  zh: 4ce43aff359659e4
+/musenli-arbor-client-ui-plugin-market/summary:
+  en: 5f883e09592706c4
+  zh: 11b9dbd7df079529
+/musenli-arbor-client-ui-plugin-market/table-of-contents:
+  en: 76368b6b1da79c80
+  zh: 52384aee991ac542
+/musenli-arbor-client-ui-plugin-market/use-this-package:
+  en: 90ca4a2e884eb00f
+  zh: e44f7579f3987d9f
+/musenli-arbor-client-ui-plugin-market/understand-the-implementation:
+  en: 40061c7940ef764e
+  zh: 36901f296239daa9
+/musenli-arbor-client-ui-plugin-market/model-experience:
+  en: 08d25ab9cbdd7567
+  zh: 26e6e75c123951ee
+/musenli-arbor-client-ui-plugin-market/model-experience/kv-cache-effect:
+  en: 4f0eadf94828e66e
+  zh: 4f8a6ec170ebbfb6
+/musenli-arbor-client-ui-plugin-market/known-limitations-and-deferred-work:
+  en: 1a06b23ccce41074
+  zh: 8c4f5d607b342ef9
+/musenli-arbor-client-ui-plugin-market/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

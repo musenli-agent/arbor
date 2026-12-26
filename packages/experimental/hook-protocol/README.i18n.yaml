@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/hook-protocol/README.md
+/:
+  en: 7cfe3761eedff848
+  zh: 80b0bed5743d0924
+/musenli-arbor-hook-protocol:
+  en: ea0a63a4e24ae3cf
+  zh: 3bdf74c1afdab1c2
+/musenli-arbor-hook-protocol/summary:
+  en: a538371d87587b7e
+  zh: 3ec819038d5cead8
+/musenli-arbor-hook-protocol/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-hook-protocol/use-this-package:
+  en: e999628e3a96fbb4
+  zh: 7682d089d52f50db
+/musenli-arbor-hook-protocol/use-this-package/when-to-choose-it:
+  en: 22b162915731be57
+  zh: 45ff26f08fc8b265
+/musenli-arbor-hook-protocol/use-this-package/what-a-hook-can-do:
+  en: 043f54b3a5b518a7
+  zh: a4115083a9b1cef1
+/musenli-arbor-hook-protocol/use-this-package/what-you-see-when-hooks-run:
+  en: ba2d6ed1db063f53
+  zh: ab1b8d72dccd2ff1
+/musenli-arbor-hook-protocol/understand-the-implementation:
+  en: 08b3960150e9c5e2
+  zh: 6bb2f236d697de01
+/musenli-arbor-hook-protocol/understand-the-implementation/processing-pipeline:
+  en: b1b10d678ab6ca9e
+  zh: 0fd943d63f5e4f9a
+/musenli-arbor-hook-protocol/understand-the-implementation/hook-session-events:
+  en: ea2f052b6231a99a
+  zh: 9f7a0d50036675f4
+/musenli-arbor-hook-protocol/understand-the-implementation/design-philosophy:
+  en: 0d6e66a59984fde6
+  zh: 1f8d39e2ecd682b7
+/musenli-arbor-hook-protocol/understand-the-implementation/source-map:
+  en: 60f13bbc4bd35669
+  zh: a523f557a26dfade
+/musenli-arbor-hook-protocol/further-exploration:
+  en: 72365adf72dc1714
+  zh: 1b85fd877f530306
+/musenli-arbor-hook-protocol/model-experience:
+  en: 32f3cedceb540987
+  zh: b9cb6aee2b96509b
+/musenli-arbor-hook-protocol/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: cb3c8823f41e7afe
+/musenli-arbor-hook-protocol/known-limitations-and-deferred-work:
+  en: 453b719f973941bb
+  zh: 05022e70b7c23d2d
+/musenli-arbor-hook-protocol/known-limitations-and-deferred-work/dev-note:
+  en: ac1d08360a93382b
+  zh: 6c58749bae9a6e65
+/musenli-arbor-hook-protocol/known-limitations-and-deferred-work/dev-note/future-run-level-halt:
+  en: bfb3db50de22c1d0
+  zh: 2a979359b0edbbe7

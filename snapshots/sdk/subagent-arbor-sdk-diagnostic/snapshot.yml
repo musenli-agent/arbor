@@ -1,0 +1,8 @@
+version: 1
+scenario: subagent-arbor-sdk-diagnostic
+profile: sdk
+composition: sdk-arbor-sdk-diagnostic
+recording: live
+header:
+  class: sdk-arbor-sdk-diagnostic
+  pin: true

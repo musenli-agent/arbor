@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for ui-radius.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/ui-radius.md
+/arbor-unified-corner-radius-standard:
+  en: 7bf7c6981fd49b93
+  zh: 99f5d017f0271d17
+/arbor-unified-corner-radius-standard/summary:
+  en: cb1661270e80f89f
+  zh: 1fa2849ca7b49b8f
+/arbor-unified-corner-radius-standard/table-of-contents:
+  en: aad65e4a8399adbb
+  zh: e76b80d421b17992
+/arbor-unified-corner-radius-standard/scope-and-authority:
+  en: 944e7f361e2acf88
+  zh: 82e3cb6ab44bccb1
+/arbor-unified-corner-radius-standard/select-the-radius:
+  en: e736416ec85d6e16
+  zh: 0edf60fccc867295
+/arbor-unified-corner-radius-standard/reuse-tokens-and-preserve-deliberate-shapes:
+  en: 62533d4ce55fb0b0
+  zh: 8770487cba934de1
+/arbor-unified-corner-radius-standard/nested-geometry-and-hover:
+  en: 76037a56b0e1bf64
+  zh: 890f512cc1db5263
+/arbor-unified-corner-radius-standard/settings-card-materials:
+  en: d949962621b0fa7f
+  zh: e84fe0752fd17589
+/arbor-unified-corner-radius-standard/apply-and-verify:
+  en: 2f6f10e45b27c19b
+  zh: 9eb5fd964c643be6

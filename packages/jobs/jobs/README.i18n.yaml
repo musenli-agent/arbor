@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/jobs/jobs/README.md
+/:
+  en: 4055a3bc920e4ac2
+  zh: 3bc99f3b5bc2fd71
+/musenli-arbor-jobs:
+  en: b967f735616a7db9
+  zh: 3a1da193dd157808
+/musenli-arbor-jobs/summary:
+  en: 825398b4df0064ee
+  zh: 037a51c07824b4c4
+/musenli-arbor-jobs/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-jobs/use-this-package:
+  en: 3fed054380ef68c4
+  zh: c9b0d3ea891a016a
+/musenli-arbor-jobs/use-this-package/what-a-background-job-gives-you:
+  en: 4022fa98b2f7175a
+  zh: 2da4844d790d6865
+/musenli-arbor-jobs/use-this-package/the-ownership-boundary:
+  en: 167ab1eab8fad704
+  zh: 7da554826fb483c1
+/musenli-arbor-jobs/use-this-package/starting-background-work-needs-a-controller:
+  en: dc027a8f64b92171
+  zh: 87abf836fbfb6d88
+/musenli-arbor-jobs/use-this-package/smallest-working-composition:
+  en: 4ede4005558e3f2a
+  zh: 164641f147e7c5fe
+/musenli-arbor-jobs/use-this-package/what-can-go-wrong:
+  en: 11a642faa1856789
+  zh: ffdc16cd7214cff7
+/musenli-arbor-jobs/understand-the-implementation:
+  en: 7e13d669ecc96d59
+  zh: b5fe7ae65812d926
+/musenli-arbor-jobs/understand-the-implementation/design-philosophy:
+  en: a56b8f9c684f6443
+  zh: 7cad00324efed793
+/musenli-arbor-jobs/understand-the-implementation/source-map:
+  en: c2a2db63daf67fd3
+  zh: d86092f2641a641b
+/musenli-arbor-jobs/understand-the-implementation/service-operations:
+  en: 248c009d8cedb423
+  zh: 8d482004f51ac3dd
+/musenli-arbor-jobs/further-exploration:
+  en: 05f865e18d7c8388
+  zh: c2b553879e0d402d
+/musenli-arbor-jobs/model-experience:
+  en: efb58cac0fc08163
+  zh: 838791f77fd79917
+/musenli-arbor-jobs/model-experience/kv-cache-effect:
+  en: e290ccc9b3c92c08
+  zh: d75d48f485447a74
+/musenli-arbor-jobs/known-limitations-and-deferred-work:
+  en: bf4e5e0bd25d579e
+  zh: ed995c02012f0c72
+/musenli-arbor-jobs/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

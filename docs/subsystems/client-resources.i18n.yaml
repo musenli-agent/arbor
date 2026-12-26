@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for client-resources.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/client-resources.md
+/client-resources:
+  en: 32ff110976850421
+  zh: a6b30d6ff184000b
+/client-resources/addresses:
+  en: ee3acd0dab6348c2
+  zh: 72069e9b1f46e455
+/client-resources/registering-a-provider:
+  en: 17d018d040275993
+  zh: 6ca72d1baa583019
+/client-resources/reading-a-resource:
+  en: 2e82249d4ffdf963
+  zh: f10bb5f60f8df4c4
+/client-resources/holding-and-releasing:
+  en: 09d794f0c4435afe
+  zh: b6d8d19988e087f6
+/client-resources/limits:
+  en: 0bb8c1e28d645c4a
+  zh: 1c353afec3af2546

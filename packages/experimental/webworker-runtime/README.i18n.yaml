@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/webworker-runtime/README.md
+/:
+  en: 9a7ee334bf98bb3d
+  zh: 0a78ada4049c27fe
+/musenli-arbor-experimental-webworker-runtime:
+  en: 00ce63f523f70bcb
+  zh: d5e7e99447509aee
+/musenli-arbor-experimental-webworker-runtime/summary:
+  en: 8be3f16bbd2c9f2e
+  zh: f2a86ba1969b2456
+/musenli-arbor-experimental-webworker-runtime/table-of-contents:
+  en: 4e53164159b5ce41
+  zh: 89582dc0294d0776
+/musenli-arbor-experimental-webworker-runtime/use-this-package:
+  en: 7c215cf82e750694
+  zh: f8f5a746fade2e09
+/musenli-arbor-experimental-webworker-runtime/model-experience:
+  en: 61fce9b4c7dc96e6
+  zh: dc2d931063a38327
+/musenli-arbor-experimental-webworker-runtime/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: 64715dc7e6d02f71
+/musenli-arbor-experimental-webworker-runtime/known-limitations-and-deferred-work:
+  en: 795e36783cd3283b
+  zh: b81b39c40970aee1
+/musenli-arbor-experimental-webworker-runtime/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

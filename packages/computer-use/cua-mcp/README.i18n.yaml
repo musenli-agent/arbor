@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/computer-use/cua-mcp/README.md
+/:
+  en: 837f60ce18bd6470
+  zh: cb329560601b38a4
+/musenli-arbor-cua-mcp:
+  en: 182a68bb61d34a5b
+  zh: 760b3d05dc2104a1
+/musenli-arbor-cua-mcp/summary:
+  en: e12dedd93150f8db
+  zh: e3aa2b7f066c247e
+/musenli-arbor-cua-mcp/table-of-contents:
+  en: dcb583a860af8206
+  zh: 0a0d02b6e7e4e0b6
+/musenli-arbor-cua-mcp/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/musenli-arbor-cua-mcp/use-this-package/start-the-server:
+  en: 176940c236f21a5a
+  zh: 2e399eb48ce8ffcc
+/musenli-arbor-cua-mcp/use-this-package/connect-a-client:
+  en: 5b80253dcdf9df46
+  zh: 07e8f7a62ebde262
+/musenli-arbor-cua-mcp/use-this-package/what-you-get:
+  en: ff5cfdeee8bdb6a3
+  zh: fbe51f652e54bb41
+/musenli-arbor-cua-mcp/configuration:
+  en: 5f7b3b038a820bea
+  zh: 31597066da554abc
+/musenli-arbor-cua-mcp/understand-the-implementation:
+  en: 669750a9c57b7406
+  zh: 8197272b5bbb7f87
+/musenli-arbor-cua-mcp/further-exploration:
+  en: e3ac69eb477ed166
+  zh: 254d8e318a5c164b
+/musenli-arbor-cua-mcp/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-cua-mcp/model-experience/external-harness-model:
+  en: 75ba5b40dac5fdbc
+  zh: 690d784248b15542
+/musenli-arbor-cua-mcp/model-experience/external-harness-model/what-the-model-sees:
+  en: 40da894db6469fb7
+  zh: faf20e664a4bdccc
+/musenli-arbor-cua-mcp/model-experience/external-harness-model/token-effect:
+  en: 9255086e1bce4a74
+  zh: a7f15700e88b894b
+/musenli-arbor-cua-mcp/model-experience/external-harness-model/kv-cache-effect:
+  en: a006ea6ec3ca086d
+  zh: 3e399c5a55c67737
+/musenli-arbor-cua-mcp/known-limitations-and-deferred-work:
+  en: 6b0c8a8c2b8bc7b9
+  zh: 082bef361fbef087
+/musenli-arbor-cua-mcp/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 8ec3e73528ddb1a6

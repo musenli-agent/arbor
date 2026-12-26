@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for package-surface.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/defensive-patterns/package-surface.md
+/package-surface-rules:
+  en: fac503da35fe6621
+  zh: d62b706ac6fa2cfc
+/package-surface-rules/a-plugin-package-exports-what-the-loader-loads:
+  en: 5809ebea9e34cdc2
+  zh: 99b2018fc073e548
+/package-surface-rules/two-package-shapes-and-both-are-dynamic-plugin-packages:
+  en: ee5bb68fdbdd4326
+  zh: bf91e067b3ec0152
+/package-surface-rules/package-json-exports-uses-the-standard-key-set:
+  en: 27973aef82bf4131
+  zh: ee2f0c25fc66ef21
+/package-surface-rules/dependency-declarations-and-version-consistency-are-enforced-by-the-dependency-scan:
+  en: e8ec73b762569320
+  zh: 5cf36176bce174ba
+/package-surface-rules/internal-dependency-syntax-follows-the-package-family:
+  en: 23e18a644002f8aa
+  zh: ce57b7d796eaaece
+/package-surface-rules/a-new-resolve-hook-is-refused-outright:
+  en: f35c1edfb7aba7e7
+  zh: caeb1e2c8c3d8fb5
+/package-surface-rules/package-modules-do-not-await-at-module-scope:
+  en: 29a58b3f804be042
+  zh: 8a83a21366dac897

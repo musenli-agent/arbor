@@ -1,0 +1,31 @@
+# The snapshot harness supplies scenario-local .arbor and .agents roots.
+- id: agent-default-model
+  name: '@musenli/arbor-agent-default-model'
+  config:
+    provider: deepseek-official
+    model: deepseek-v4-pro
+
+- id: session-persistence-jsonl
+  name: '@musenli/arbor-session-persistence-jsonl'
+  config:
+    root: !!js dshHomePath('sessions')
+    compression: none
+
+- id: agent-instructions
+  name: '@musenli/arbor-agent-instructions'
+  config:
+    maxBytes: 65536
+    projectRootMarkers:
+      - .arbor-project
+
+- id: system-prompt
+  name: '@musenli/arbor-system-prompt'
+  config:
+    personaPrefix: |
+      You are a coding assistant powered by the {{model}} model.
+
+      Verify your work by running the code or tests. Keep answers brief and factual.
+
+- insert:
+    - id: workspace-context-global-failure
+      name: '../../../packages/test-support/session-snapshot/tests/fixtures/workspace-context-global-failure.ts'

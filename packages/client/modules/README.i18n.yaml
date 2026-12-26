@@ -1,0 +1,88 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/modules/README.md
+/:
+  en: 97d39db1617684ea
+  zh: de11ba354583a044
+/musenli-arbor-client-modules:
+  en: 4e907fe7f5ca0e80
+  zh: 8d5a9bb2cddbfae6
+/musenli-arbor-client-modules/summary:
+  en: 4d993ef2bd389333
+  zh: 8ffefaf9e5adc5c9
+/musenli-arbor-client-modules/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-modules/use-this-package:
+  en: 070999dfc1eb5322
+  zh: c0b96d2ce11490d7
+/musenli-arbor-client-modules/use-this-package/declaring-a-client-plugin:
+  en: 6c9c8238ec03d708
+  zh: c93ac60e592bb2af
+/musenli-arbor-client-modules/use-this-package/package-assets:
+  en: d8e7a6567cf154dc
+  zh: 7f54cfc48fa4b6b2
+/musenli-arbor-client-modules/use-this-package/what-the-browser-loads:
+  en: 3402ce993a0f4a1d
+  zh: 683a4f16b64210b6
+/musenli-arbor-client-modules/use-this-package/live-plugin-composition:
+  en: 09ed5277078f44ee
+  zh: 3643210476149b2a
+/musenli-arbor-client-modules/use-this-package/synced-plugin-configuration:
+  en: f33ff02a97099c18
+  zh: 84a718280e965f7b
+/musenli-arbor-client-modules/use-this-package/host-release-changes:
+  en: 5c0aa6f1d8df8e1c
+  zh: 34005131c9bdce3b
+/musenli-arbor-client-modules/use-this-package/sharing-modules:
+  en: ddcb721d18e90b79
+  zh: 8ed7581c4e603587
+/musenli-arbor-client-modules/use-this-package/build-requirements:
+  en: b6a4d3b901c89efe
+  zh: 615b5f3eec41f281
+/musenli-arbor-client-modules/understand-the-implementation:
+  en: 7ab11d2c2bdc6eaa
+  zh: 54c3c9091cf59711
+/musenli-arbor-client-modules/understand-the-implementation/design-concept:
+  en: 3fb9de4552106943
+  zh: 49238ff95a6b70ba
+/musenli-arbor-client-modules/understand-the-implementation/lazy-cjs-model:
+  en: 43fee5ef4c3196f7
+  zh: cb4f707a842bb128
+/musenli-arbor-client-modules/understand-the-implementation/provided-module-ids:
+  en: 485feb42145bb7e6
+  zh: d74798e1fe6069d2
+/musenli-arbor-client-modules/understand-the-implementation/main-execution-environment:
+  en: 074648292d97245f
+  zh: 1dfd49682649a500
+/musenli-arbor-client-modules/understand-the-implementation/testing-package-isolation:
+  en: e7ac84d1eefbcb0c
+  zh: fecdf1b8018f2e9b
+/musenli-arbor-client-modules/understand-the-implementation/incremental-composition:
+  en: ade2aa0e890c951a
+  zh: 8a864e66110c8b1e
+/musenli-arbor-client-modules/understand-the-implementation/boot-manifest-injection:
+  en: 253d9f265cd83ed0
+  zh: 9d0f8df84d9d3ac9
+/musenli-arbor-client-modules/understand-the-implementation/entry-ownership:
+  en: a0d8dbb15e079ec0
+  zh: 7d215cb85fa8b2c7
+/musenli-arbor-client-modules/understand-the-implementation/source-map:
+  en: 293abbc41f73b12d
+  zh: 5289e7357dc9eb78
+/musenli-arbor-client-modules/further-exploration:
+  en: 5a7bf22dd9587232
+  zh: 2a98d6ed48c7f5f7
+/musenli-arbor-client-modules/model-experience:
+  en: abb2fc0416e1482c
+  zh: 0e8a913d424a0c28
+/musenli-arbor-client-modules/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/musenli-arbor-client-modules/known-limitations-and-deferred-work:
+  en: d65bc93c386f6d4f
+  zh: 90406b32a38f1a3d
+/musenli-arbor-client-modules/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

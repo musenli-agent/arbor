@@ -1,0 +1,124 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/subagent/tool-subagent-control/README.md
+/:
+  en: 72896dc291dfbcfe
+  zh: a5fcbbf13af6cb3c
+/musenli-arbor-tool-subagent-control:
+  en: 80e08249a9260ae8
+  zh: 8fdd32122ed0b99c
+/musenli-arbor-tool-subagent-control/summary:
+  en: 1e897f9f83f106d2
+  zh: 5928fb5b2d4142cc
+/musenli-arbor-tool-subagent-control/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-tool-subagent-control/use-this-package:
+  en: f486d856fd8e392c
+  zh: 6ddbc59dd08d3c49
+/musenli-arbor-tool-subagent-control/use-this-package/minimal-configuration:
+  en: 0e6cff85dca272a2
+  zh: a3b3baee81c44e0c
+/musenli-arbor-tool-subagent-control/use-this-package/send-message:
+  en: fa4b7d45c45e172f
+  zh: d74e402d32b48b1c
+/musenli-arbor-tool-subagent-control/use-this-package/interrupt-agent:
+  en: ac4cfa54d61e96a7
+  zh: 367e4109549eac31
+/musenli-arbor-tool-subagent-control/use-this-package/wait-agent:
+  en: a7d5ecc38bd7a94b
+  zh: 732c5e0ef5abc2a0
+/musenli-arbor-tool-subagent-control/use-this-package/list-agents:
+  en: c6e13f3a0c501bfc
+  zh: 7e608fcb6ceebe65
+/musenli-arbor-tool-subagent-control/understand-the-implementation:
+  en: c5cdf01a78c990f2
+  zh: 53c180d726ce4502
+/musenli-arbor-tool-subagent-control/understand-the-implementation/design-concept:
+  en: 171cc10f5b343249
+  zh: ab7fa6bf4394b61c
+/musenli-arbor-tool-subagent-control/understand-the-implementation/delivery-and-signal-ownership:
+  en: c4dffa4789053044
+  zh: 5c890ec2393f3261
+/musenli-arbor-tool-subagent-control/understand-the-implementation/listing-projection:
+  en: 34b0b770c7ae6726
+  zh: d8c589b6bd62be0b
+/musenli-arbor-tool-subagent-control/understand-the-implementation/source-map:
+  en: 988d8adc49bfc0c2
+  zh: b3091ceb8d6dcad3
+/musenli-arbor-tool-subagent-control/further-exploration:
+  en: 15e9daa05c6cc747
+  zh: b8ad209808f59b12
+/musenli-arbor-tool-subagent-control/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-tool-subagent-control/model-experience/tool-schema:
+  en: e4c7376d4f29dbd5
+  zh: 6b7a9eaf69c9ea53
+/musenli-arbor-tool-subagent-control/model-experience/tool-schema/what-the-model-sees:
+  en: d6edc3e236959790
+  zh: 09971a0c3377f55b
+/musenli-arbor-tool-subagent-control/model-experience/tool-schema/token-effect:
+  en: 5eb1d46a94b7ec1b
+  zh: 5670760ca695d4ad
+/musenli-arbor-tool-subagent-control/model-experience/tool-schema/kv-cache-effect:
+  en: 89619e31f3ea7585
+  zh: 5681bc8096cd8e32
+/musenli-arbor-tool-subagent-control/model-experience/identity-and-communication-context:
+  en: fc88c8ffb8ebc083
+  zh: 0baf2e5df37d813e
+/musenli-arbor-tool-subagent-control/model-experience/identity-and-communication-context/what-the-model-sees:
+  en: 2398af9e6e80f928
+  zh: 4585ff2e63441896
+/musenli-arbor-tool-subagent-control/model-experience/identity-and-communication-context/what-the-model-sees/subagent-identity:
+  en: fc2b3383d52ded16
+  zh: d5074e59b79c7afd
+/musenli-arbor-tool-subagent-control/model-experience/identity-and-communication-context/token-effect:
+  en: 37a7eed766856ea0
+  zh: 4a564f74e08a3252
+/musenli-arbor-tool-subagent-control/model-experience/identity-and-communication-context/kv-cache-effect:
+  en: 8879c43a533f66da
+  zh: 75f30ae42ea19311
+/musenli-arbor-tool-subagent-control/model-experience/interrupt-result:
+  en: d64e936e83e89a2b
+  zh: b9905c33af6cca45
+/musenli-arbor-tool-subagent-control/model-experience/interrupt-result/what-the-model-sees:
+  en: 917ab5f74a23687d
+  zh: 97dacd5811ef7d66
+/musenli-arbor-tool-subagent-control/model-experience/interrupt-result/token-effect:
+  en: 5d1bcef28b5f18da
+  zh: 027d67d93d660e76
+/musenli-arbor-tool-subagent-control/model-experience/interrupt-result/kv-cache-effect:
+  en: 4a629edb36a17e32
+  zh: 5a7539cfbf404c54
+/musenli-arbor-tool-subagent-control/model-experience/delivery-result:
+  en: ab964e307bd37dca
+  zh: 03f975252f838a42
+/musenli-arbor-tool-subagent-control/model-experience/delivery-result/what-the-model-sees:
+  en: 0b55f549e3a6fd6c
+  zh: 837e8b38ac42548a
+/musenli-arbor-tool-subagent-control/model-experience/delivery-result/token-effect:
+  en: 9454662d08749312
+  zh: 7c3cf7788f461a1a
+/musenli-arbor-tool-subagent-control/model-experience/delivery-result/kv-cache-effect:
+  en: f5d5f97a153f7c70
+  zh: 3d6bc05b9eadfbc2
+/musenli-arbor-tool-subagent-control/model-experience/listing-result:
+  en: 094e55d258f2ec2e
+  zh: f364bc9046530bff
+/musenli-arbor-tool-subagent-control/model-experience/listing-result/what-the-model-sees:
+  en: f1932817a7391691
+  zh: e227351a21dff1bc
+/musenli-arbor-tool-subagent-control/model-experience/listing-result/token-effect:
+  en: 6e0992301b03efad
+  zh: 94909c954f441a35
+/musenli-arbor-tool-subagent-control/model-experience/listing-result/kv-cache-effect:
+  en: 4a629edb36a17e32
+  zh: 5a7539cfbf404c54
+/musenli-arbor-tool-subagent-control/known-limitations-and-deferred-work:
+  en: 2a228a2dd5eca2c2
+  zh: 03aa236f2bb9ebec
+/musenli-arbor-tool-subagent-control/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

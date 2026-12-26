@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.3.0-rc.3/workflow-ralph-removal/guide.md
+/:
+  en: e11306ff895fb763
+  zh: 19431570c397bf73
+/workflow-and-ralph-tool-removal:
+  en: f33961b7655ef38e
+  zh: 9b36376fefd31337
+/workflow-and-ralph-tool-removal/change:
+  en: c9c1079d2f45706f
+  zh: 78129f5e6cc7c132
+/workflow-and-ralph-tool-removal/migration:
+  en: f85cc8979f8092d7
+  zh: 8f7c57d8086a96ed

@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-tool/README.md
+/:
+  en: d506cedc48c0eb0d
+  zh: 076712d1db1c6d8e
+/musenli-arbor-client-ui-tool:
+  en: f07c68b7e67437a7
+  zh: feaca527d8c3b6cc
+/musenli-arbor-client-ui-tool/summary:
+  en: 50c31a555b9a0ff7
+  zh: 5bee3fd9af3b663c
+/musenli-arbor-client-ui-tool/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-tool/use-this-package:
+  en: 01b1a0ecb7a1beb5
+  zh: d9d9ffaba572db60
+/musenli-arbor-client-ui-tool/use-this-package/registering-a-business-tool-view:
+  en: 3dd6bd71dfc5527d
+  zh: 9fe3c2135014bb7b
+/musenli-arbor-client-ui-tool/use-this-package/built-in-views:
+  en: 217257bb1f994113
+  zh: 9bbad2ea31dce0d1
+/musenli-arbor-client-ui-tool/understand-the-implementation:
+  en: e5529d3c0f8e0c08
+  zh: 2356087b23f6ea1a
+/musenli-arbor-client-ui-tool/understand-the-implementation/rendering-contract:
+  en: 0855700cfd22950d
+  zh: 649d19ff3af60f4d
+/musenli-arbor-client-ui-tool/understand-the-implementation/cards:
+  en: 249253e6158b69cd
+  zh: 7daf64115f2f6d5b
+/musenli-arbor-client-ui-tool/understand-the-implementation/declared-optional-capabilities:
+  en: c1926deb4e5f3734
+  zh: c5845f465b94a459
+/musenli-arbor-client-ui-tool/further-exploration:
+  en: 904841b9d778cc6b
+  zh: a891b2b637a95dca
+/musenli-arbor-client-ui-tool/model-experience:
+  en: 1e5e72dd269855d5
+  zh: 81a4756d460e3af9
+/musenli-arbor-client-ui-tool/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/musenli-arbor-client-ui-tool/known-limitations-and-deferred-work:
+  en: b4ce8b8b25c31119
+  zh: a82920fc9e1ac927
+/musenli-arbor-client-ui-tool/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

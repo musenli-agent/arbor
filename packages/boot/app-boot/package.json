@@ -1,0 +1,69 @@
+{
+  "name": "@musenli/arbor-app-boot",
+  "description": "Shared boot glue for the app bins: .env loading, fail-loud Loader guards, snapshot-aware config resolution, and the Loader boot sequence",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/boot/app-boot"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./worker/profile-resolution-bootstrap": {
+      "types": "./lib/types/profile-resolution/worker-bootstrap.d.ts",
+      "default": "./lib/worker/profile-resolution-bootstrap.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/worker/profile-resolution-bootstrap.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@musenli/arbor-atomic-write": "workspace:*",
+    "@musenli/arbor-official-bundles": "workspace:*",
+    "@musenli/arbor-package-manifest": "workspace:*",
+    "@eslint-community/regexpp": "^4.12.2",
+    "yaml": "^2.8.1",
+    "ajv": "^8.20.0",
+    "node-addon-require-builtin": "^0.1.10",
+    "resolve.exports": "^2.0.3",
+    "semver": "^7.8.5",
+    "@musenli/arbor-native-command": "workspace:*"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis-plugin-group": "workspace:~",
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-launch-environment": "workspace:*",
+    "@musenli/arbor-home-paths": "workspace:*",
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-schemastery": "workspace:~",
+    "@musenli/arbor-cordis-plugin-group": "workspace:~",
+    "@musenli/arbor-cordis-plugin-include": "workspace:~",
+    "@musenli/arbor-cordis-plugin-loader": "workspace:~",
+    "@musenli/arbor-cordis-plugin-timer": "workspace:~",
+    "@musenli/arbor-launch-environment": "workspace:*",
+    "@musenli/arbor-home-paths": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@types/semver": "^7.8.0",
+    "@musenli/arbor-cordis": "workspace:~"
+  }
+}

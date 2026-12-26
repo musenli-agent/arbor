@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/client-ui-claude-code-mods/README.md
+/:
+  en: 88916b7aac3cfa9e
+  zh: 8ce800daa10eb8f4
+/musenli-arbor-experimental-client-ui-claude-code-mods:
+  en: 69b1d0bd12612959
+  zh: 9fc58988fcfa3c14
+/musenli-arbor-experimental-client-ui-claude-code-mods/summary:
+  en: 788571953e426b68
+  zh: b6a7295424586356
+/musenli-arbor-experimental-client-ui-claude-code-mods/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-experimental-client-ui-claude-code-mods/use-this-package:
+  en: ca73e7e3ee8f081b
+  zh: 9e288df88595a98c
+/musenli-arbor-experimental-client-ui-claude-code-mods/understand-the-implementation:
+  en: 84e553fad0acc4e7
+  zh: 59e022f910b106ab
+/musenli-arbor-experimental-client-ui-claude-code-mods/further-exploration:
+  en: e75e0a53a6402814
+  zh: 94222e7f09154cc7
+/musenli-arbor-experimental-client-ui-claude-code-mods/model-experience:
+  en: 628c0f0f837e8f43
+  zh: 63546356a4d74fda
+/musenli-arbor-experimental-client-ui-claude-code-mods/model-experience/kv-cache-effect:
+  en: 60835eca1cee4e0e
+  zh: 045010345127cfbb
+/musenli-arbor-experimental-client-ui-claude-code-mods/known-limitations-and-deferred-work:
+  en: 93eb37dfcac156eb
+  zh: 5043f1be81e1039a
+/musenli-arbor-experimental-client-ui-claude-code-mods/known-limitations-and-deferred-work/dev-note:
+  en: 0225ba087c5266f3
+  zh: 0400e21a2683a23c

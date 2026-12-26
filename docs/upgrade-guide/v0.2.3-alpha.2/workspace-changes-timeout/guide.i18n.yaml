@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.2/workspace-changes-timeout/guide.md
+/:
+  en: 7a2f7f6109b8b319
+  zh: f9e94429c08e8df1
+/workspace-changes-give-up-a-git-command-after-3-seconds:
+  en: 5b70bb0b40dacc91
+  zh: 6f2de5bb013cb69b
+/workspace-changes-give-up-a-git-command-after-3-seconds/change:
+  en: 95582cbbeb32ac87
+  zh: f793819ea0389002
+/workspace-changes-give-up-a-git-command-after-3-seconds/migration:
+  en: 712bc72e00a412c1
+  zh: b3812b77e6bbe84b

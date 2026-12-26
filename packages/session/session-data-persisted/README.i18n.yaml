@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session/session-data-persisted/README.md
+/:
+  en: 440f87f001154526
+  zh: 52b45e74509ad290
+/musenli-arbor-session-data-persisted:
+  en: 784515ceff21d48d
+  zh: 316fe12e67f0b2f2
+/musenli-arbor-session-data-persisted/summary:
+  en: 11945db7810e616f
+  zh: a99b99e10c1ac9be
+/musenli-arbor-session-data-persisted/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-session-data-persisted/use-this-package:
+  en: a9139df6f8c7533e
+  zh: 116612cb62270a59
+/musenli-arbor-session-data-persisted/use-this-package/when-to-choose-it:
+  en: 889defcbccd68321
+  zh: f38e9dfa7a93b306
+/musenli-arbor-session-data-persisted/use-this-package/minimal-configuration:
+  en: 6f259b74b15f1834
+  zh: 11d11bc9ab702640
+/musenli-arbor-session-data-persisted/use-this-package/create-session-data:
+  en: 2513b74f68eae0b0
+  zh: 2dc388e88dc6e6af
+/musenli-arbor-session-data-persisted/use-this-package/open-stored-session-data:
+  en: ffabc726edb607e5
+  zh: 57cc1ce6964b016b
+/musenli-arbor-session-data-persisted/use-this-package/fork-session-data:
+  en: eb52efb8ed13416a
+  zh: 479919ed3eba7671
+/musenli-arbor-session-data-persisted/understand-the-implementation:
+  en: c820a74b35a4f103
+  zh: 4aaad86fe53312ff
+/musenli-arbor-session-data-persisted/understand-the-implementation/design-concept:
+  en: 5ba157c97b4ba1d9
+  zh: 05d76d303df885f7
+/musenli-arbor-session-data-persisted/understand-the-implementation/source-map:
+  en: 896ff685ed0ca194
+  zh: 82c88a8a1aedf646
+/musenli-arbor-session-data-persisted/further-exploration:
+  en: 4359870afc4ba6c7
+  zh: 5dc8ca0eb0f8ec57
+/musenli-arbor-session-data-persisted/model-experience:
+  en: e9ae7e533d9d6877
+  zh: 68aa2ca05a756529
+/musenli-arbor-session-data-persisted/model-experience/kv-cache-effect:
+  en: 0a6e648ee00cf63c
+  zh: 96d51f5d98c60f84
+/musenli-arbor-session-data-persisted/known-limitations-and-deferred-work:
+  en: 764e07627ced419b
+  zh: bef77a07bed93b9b
+/musenli-arbor-session-data-persisted/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

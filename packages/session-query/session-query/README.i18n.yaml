@@ -1,0 +1,70 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/session-query/session-query/README.md
+/:
+  en: 3d1caf01d90c7f34
+  zh: 4fa615b905574d83
+/musenli-arbor-session-query:
+  en: 2f4ab27a2f792c76
+  zh: 5c513162ed9fd30a
+/musenli-arbor-session-query/summary:
+  en: b676a31985aa5cb3
+  zh: 8ff2312746154584
+/musenli-arbor-session-query/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-session-query/use-this-package:
+  en: 64c653ed409e321f
+  zh: 47d7d73f93507528
+/musenli-arbor-session-query/use-this-package/what-you-can-do:
+  en: f0baf912893e2edd
+  zh: b71f2d1df02a8d2a
+/musenli-arbor-session-query/use-this-package/filters:
+  en: 1b95403461947ca1
+  zh: cffa21b03df9f0ad
+/musenli-arbor-session-query/use-this-package/configuration:
+  en: d27b843f1d8701ba
+  zh: 71f4d03793656cb8
+/musenli-arbor-session-query/use-this-package/failures-and-recovery:
+  en: fe410eb1234c1c45
+  zh: d2a1be75eb841be0
+/musenli-arbor-session-query/understand-the-implementation:
+  en: 6a18034f1ccc247a
+  zh: aecd49a7b846f913
+/musenli-arbor-session-query/understand-the-implementation/design-philosophy:
+  en: c37552cbd74174f7
+  zh: 5342bb062820204f
+/musenli-arbor-session-query/understand-the-implementation/source-map:
+  en: c3e235ca11691994
+  zh: 3d580260514309ce
+/musenli-arbor-session-query/understand-the-implementation/corpus-resolution:
+  en: 3254f25af5734621
+  zh: 3f8e8e0bbb83095e
+/musenli-arbor-session-query/understand-the-implementation/session-list-metadata:
+  en: b69acfca3281ba4d
+  zh: b792c5a6a82dfbff
+/musenli-arbor-session-query/understand-the-implementation/observation-cache:
+  en: a40120bacb203867
+  zh: 31d005725006cc2e
+/musenli-arbor-session-query/understand-the-implementation/reads-and-traces:
+  en: fb01f0fe4793a3e8
+  zh: f70ca2383ce440b5
+/musenli-arbor-session-query/further-exploration:
+  en: e36ed83f45261420
+  zh: a30e0989300aa8d3
+/musenli-arbor-session-query/model-experience:
+  en: dff12da8d1e64e66
+  zh: e054b0d54e29f899
+/musenli-arbor-session-query/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: f57cc48a1b5cbfa9
+/musenli-arbor-session-query/known-limitations-and-deferred-work:
+  en: e70a64614189c09c
+  zh: 88d2a6634385c501
+/musenli-arbor-session-query/known-limitations-and-deferred-work/dev-note:
+  en: d2f0d68fe29fb750
+  zh: 323d21ee73a9e3f6
+/musenli-arbor-session-query/known-limitations-and-deferred-work/dev-note/future-extractor-and-search-provider-registries:
+  en: 21051b2325ab29fd
+  zh: 2d5be9169eb3eef6

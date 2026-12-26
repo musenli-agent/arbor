@@ -1,0 +1,73 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/notion/README.md
+/:
+  en: 0aa30500a6748dff
+  zh: ecfb242e80df586f
+/musenli-arbor-notion:
+  en: 88e61c651c1840dd
+  zh: 6af131a76ed42dc1
+/musenli-arbor-notion/summary:
+  en: 2b2b557c129d1b30
+  zh: 382c181bf09d2268
+/musenli-arbor-notion/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-notion/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/musenli-arbor-notion/use-this-package/install-into-a-profile:
+  en: 0afb737be99604c8
+  zh: 6cace1b4915c7710
+/musenli-arbor-notion/use-this-package/authorize-and-sign-out:
+  en: 02da17a1809caa7e
+  zh: e6ed315f161f8edf
+/musenli-arbor-notion/use-this-package/turn-off-and-uninstall:
+  en: c5902d9366a9cc4c
+  zh: b85824ab056b324a
+/musenli-arbor-notion/use-this-package/configure:
+  en: 181a90342422f189
+  zh: 029428de3bb9dbf1
+/musenli-arbor-notion/understand-the-implementation:
+  en: 761664f5e1098796
+  zh: d3253ccddc5d0503
+/musenli-arbor-notion/further-exploration:
+  en: 350e7941669c6026
+  zh: 728871b991929afb
+/musenli-arbor-notion/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-notion/model-experience/naming-and-connection-guidance:
+  en: 01b6ec6d681e457b
+  zh: 7fe0d1c9d1037bd4
+/musenli-arbor-notion/model-experience/naming-and-connection-guidance/what-the-model-sees:
+  en: a62a8dbe1f7b7944
+  zh: 32a94fa68d8b30c2
+/musenli-arbor-notion/model-experience/naming-and-connection-guidance/what-the-model-sees/guidance-text:
+  en: 8f57292f6821da96
+  zh: b2d3bc7e5c9cbc05
+/musenli-arbor-notion/model-experience/naming-and-connection-guidance/token-effect:
+  en: 263969c79903e387
+  zh: d45f9e49d9a252c3
+/musenli-arbor-notion/model-experience/naming-and-connection-guidance/kv-cache-effect:
+  en: e9668826c9355444
+  zh: 66f609e3779fd510
+/musenli-arbor-notion/model-experience/notion-server-tools-and-instructions:
+  en: ae0fe892d237cd8d
+  zh: bfd6c55b83ff9f8c
+/musenli-arbor-notion/model-experience/notion-server-tools-and-instructions/what-the-model-sees:
+  en: ef29067620347adc
+  zh: 2d99ad371564e25f
+/musenli-arbor-notion/model-experience/notion-server-tools-and-instructions/token-effect:
+  en: e5b9106a2f4de70f
+  zh: 15bf3697a3c19fb0
+/musenli-arbor-notion/model-experience/notion-server-tools-and-instructions/kv-cache-effect:
+  en: 8a832e85b110f618
+  zh: ee8766bae8fc85ac
+/musenli-arbor-notion/known-limitations-and-deferred-work:
+  en: 9f145e50fb31de42
+  zh: fdc6da981ae79456
+/musenli-arbor-notion/known-limitations-and-deferred-work/dev-note:
+  en: be76e387a7ea3a71
+  zh: d53904834ac3525c

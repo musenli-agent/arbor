@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-theme/README.md
+/:
+  en: 3bc080f2e208a022
+  zh: 5666ffa2cebdad69
+/musenli-arbor-client-ui-theme:
+  en: eb650374ac4a544c
+  zh: 67acac3b160dbf5f
+/musenli-arbor-client-ui-theme/summary:
+  en: 298be71cb8c34653
+  zh: 23ccd6c79cd3cee0
+/musenli-arbor-client-ui-theme/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-theme/use-this-package:
+  en: 5a07e72e8f056f7d
+  zh: a46c9f5139329547
+/musenli-arbor-client-ui-theme/use-this-package/appearance-and-font-size:
+  en: ef43e0032e52e84f
+  zh: 5b3b166c2ff7675f
+/musenli-arbor-client-ui-theme/use-this-package/fonts:
+  en: b45d5b48ca799c3a
+  zh: af65514b3759204f
+/musenli-arbor-client-ui-theme/use-this-package/registering-a-theme:
+  en: 5244fc168d0a03f8
+  zh: c7ab12fdf8c6c55b
+/musenli-arbor-client-ui-theme/use-this-package/pre-plugin-palette:
+  en: f27a3d5be6994733
+  zh: f26f73eb46711a7c
+/musenli-arbor-client-ui-theme/understand-the-implementation:
+  en: 62de34dde3c70009
+  zh: 9a81f25af39c995c
+/musenli-arbor-client-ui-theme/understand-the-implementation/stylesheets:
+  en: 9d4d82f31c83018a
+  zh: 0ffa13165d837e33
+/musenli-arbor-client-ui-theme/understand-the-implementation/scrollbar-rebinding:
+  en: 9c968fe9744626f7
+  zh: 648f0ff6b9ecd765
+/musenli-arbor-client-ui-theme/understand-the-implementation/preference-persistence:
+  en: 7926ada77e4c05f4
+  zh: f2c726e8335202fe
+/musenli-arbor-client-ui-theme/further-exploration:
+  en: 0ace5f6038f9b1ed
+  zh: d0387378b04ae0be
+/musenli-arbor-client-ui-theme/model-experience:
+  en: 3120df665299c634
+  zh: 1d9f365d091d0d2a
+/musenli-arbor-client-ui-theme/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/musenli-arbor-client-ui-theme/known-limitations-and-deferred-work:
+  en: 2388061abb1dd40f
+  zh: 1a4ad9a8e12472df
+/musenli-arbor-client-ui-theme/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

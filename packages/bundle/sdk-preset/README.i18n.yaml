@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/bundle/sdk-preset/README.md
+/:
+  en: 4009a4504cc3c5af
+  zh: 3f87df2685b5f1bb
+/musenli-arbor-sdk-preset:
+  en: 6573ffa434a769df
+  zh: d1121d64c3005a34
+/musenli-arbor-sdk-preset/summary:
+  en: 9fc41ace5a1facc8
+  zh: 99382d3c5261900b
+/musenli-arbor-sdk-preset/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-sdk-preset/use-this-package:
+  en: 34e3e1380f7738de
+  zh: ba9d1b3c20e9d97d
+/musenli-arbor-sdk-preset/understand-the-implementation:
+  en: c5416243d4fa2918
+  zh: fd6649084214dc5a
+/musenli-arbor-sdk-preset/understand-the-implementation/source-map:
+  en: e57a2dbcc528d8fd
+  zh: b566cd70dea275be
+/musenli-arbor-sdk-preset/further-exploration:
+  en: 07d8107e5a344f9d
+  zh: 3856de07e805cf73
+/musenli-arbor-sdk-preset/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-sdk-preset/model-experience/preset-composed-sdk-agent:
+  en: 831f80a562416c68
+  zh: d17747a6af683399
+/musenli-arbor-sdk-preset/model-experience/preset-composed-sdk-agent/what-the-model-sees:
+  en: e30888e42a03eb9c
+  zh: 26d6775066769eb1
+/musenli-arbor-sdk-preset/model-experience/preset-composed-sdk-agent/token-effect:
+  en: e4b2b3c8c7e80344
+  zh: b07d1f3a8711203d
+/musenli-arbor-sdk-preset/model-experience/preset-composed-sdk-agent/kv-cache-effect:
+  en: f88b412c3ab5755d
+  zh: 83847f40dc99fa79
+/musenli-arbor-sdk-preset/known-limitations-and-deferred-work:
+  en: b2568c2edc5251d9
+  zh: a745eb354b743c4c
+/musenli-arbor-sdk-preset/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

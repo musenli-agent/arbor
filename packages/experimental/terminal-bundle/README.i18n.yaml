@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/terminal-bundle/README.md
+/:
+  en: 62a9c0d52c672fc2
+  zh: ceb5f7141cd7e3b9
+/musenli-arbor-experimental-terminal-bundle:
+  en: 50acac892d99aed5
+  zh: 6a5f98ec81ca62b7
+/musenli-arbor-experimental-terminal-bundle/summary:
+  en: fc1f95dc78e16746
+  zh: 5ab6197cdcb279df
+/musenli-arbor-experimental-terminal-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 988e839059414d27
+/musenli-arbor-experimental-terminal-bundle/use-this-package:
+  en: bce3d89a8475a353
+  zh: 411b91bf74c7eb1b
+/musenli-arbor-experimental-terminal-bundle/understand-the-implementation:
+  en: 3dfbb59fbf66b73b
+  zh: ff11234307f63560
+/musenli-arbor-experimental-terminal-bundle/further-exploration:
+  en: c182ef7e2794dbfd
+  zh: 1913ba2d85e2ec10
+/musenli-arbor-experimental-terminal-bundle/model-experience:
+  en: b573f670ef62d2ba
+  zh: b9c80862494693eb
+/musenli-arbor-experimental-terminal-bundle/model-experience/kv-cache-effect:
+  en: 9498c21a4b325c90
+  zh: f55e8143be056e6a
+/musenli-arbor-experimental-terminal-bundle/known-limitations-and-deferred-work:
+  en: 8430064ecebf6ea2
+  zh: 69b2f6ce1beb6de5
+/musenli-arbor-experimental-terminal-bundle/known-limitations-and-deferred-work/dev-note:
+  en: 279d01435256cd2a
+  zh: 83780964e5de2f54

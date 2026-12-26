@@ -1,0 +1,94 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/connector/feishu/README.md
+/:
+  en: 2264374cd0367ea0
+  zh: 44bbf2e3b393d790
+/musenli-arbor-feishu:
+  en: 6bb39fbaf65405ff
+  zh: 56b5737f9a7d217f
+/musenli-arbor-feishu/summary:
+  en: 66f07c66ba7b0172
+  zh: a2c49b7f2bf11d3f
+/musenli-arbor-feishu/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-feishu/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/musenli-arbor-feishu/use-this-package/install-into-a-profile:
+  en: 9f103c7919667cef
+  zh: c3777abe4836630b
+/musenli-arbor-feishu/use-this-package/download-of-a-missing-cli:
+  en: 412de8b5449df088
+  zh: b25dcd77cbe10e19
+/musenli-arbor-feishu/use-this-package/what-you-get:
+  en: 841b50c329791ac8
+  zh: 0ed710e724673e44
+/musenli-arbor-feishu/use-this-package/account-operations:
+  en: b1ee78387601a500
+  zh: ed76dafac58d3c58
+/musenli-arbor-feishu/use-this-package/configure:
+  en: 997f48b94696d026
+  zh: 71fa6e96625e18e2
+/musenli-arbor-feishu/understand-the-implementation:
+  en: bf7c5b4d3608f51c
+  zh: b38f89269ca43ea2
+/musenli-arbor-feishu/further-exploration:
+  en: 7d1b0322d10edceb
+  zh: 7f60da8c659226a3
+/musenli-arbor-feishu/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-feishu/model-experience/skill-catalog-entry:
+  en: a861712b6b65f49a
+  zh: 3447e587c56a25d6
+/musenli-arbor-feishu/model-experience/skill-catalog-entry/what-the-model-sees:
+  en: ee4b4d90f5c598ba
+  zh: 41ac55fd0428f642
+/musenli-arbor-feishu/model-experience/skill-catalog-entry/what-the-model-sees/catalog-description:
+  en: 8ff7f9b51a85c5b5
+  zh: 55e58973015e27f7
+/musenli-arbor-feishu/model-experience/skill-catalog-entry/token-effect:
+  en: 1da22c82cb1a2086
+  zh: 9939ba273214f65f
+/musenli-arbor-feishu/model-experience/skill-catalog-entry/kv-cache-effect:
+  en: 0649c73c3c77b9b4
+  zh: f0e2d248e1bc0dd3
+/musenli-arbor-feishu/model-experience/loaded-skill-body:
+  en: 8955ac196848e69f
+  zh: 54aa7db097eafd3c
+/musenli-arbor-feishu/model-experience/loaded-skill-body/what-the-model-sees:
+  en: 140b1c205fd58a04
+  zh: 88e58b2c30b2ec91
+/musenli-arbor-feishu/model-experience/loaded-skill-body/token-effect:
+  en: f19372aa372976da
+  zh: 647eef6b6980db49
+/musenli-arbor-feishu/model-experience/loaded-skill-body/kv-cache-effect:
+  en: 1f6b842a95e14ce4
+  zh: 0d57cdec5e828828
+/musenli-arbor-feishu/model-experience/cli-path:
+  en: b5fed52af6c0d771
+  zh: 25b7aa5297583030
+/musenli-arbor-feishu/model-experience/cli-path/what-the-model-sees:
+  en: 784588b94f0968a1
+  zh: 55f0711e64252721
+/musenli-arbor-feishu/model-experience/cli-path/what-the-model-sees/runtime-context-entry:
+  en: c91314832f78f460
+  zh: aac156ea0b5b816a
+/musenli-arbor-feishu/model-experience/cli-path/what-the-model-sees/runtime-context-entry-on-windows:
+  en: 54f899bbaf7ed198
+  zh: 31256473a192427b
+/musenli-arbor-feishu/model-experience/cli-path/token-effect:
+  en: 2952585b710ffd05
+  zh: 6e93e58b6256d534
+/musenli-arbor-feishu/model-experience/cli-path/kv-cache-effect:
+  en: e6d8593416cb392e
+  zh: eadd5d656866b7eb
+/musenli-arbor-feishu/known-limitations-and-deferred-work:
+  en: 0fa6e90893a43cb6
+  zh: 694bbbf69898cbe7
+/musenli-arbor-feishu/known-limitations-and-deferred-work/dev-note:
+  en: 84119ac4f878e897
+  zh: 1a9c4f3f96cc9663

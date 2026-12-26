@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for reviewing-persistence-type-changes.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cookbook/reviewing-persistence-type-changes.md
+/:
+  en: 81db5d0ea2dbd0e2
+  zh: 2eb04cd5b470fd53
+/cookbook-reviewing-persistence-type-changes:
+  en: afe1fe7fffed0279
+  zh: 77dca1d43477bcec
+/cookbook-reviewing-persistence-type-changes/summary:
+  en: 1355aad1e64290bf
+  zh: 1893f922ad2fbd86
+/cookbook-reviewing-persistence-type-changes/table-of-contents:
+  en: 5fca19ac2bb1ddac
+  zh: 00d78fe7e80ba4f7
+/cookbook-reviewing-persistence-type-changes/optional-inspect-the-change:
+  en: 9bd33f7cdec3da39
+  zh: bb17156340225a3e
+/cookbook-reviewing-persistence-type-changes/1-record-the-change:
+  en: a501bd0fc296fce9
+  zh: 2fb9d35ea191f7ad
+/cookbook-reviewing-persistence-type-changes/2-check-commit-and-push:
+  en: 2845fd911cb68398
+  zh: b4ce0e1eb4f13933
+/cookbook-reviewing-persistence-type-changes/update-an-unaccepted-record:
+  en: a2042fed4cd08ad2
+  zh: 5cf7ed3339c195ae
+/cookbook-reviewing-persistence-type-changes/dev-note:
+  en: 5de1d6304e00c58f
+  zh: 8d8225361cfa29e5

@@ -1,0 +1,28 @@
+# Bilingual-pair consistency record for storage.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/storage.md
+/storage:
+  en: e2a1663ac31b2796
+  zh: c871101317d2e20e
+/storage/the-hub-ctx-storage:
+  en: b11e06e7c0e0fd13
+  zh: 4585f26ff416cb41
+/storage/the-backend-contract:
+  en: 5e4901e24008e0ad
+  zh: d3ff393fa39dc4ff
+/storage/declaring-a-domain:
+  en: 6ca223a973ab3272
+  zh: d14dd86e3c9b584c
+/storage/domain-versioning:
+  en: e40642b892d46d6a
+  zh: 75f17fddd434a7af
+/storage/the-open-domain:
+  en: c0787f6a496b4c46
+  zh: f219b16ec96d6cb6
+/storage/the-domain-facility-ctx-storagedomain:
+  en: deed74fcd4506ef4
+  zh: 8e3e6e5d2dc2e989
+/storage/the-change-event-domain-changed:
+  en: 58bbbb707bc07b7b
+  zh: c89e6ee959b11030

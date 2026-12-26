@@ -1,0 +1,8 @@
+- insert:
+    - id: translator
+      name: '@musenli/arbor-experimental-translator'
+    - id: cot-translation
+      name: '@musenli/arbor-experimental-client-ui-cot-translation'
+      config:
+        provider: bing
+        targetLanguage: auto

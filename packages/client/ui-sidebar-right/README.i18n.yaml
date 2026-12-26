@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-sidebar-right/README.md
+/:
+  en: 272703ac47c93a76
+  zh: 47bf21d18bb4feb0
+/musenli-arbor-client-ui-sidebar-right:
+  en: 20fd828392b3660a
+  zh: 0751dcac35849879
+/musenli-arbor-client-ui-sidebar-right/summary:
+  en: 8aafe5400014fdac
+  zh: b2d7d0e8dc4f1291
+/musenli-arbor-client-ui-sidebar-right/table-of-contents:
+  en: ff17f27d8c5557d1
+  zh: 6efe4b3d4902a441
+/musenli-arbor-client-ui-sidebar-right/what-lives-here-and-what-does-not:
+  en: 229bad7e9a35f3f3
+  zh: 6a86c280b460b56a
+/musenli-arbor-client-ui-sidebar-right/presentations:
+  en: aceee0fc3fc45fef
+  zh: 087d21be28993ac2
+/musenli-arbor-client-ui-sidebar-right/the-expand-button:
+  en: f5b96d9bc783d1ac
+  zh: 849a62321b0332ae
+/musenli-arbor-client-ui-sidebar-right/state:
+  en: 90d6806a26a82fbe
+  zh: 510631c9c13cfb74
+/musenli-arbor-client-ui-sidebar-right/extension-seats:
+  en: 514225d9638589d2
+  zh: fede928ddfa80212
+/musenli-arbor-client-ui-sidebar-right/ctx-sidebarright:
+  en: c8e328c1982091e2
+  zh: accd3232619457ab
+/musenli-arbor-client-ui-sidebar-right/the-tab-domain:
+  en: 1f1fb220f7cbc38b
+  zh: ee1ccd50d95bcb25
+/musenli-arbor-client-ui-sidebar-right/the-guide:
+  en: 2cc38fa6666dbc17
+  zh: 1063018c8fe95012
+/musenli-arbor-client-ui-sidebar-right/copy:
+  en: 738945c2d9853058
+  zh: 6b57e1ab7085a848
+/musenli-arbor-client-ui-sidebar-right/model-experience:
+  en: 3120df665299c634
+  zh: 242f3d68e8267e55
+/musenli-arbor-client-ui-sidebar-right/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: f57cc48a1b5cbfa9
+/musenli-arbor-client-ui-sidebar-right/known-limitations-and-deferred-work:
+  en: 76a763b4dd71babd
+  zh: fdc966dd427a82fb
+/musenli-arbor-client-ui-sidebar-right/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

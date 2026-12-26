@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.2-alpha.2/css-anchored-menus/guide.md
+/:
+  en: bdb7c51789ea8d61
+  zh: 5bd9ab5abbf48670
+/css-anchored-menus:
+  en: 73a08d17fa8836d9
+  zh: bfe75466c5d13d98
+/css-anchored-menus/change:
+  en: bfa4ae79c0de4296
+  zh: 7f2fcd0b1486996c
+/css-anchored-menus/migration:
+  en: d64d0058ccd1f036
+  zh: 0ae9aabfdb422b64

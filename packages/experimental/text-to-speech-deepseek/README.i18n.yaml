@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/text-to-speech-deepseek/README.md
+/:
+  en: 82f5902564b86aee
+  zh: 49c0385cd3a2bdcc
+/musenli-arbor-text-to-speech-deepseek:
+  en: 3596f45c096b6d7a
+  zh: b8a640d390afd548
+/musenli-arbor-text-to-speech-deepseek/summary:
+  en: 99f7a3c09bfcecbc
+  zh: 5be1186c25a592e7
+/musenli-arbor-text-to-speech-deepseek/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 364c80ee00a374ff
+/musenli-arbor-text-to-speech-deepseek/use-this-package:
+  en: cdd6dd652014208a
+  zh: 3533f7e4b2b97763
+/musenli-arbor-text-to-speech-deepseek/understand-the-implementation:
+  en: 144657d0dc7ecf0f
+  zh: 6e2b1792087658ac
+/musenli-arbor-text-to-speech-deepseek/further-exploration:
+  en: 1949596a10fba3b4
+  zh: d0ad3e7b06ae36e6
+/musenli-arbor-text-to-speech-deepseek/model-experience:
+  en: 885bbc89a0176fc7
+  zh: 144376a706bffdfc
+/musenli-arbor-text-to-speech-deepseek/model-experience/kv-cache-effect:
+  en: 66be37e1b3abcae7
+  zh: a4b8524ebbb39ca9
+/musenli-arbor-text-to-speech-deepseek/known-limitations-and-deferred-work:
+  en: da115f1ba6f41605
+  zh: 1276986e76cf6d83
+/musenli-arbor-text-to-speech-deepseek/known-limitations-and-deferred-work/dev-note:
+  en: 94e3dd936ed9e360
+  zh: c769701daa3d5693

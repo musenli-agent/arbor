@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write apps/cli/reference/README.md
+/arbor-cli-behavior-reference:
+  en: 4e8ebad665e025f3
+  zh: 0fd09982f8262734
+/arbor-cli-behavior-reference/profile-boot:
+  en: 80d0d8590a343e1e
+  zh: bb452f28767f3277
+/arbor-cli-behavior-reference/profile-boot/app-arguments:
+  en: 497a5e68df14cd5e
+  zh: 3650ee0343898d45
+/arbor-cli-behavior-reference/profile-boot/config-schema-dump:
+  en: dcdad4aa54865f89
+  zh: 04c833916c102639
+/arbor-cli-behavior-reference/startup-diagnostics:
+  en: 1775b50991421d2e
+  zh: fa38f6941ea5270a
+/arbor-cli-behavior-reference/plugin-management:
+  en: 3ad56c2c8c50ef17
+  zh: 9a9907738dc54dba
+/arbor-cli-behavior-reference/web-profile:
+  en: b3eb44ab8fc07e93
+  zh: e7414ad3a1c02d06
+/arbor-cli-behavior-reference/shared-deployment-behavior:
+  en: cf104e1247340f36
+  zh: 06dacfeddb79d7af
+/arbor-cli-behavior-reference/source-execution:
+  en: 0002e4d6226e5651
+  zh: 1d303cb9333e20a1

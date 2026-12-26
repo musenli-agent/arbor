@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/ptc-runtime/ptc-runtime-node/README.md
+/:
+  en: 66cfe944c731a54f
+  zh: 30b9e7f852723301
+/musenli-arbor-ptc-runtime-node:
+  en: 1bc66a8fac220510
+  zh: 8153007f4aba4576
+/musenli-arbor-ptc-runtime-node/summary:
+  en: e3350a3c7cde1663
+  zh: 2850eec5715e6f80
+/musenli-arbor-ptc-runtime-node/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 725b47765ee8f30b
+/musenli-arbor-ptc-runtime-node/use-this-package:
+  en: 0c3d00837c1e5fa8
+  zh: 463f3922d596fb59
+/musenli-arbor-ptc-runtime-node/use-this-package/configuration:
+  en: 731d7ae8ee0be42d
+  zh: 60151e35e7f22277
+/musenli-arbor-ptc-runtime-node/use-this-package/execution-and-results:
+  en: e4c2a44c600693e9
+  zh: d4690975a3f95b14
+/musenli-arbor-ptc-runtime-node/use-this-package/in-memory-modes:
+  en: 24506ac9ae784e93
+  zh: 9452a8a4e7da37ee
+/musenli-arbor-ptc-runtime-node/use-this-package/deadlines-and-cancellation:
+  en: cd4426411b179c7f
+  zh: 933658e8a7d115b9
+/musenli-arbor-ptc-runtime-node/use-this-package/failures:
+  en: e1bd21b71247a198
+  zh: f479995b244c6715
+/musenli-arbor-ptc-runtime-node/understand-the-implementation:
+  en: 179d5b6d03964253
+  zh: b674b3531a5f9c3a
+/musenli-arbor-ptc-runtime-node/understand-the-implementation/launch-and-control:
+  en: 5c93014a885ed89e
+  zh: 21daedcd9de8cd7f
+/musenli-arbor-ptc-runtime-node/understand-the-implementation/source-and-built-bootstraps:
+  en: 8af7aa902c8c50a4
+  zh: ef65760a936b9d2f
+/musenli-arbor-ptc-runtime-node/understand-the-implementation/runner-import-handling:
+  en: ccde763016c0e039
+  zh: fd881e88391a9d90
+/musenli-arbor-ptc-runtime-node/understand-the-implementation/source-map:
+  en: 287412993ada4d41
+  zh: bb5ee33f715f32e5
+/musenli-arbor-ptc-runtime-node/further-exploration:
+  en: e7fbdeb5f615b06a
+  zh: b62ee7a9663ec501
+/musenli-arbor-ptc-runtime-node/model-experience:
+  en: 5b85cd5a2e47ce89
+  zh: ee366a849e80175e
+/musenli-arbor-ptc-runtime-node/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: d91e7b78c0619c7e
+/musenli-arbor-ptc-runtime-node/known-limitations-and-deferred-work:
+  en: d3063dffa37bdccf
+  zh: 65b98313a82f2db8
+/musenli-arbor-ptc-runtime-node/known-limitations-and-deferred-work/dev-note:
+  en: c79dc46f0365fa7f
+  zh: 82c5818aee6d783d

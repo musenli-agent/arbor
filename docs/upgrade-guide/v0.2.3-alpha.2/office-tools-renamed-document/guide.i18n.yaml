@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.2/office-tools-renamed-document/guide.md
+/:
+  en: c659591e64cbe7f7
+  zh: 8f002139b7e81a7e
+/arbor-tool-office-becomes-arbor-tool-document-with-document-tools:
+  en: b9c68d13b14612b7
+  zh: ab2bcc2faaabbd81
+/arbor-tool-office-becomes-arbor-tool-document-with-document-tools/change:
+  en: 8bfbe73fdbfc130b
+  zh: 7e10afde4cb40d6e
+/arbor-tool-office-becomes-arbor-tool-document-with-document-tools/migration:
+  en: e956ba794c8e8bf2
+  zh: b61ae41b2415e251

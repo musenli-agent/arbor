@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for core.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/core.md
+/core:
+  en: 8f2ac665ceeb5018
+  zh: 1226e1ce6cb224c8
+/core/the-spine-package-by-package:
+  en: 6471f42077b82440
+  zh: 236e3366eac08d9c
+/core/creation-and-ownership:
+  en: 7075a8986cdc402f
+  zh: 11ecd3c595189609
+/core/the-agent-handle:
+  en: d4761b3362217bb0
+  zh: 7035ed4279c36413
+/core/initiating-agent:
+  en: 6342be4ef8b9744a
+  zh: 39092e800a96d604
+/core/interception-decisions:
+  en: 90a8970f80d0d298
+  zh: e43beb126cc4b997
+/core/sessions:
+  en: 3096282129167e0f
+  zh: cb9e0568ff5daa3f
+/core/tooldefinition:
+  en: 5f83ef9957663f4c
+  zh: d3c20b220e6bbfea
+/core/repo-wide-type-patterns:
+  en: 057db6d8bf356c0f
+  zh: 1441b39e5142b0bf
+/core/repo-wide-type-patterns/the-map-derived-union-pattern:
+  en: 1d3db05fd8cde9b8
+  zh: 06b957d93215cecd
+/core/repo-wide-type-patterns/branded-ids:
+  en: 258e54b90416d3bd
+  zh: 4bf6043d3ec82147
+/core/turnboundaryprojection:
+  en: 3892ad06e90b25c1
+  zh: ee6f592230ad89df

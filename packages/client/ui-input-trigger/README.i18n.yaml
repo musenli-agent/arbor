@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-input-trigger/README.md
+/:
+  en: 99c36d8cf52f1a8a
+  zh: 3cc3f1e8c2f42c23
+/musenli-arbor-client-ui-input-trigger:
+  en: 5c9ff414b67558fa
+  zh: d0d66e31ea814a0f
+/musenli-arbor-client-ui-input-trigger/summary:
+  en: 2a968a6e0bc65ac4
+  zh: 883f1be84003a5c5
+/musenli-arbor-client-ui-input-trigger/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-input-trigger/use-this-package:
+  en: c32eed8d234a108d
+  zh: e0d192dca9c6a1f6
+/musenli-arbor-client-ui-input-trigger/use-this-package/keyboard-and-mouse:
+  en: 55084f14e3490ce3
+  zh: e81561dc04794a84
+/musenli-arbor-client-ui-input-trigger/understand-the-implementation:
+  en: 0006b23f36bb6ff6
+  zh: fd7e6c55d7c0b17e
+/musenli-arbor-client-ui-input-trigger/further-exploration:
+  en: 5fdfd3c2e74cc92f
+  zh: 8ae5bc7ffc6f8680
+/musenli-arbor-client-ui-input-trigger/model-experience:
+  en: 5d1596f50088f468
+  zh: 3c72b4f6b1ba27ee
+/musenli-arbor-client-ui-input-trigger/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/musenli-arbor-client-ui-input-trigger/known-limitations-and-deferred-work:
+  en: 560e5df72c0fb698
+  zh: ed6fa149bc90258a
+/musenli-arbor-client-ui-input-trigger/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-secret-mask/README.md
+/:
+  en: 1dc6c25906eed342
+  zh: 6d2502e37189d576
+/musenli-arbor-client-ui-secret-mask:
+  en: ae241c9389575816
+  zh: 6aef8a87294ec156
+/musenli-arbor-client-ui-secret-mask/summary:
+  en: 316da38769b04a6d
+  zh: ae077d4e04fc3461
+/musenli-arbor-client-ui-secret-mask/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-secret-mask/use-this-package:
+  en: 07dc0b621088a3dc
+  zh: df381b3d1eb2311f
+/musenli-arbor-client-ui-secret-mask/use-this-package/what-is-masked:
+  en: 445a9c788955600d
+  zh: b36ebee0735f5c48
+/musenli-arbor-client-ui-secret-mask/understand-the-implementation:
+  en: d8a50d4517665382
+  zh: 2f22b21c444ac1f3
+/musenli-arbor-client-ui-secret-mask/further-exploration:
+  en: 99427277ab3c49f0
+  zh: 0319fc63ee9aed60
+/musenli-arbor-client-ui-secret-mask/model-experience:
+  en: 9a362b8fa90e0d5a
+  zh: 65c22dcf8f352782
+/musenli-arbor-client-ui-secret-mask/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: c2241315dc0c89c9
+/musenli-arbor-client-ui-secret-mask/known-limitations-and-deferred-work:
+  en: 14c6e5817a106972
+  zh: 13082b68474b5a6f
+/musenli-arbor-client-ui-secret-mask/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: e88aeb617ffb74ea

@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for web-client.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/web-client.md
+/web-client-architecture:
+  en: db8e18e6e2fdf891
+  zh: de329eef570b037f
+/web-client-architecture/layers-and-ownership:
+  en: c0454bca818f86ee
+  zh: 427582150fd3b976
+/web-client-architecture/browser-boot:
+  en: bd2bd7d194df430a
+  zh: eca2cc8f506b258d
+/web-client-architecture/remote-communication:
+  en: 1d21e4dd6d951477
+  zh: be3d3e6d3d7d56de
+/web-client-architecture/client-models:
+  en: 13be17c2a2790ae9
+  zh: f5af715d0ae222be
+/web-client-architecture/client-models/sessions:
+  en: ceaf5db94d6f0364
+  zh: 504fd09e31251f39
+/web-client-architecture/client-models/workspaces:
+  en: 94fb86c417a8c0f9
+  zh: bedf3b296a4b83de
+/web-client-architecture/conversation-and-presentation:
+  en: 890d349d2f4731da
+  zh: 772b62dc4323144d
+/web-client-architecture/data-paths:
+  en: 2873241774439c1f
+  zh: 57abfca7b91f59a3
+/web-client-architecture/reconnection:
+  en: c2666c90d95b5d39
+  zh: b66dbda6c4de0b93
+/web-client-architecture/reading-reminders:
+  en: be385e3d385fbfca
+  zh: 5f9daaf345e04997
+/web-client-architecture/reading-reminders/sessionreadstate:
+  en: 62e6bfae05af614a
+  zh: cbd33ee7b57ac723
+/web-client-architecture/reading-reminders/sessionreadaction:
+  en: 7ed7e42b233ee2c0
+  zh: fd4e5b67f3358059
+/web-client-architecture/reading-reminders/sessionreadframe:
+  en: 993e0b409439b15c
+  zh: f7785bea2e8f5b00
+/web-client-architecture/package-boundaries:
+  en: a82cd389f59f188b
+  zh: ff1668bfcdbf8f98

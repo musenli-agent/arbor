@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/skill-badge/README.md
+/:
+  en: b0a718656b06a2c5
+  zh: 0998cf7aeb9e31ab
+/musenli-arbor-skill-badge:
+  en: 3027f76375a32890
+  zh: 361047832df504eb
+/musenli-arbor-skill-badge/summary:
+  en: 4531528694455dc3
+  zh: cbc45748fa4069f0
+/musenli-arbor-skill-badge/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-skill-badge/use-this-package:
+  en: e83ab34f4c37ec41
+  zh: af6a45a0b4a5224b
+/musenli-arbor-skill-badge/use-this-package/when-to-choose-it:
+  en: cecdf379facd2cfb
+  zh: 2053a1b271c0fac3
+/musenli-arbor-skill-badge/use-this-package/enable-the-plugin:
+  en: 63f8bf2075b82a6e
+  zh: 5561a777c4ff0f6d
+/musenli-arbor-skill-badge/use-this-package/what-the-badge-skill-provides:
+  en: 091fea44dda6aa24
+  zh: 70c97c71454746f7
+/musenli-arbor-skill-badge/use-this-package/observable-success-and-failures:
+  en: e44f019c3e8df54f
+  zh: baf23e9ae317ca01
+/musenli-arbor-skill-badge/understand-the-implementation:
+  en: 63465b0133f30e85
+  zh: 84bebb7c1fe0ceba
+/musenli-arbor-skill-badge/understand-the-implementation/design-concept:
+  en: 96b2a45901b01651
+  zh: adbf187587547157
+/musenli-arbor-skill-badge/understand-the-implementation/source-map:
+  en: e9be92ce1199ea1b
+  zh: 2ae915b544deac2f
+/musenli-arbor-skill-badge/further-exploration:
+  en: 7e94cee3b184b5e2
+  zh: 103c0e513dedf06b
+/musenli-arbor-skill-badge/model-experience:
+  en: ba2a61c06c4d5e3b
+  zh: 36177c476de64c06
+/musenli-arbor-skill-badge/model-experience/kv-cache-effect:
+  en: 5b5bcb4fc0513bef
+  zh: 67a1d939c6a18c2e
+/musenli-arbor-skill-badge/known-limitations-and-deferred-work:
+  en: 769e3ccd1ec4fdc9
+  zh: d30205a5d7fa0f19
+/musenli-arbor-skill-badge/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for translation.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/translation.md
+/text-translation:
+  en: 06f98211e5371c07
+  zh: 37cba72fa71918bf
+/text-translation/requests-and-results:
+  en: 771d20047967e351
+  zh: 376ac5f232062bdc
+/text-translation/failures-and-data-handling:
+  en: 1723e5ee14ce6883
+  zh: 1d18eaed9939c52c
+/text-translation/persistent-translations:
+  en: 122cde2387152971
+  zh: 2b28c6070d83bd8f
+/text-translation/reasoning-display:
+  en: c85e0fee1148c40f
+  zh: 8825ec77f4319014

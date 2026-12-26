@@ -1,0 +1,60 @@
+{
+  "name": "@musenli/arbor-experimental-forge-bundle",
+  "description": "Experimental change request panel and worktree option for Sessions in Git repositories",
+  "version": "0.4.0-alpha.1",
+  "icon": "./icon.svg",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/experimental/forge-bundle"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@musenli/arbor-client-ui-worktree": "workspace:*",
+    "@musenli/arbor-experimental-client-ui-forge": "workspace:*",
+    "@musenli/arbor-experimental-forge": "workspace:*",
+    "@musenli/arbor-experimental-forge-github": "workspace:*",
+    "@musenli/arbor-experimental-forge-session": "workspace:*",
+    "@musenli/arbor-experimental-tool-worktree": "workspace:*",
+    "@musenli/arbor-experimental-worktree": "workspace:*",
+    "@musenli/arbor-forge-gitlab": "workspace:*"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "arbor": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

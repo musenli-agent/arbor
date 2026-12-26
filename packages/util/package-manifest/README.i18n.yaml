@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/util/package-manifest/README.md
+/:
+  en: 289fb9a8ea7dbc73
+  zh: 9a08e8fa289321f2
+/musenli-arbor-package-manifest:
+  en: 2405830fc8c5dfc6
+  zh: 9ff726465a7a9980
+/musenli-arbor-package-manifest/summary:
+  en: 57725184ff330523
+  zh: 795c8fbe7ada86d3
+/musenli-arbor-package-manifest/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 1db86285abf6c499
+/musenli-arbor-package-manifest/use-this-package:
+  en: 23e69e1ab70b24ee
+  zh: 16e467520563a795
+/musenli-arbor-package-manifest/understand-the-implementation:
+  en: 41ec449dee927f04
+  zh: ec1b583bd9025d84
+/musenli-arbor-package-manifest/further-exploration:
+  en: 6cdf949acf3894c2
+  zh: 8f13d8e966e69e38
+/musenli-arbor-package-manifest/model-experience:
+  en: 0b5aaa4787068a57
+  zh: bdb5dabe0b33ff9d
+/musenli-arbor-package-manifest/model-experience/kv-cache-effect:
+  en: 2ed74a2a33958543
+  zh: 7d63c3a3801bef13
+/musenli-arbor-package-manifest/known-limitations-and-deferred-work:
+  en: 0f21313254f34d9d
+  zh: b7b470c5f0ba9419
+/musenli-arbor-package-manifest/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

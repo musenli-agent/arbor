@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for 2026-09-09-profile-resolution-generations.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-09-09-profile-resolution-generations.md
+/agent-note-add-immutable-profile-resolution-generations:
+  en: e3992a648c553691
+  zh: a47492d53499c69a
+/agent-note-add-immutable-profile-resolution-generations/problem:
+  en: 907a40c722a6faff
+  zh: a471d7034d8c231f
+/agent-note-add-immutable-profile-resolution-generations/decision:
+  en: a3022a87337058c5
+  zh: 1d53a08a25ed6eb3
+/agent-note-add-immutable-profile-resolution-generations/decision/one-selection-algorithm:
+  en: 982d6926f9c4ef34
+  zh: 9cfe9c9584f85eab
+/agent-note-add-immutable-profile-resolution-generations/decision/ordinary-and-linked-package-examples:
+  en: f77ef79e2499a0dc
+  zh: 4bc28292763a1075
+/agent-note-add-immutable-profile-resolution-generations/decision/source-and-built-module-identity:
+  en: fe735f01f647f76e
+  zh: 90af62868849461a
+/agent-note-add-immutable-profile-resolution-generations/decision/immutable-generations:
+  en: 518945619a2bb5db
+  zh: d462d221ac170ffd
+/agent-note-add-immutable-profile-resolution-generations/decision/shared-esm-and-commonjs-rule:
+  en: 0c368a7816ab4eac
+  zh: d95d9ef9400a46a8
+/agent-note-add-immutable-profile-resolution-generations/decision/active-plugin-list-and-package-metadata:
+  en: 5998358a85d9c249
+  zh: d37e5006adf66892
+/agent-note-add-immutable-profile-resolution-generations/decision/workers-and-generation-updates:
+  en: 99308bd758859e02
+  zh: 35f1e7719fe80d2e
+/agent-note-add-immutable-profile-resolution-generations/decision/additive-package-changes:
+  en: b0e9ce6335be74b3
+  zh: 1aa0c40b0528d88f
+/agent-note-add-immutable-profile-resolution-generations/decision/filesystem-and-runtime-carriers:
+  en: 87cc6deedbbcbd28
+  zh: c9cf7e65044d8dd5
+/agent-note-add-immutable-profile-resolution-generations/decision/performance-and-verification:
+  en: bf7bd2f8371f54f3
+  zh: 426c3b33af8874b8
+/agent-note-add-immutable-profile-resolution-generations/alternatives-considered:
+  en: 2426173c58a17a48
+  zh: 0423b3700273accd
+/agent-note-add-immutable-profile-resolution-generations/verification:
+  en: c7ab5bb698142eb2
+  zh: e66a34aa1434c182
+/agent-note-add-immutable-profile-resolution-generations/consequences:
+  en: 457a7d1e82b45fe0
+  zh: 800036e083a7674c

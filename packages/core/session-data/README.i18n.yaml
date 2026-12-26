@@ -1,0 +1,52 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/core/session-data/README.md
+/:
+  en: e47adf0ff0af322f
+  zh: 24cc5d77ea06a6c2
+/musenli-arbor-session-data:
+  en: 28e10af62d876fca
+  zh: e628e8e32a23aba9
+/musenli-arbor-session-data/summary:
+  en: c8b56c137e3872d2
+  zh: 5ead8fe805d64dfd
+/musenli-arbor-session-data/table-of-contents:
+  en: 80b31a934611cb4a
+  zh: 05f3f7f9cb2fd881
+/musenli-arbor-session-data/use-this-package:
+  en: bbff250eba0f1b89
+  zh: 0a618f05cc88ee2b
+/musenli-arbor-session-data/use-this-package/when-to-use-it:
+  en: b64ea536549a34f5
+  zh: 77951543fd94b279
+/musenli-arbor-session-data/use-this-package/entry-point:
+  en: 2cc0a9d28aaeb372
+  zh: df7ecbd5f27b1b19
+/musenli-arbor-session-data/use-this-package/read-only-and-writable-data:
+  en: acbaae57412773c6
+  zh: 258a58b4c3af49cc
+/musenli-arbor-session-data/use-this-package/register-and-read-state:
+  en: ab5315fc6e62d580
+  zh: 0e2b72813e0b0513
+/musenli-arbor-session-data/use-this-package/fork-child-data:
+  en: fc49cf81055e88ad
+  zh: d1ee3221927ef243
+/musenli-arbor-session-data/use-this-package/errors:
+  en: 4f5409f26e4b504b
+  zh: ddc2dafdea881631
+/musenli-arbor-session-data/use-this-package/module-augmentation:
+  en: 5462d5794e07c636
+  zh: 0db65ef8a53aecfb
+/musenli-arbor-session-data/understand-the-implementation:
+  en: 9dda3eac41343e8b
+  zh: 6ed193828ff88a43
+/musenli-arbor-session-data/further-exploration:
+  en: 051d0aa6959f3851
+  zh: 0c5a80c6af9009fe
+/musenli-arbor-session-data/known-limitations-and-deferred-work:
+  en: 4bf8bd0a890982e9
+  zh: 8f37d1fda199cad7
+/musenli-arbor-session-data/dev-note:
+  en: 5de1d6304e00c58f
+  zh: 3fee785f424f1018

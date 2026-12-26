@@ -1,0 +1,10 @@
+# Bilingual-pair consistency record for shared-texture.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/subsystems/shared-texture.md
+/shared-textures:
+  en: 508884088b6453e5
+  zh: 5f9e47c34796bd66
+/shared-textures/host-and-client-entry-points:
+  en: 0584fb2ebb92596b
+  zh: a1c8bc62d20d34ac

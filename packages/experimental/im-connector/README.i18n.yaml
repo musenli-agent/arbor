@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/im-connector/README.md
+/:
+  en: 7d93a3d92ee06b47
+  zh: 7a50b8fab1133713
+/musenli-arbor-im-connector:
+  en: 564b21066d14613c
+  zh: d870a8df74e90067
+/musenli-arbor-im-connector/summary:
+  en: a85d907d969dbbec
+  zh: 47104f289fc56bb3
+/musenli-arbor-im-connector/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 4ebceb2533647b32
+/musenli-arbor-im-connector/use-this-package:
+  en: c63b8a163d29ae78
+  zh: b855e3ce4adfc6ea
+/musenli-arbor-im-connector/use-this-package/register-a-platform:
+  en: 3b85b692d9cd1994
+  zh: 7509f19acb4c079a
+/musenli-arbor-im-connector/use-this-package/manage-bots:
+  en: 9b6aeae54fce3309
+  zh: 12791da13e4953b0
+/musenli-arbor-im-connector/use-this-package/relationship-to-connector-plugins:
+  en: 174a6429391c9e09
+  zh: 22b44274c2cb5f78
+/musenli-arbor-im-connector/understand-the-implementation:
+  en: a2ee7a2ba2afd36d
+  zh: 198ffa739743a87c
+/musenli-arbor-im-connector/understand-the-implementation/source-map:
+  en: 2a08e1bf46a56cd2
+  zh: c83928aeff15bea9
+/musenli-arbor-im-connector/further-exploration:
+  en: fdd8d40af47fe0ed
+  zh: fb3023d8ed8c4467
+/musenli-arbor-im-connector/model-experience:
+  en: b47a8f91aa969bc8
+  zh: 4592e477091d5d4e
+/musenli-arbor-im-connector/model-experience/kv-cache-effect:
+  en: 976fbc5fd3b67e6b
+  zh: 33f501032c3ba505
+/musenli-arbor-im-connector/known-limitations-and-deferred-work:
+  en: 26bf9f7c958ccdec
+  zh: cecf7777dd961914
+/musenli-arbor-im-connector/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 4f9f026b33f03db6

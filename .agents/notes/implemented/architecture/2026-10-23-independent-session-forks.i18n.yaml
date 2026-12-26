@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-10-23-independent-session-forks.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-10-23-independent-session-forks.md
+/agent-note-ordinary-forks-have-no-durable-creator-relationship:
+  en: ddd98f8641751f4e
+  zh: 54229811acc9ca20
+/agent-note-ordinary-forks-have-no-durable-creator-relationship/problem:
+  en: d2edaafdd83e5974
+  zh: 57ce9ad368c404c2
+/agent-note-ordinary-forks-have-no-durable-creator-relationship/decision:
+  en: 60014b2b33bbc7eb
+  zh: 22874c4680d0efe2
+/agent-note-ordinary-forks-have-no-durable-creator-relationship/compatibility:
+  en: d335f11f1762f26e
+  zh: 01ed128c437f4a95
+/agent-note-ordinary-forks-have-no-durable-creator-relationship/alternatives-considered:
+  en: 748aa21283186e02
+  zh: 51d3b0207b250784
+/agent-note-ordinary-forks-have-no-durable-creator-relationship/consequences:
+  en: 4cef7e9ac57876c4
+  zh: 3ac73f44221a8c1d

@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.3-alpha.3/directory-picker-composition/guide.md
+/:
+  en: afe5958fc95380ee
+  zh: 75356593d24c7ccb
+/directory-picker-surfaces-are-always-registered-factories:
+  en: 53bab2bc1edb9d9c
+  zh: 4feeac130965dbea
+/directory-picker-surfaces-are-always-registered-factories/change:
+  en: edbcaa206775488d
+  zh: d7dc860142683edc
+/directory-picker-surfaces-are-always-registered-factories/migration:
+  en: a14ca62413aff011
+  zh: ec05dbae4f79be30

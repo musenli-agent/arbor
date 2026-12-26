@@ -1,0 +1,64 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/shell/pwsh-local/README.md
+/:
+  en: 07482fe1f03de5e9
+  zh: 8ec16b9f9ac73b38
+/musenli-arbor-pwsh-local:
+  en: 4ede380e9d0edfba
+  zh: b59af5f6267ec878
+/musenli-arbor-pwsh-local/summary:
+  en: 178fc039dedbbf4b
+  zh: 9b202e39c61a4ca0
+/musenli-arbor-pwsh-local/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-pwsh-local/use-this-package:
+  en: f53013bc78e9367f
+  zh: cc15b499f6a95080
+/musenli-arbor-pwsh-local/use-this-package/when-to-choose-it:
+  en: 8e0e8721297ae6ba
+  zh: 54c45f529cac4768
+/musenli-arbor-pwsh-local/use-this-package/minimal-configuration:
+  en: fa3341f7eea3ede9
+  zh: 2dae749c70ed026a
+/musenli-arbor-pwsh-local/use-this-package/running-commands:
+  en: d0efd217ca8ce07d
+  zh: 76eda93aa7300f87
+/musenli-arbor-pwsh-local/use-this-package/background-processes:
+  en: 3c580842cc8452af
+  zh: 5a156670a7cacc2a
+/musenli-arbor-pwsh-local/use-this-package/adjusting-budgets-at-runtime:
+  en: 1098db4c932a48f8
+  zh: 33f78ab65dbfeb1d
+/musenli-arbor-pwsh-local/understand-the-implementation:
+  en: 05e2abe4a25886fd
+  zh: 3f7f1326dc3c1d3f
+/musenli-arbor-pwsh-local/understand-the-implementation/design-concept:
+  en: d065be99a0cea908
+  zh: 50eee843e3b6860c
+/musenli-arbor-pwsh-local/understand-the-implementation/source-map:
+  en: aa160f9ec57ff627
+  zh: 048d3292dddf1d8b
+/musenli-arbor-pwsh-local/understand-the-implementation/main-flow:
+  en: 01e0fba97152a626
+  zh: 93a031345e6de0bb
+/musenli-arbor-pwsh-local/understand-the-implementation/invariants-and-ownership:
+  en: b00d42b6480e7447
+  zh: c68a3adf85514ff1
+/musenli-arbor-pwsh-local/further-exploration:
+  en: dfd6d3402c492758
+  zh: a74124b02c2060e5
+/musenli-arbor-pwsh-local/model-experience:
+  en: 89b655db1edc71ac
+  zh: fb9d27bccae3ae55
+/musenli-arbor-pwsh-local/model-experience/kv-cache-effect:
+  en: 40294c1c31b74824
+  zh: 788a4799b1d65a8b
+/musenli-arbor-pwsh-local/known-limitations-and-deferred-work:
+  en: dbe004f26cb332f2
+  zh: 83dc82454ee6a92d
+/musenli-arbor-pwsh-local/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

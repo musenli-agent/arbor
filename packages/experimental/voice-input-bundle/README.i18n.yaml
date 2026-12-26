@@ -1,0 +1,37 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/voice-input-bundle/README.md
+/:
+  en: a610a36da32c92ad
+  zh: 19434bfe1701828d
+/musenli-arbor-experimental-voice-input-bundle:
+  en: 6dc1d51d551ffb34
+  zh: 3bab998bd1ef75d2
+/musenli-arbor-experimental-voice-input-bundle/summary:
+  en: 1c29181a3fd5793f
+  zh: 7cf08ce00f2f6f59
+/musenli-arbor-experimental-voice-input-bundle/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 364c80ee00a374ff
+/musenli-arbor-experimental-voice-input-bundle/use-this-package:
+  en: 144e757de1cf1ec4
+  zh: e2f41f1633d0f95c
+/musenli-arbor-experimental-voice-input-bundle/understand-the-implementation:
+  en: 5bfdbed7273d1c6d
+  zh: ae98b1fe3945147e
+/musenli-arbor-experimental-voice-input-bundle/further-exploration:
+  en: 1b8800fae8305798
+  zh: c9cb3c389bd67550
+/musenli-arbor-experimental-voice-input-bundle/model-experience:
+  en: 3c5a85f8b7129ce8
+  zh: d5f491ca88d9a810
+/musenli-arbor-experimental-voice-input-bundle/model-experience/kv-cache-effect:
+  en: b5ec79db2e1d0dbc
+  zh: e5aff567ae5ee6fc
+/musenli-arbor-experimental-voice-input-bundle/known-limitations-and-deferred-work:
+  en: f3420181bf140ba2
+  zh: 06d831f6a865b089
+/musenli-arbor-experimental-voice-input-bundle/known-limitations-and-deferred-work/dev-note:
+  en: 0225ba087c5266f3
+  zh: 4e706f1b2b984e63

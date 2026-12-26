@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-07-24-single-harness-home-resolver.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-07-24-single-harness-home-resolver.md
+/agent-note-one-harness-home-resolver:
+  en: 19ff419ceab69c07
+  zh: c30107e30f9d0b6d
+/agent-note-one-harness-home-resolver/problem:
+  en: 343eeae43eb3224c
+  zh: 6d51a94a67798c17
+/agent-note-one-harness-home-resolver/decision:
+  en: c0406256c82e9b2b
+  zh: 825baa0005980d0a
+/agent-note-one-harness-home-resolver/alternatives-considered:
+  en: cdbe19a130ef2b0c
+  zh: 201effd3d5d69fa8
+/agent-note-one-harness-home-resolver/consequences:
+  en: 5d3f7e67ce18ce0f
+  zh: 57b2e1ead112d6e0

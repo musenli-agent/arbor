@@ -1,0 +1,55 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/host/directory-picker-native/README.md
+/:
+  en: caa1e08492610d5a
+  zh: ea5b4fca758305d4
+/musenli-arbor-host-directory-picker-native:
+  en: 0c1060fe7e96cf8b
+  zh: 5291fedea3cb0959
+/musenli-arbor-host-directory-picker-native/summary:
+  en: 74a0e91603d2751e
+  zh: 76ad369b25637314
+/musenli-arbor-host-directory-picker-native/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-host-directory-picker-native/use-this-package:
+  en: ae1b7eabeea5047d
+  zh: 192d3f3bdb96b5eb
+/musenli-arbor-host-directory-picker-native/use-this-package/when-to-choose-it:
+  en: dc2588bd5ab65db5
+  zh: a08647621943a2d4
+/musenli-arbor-host-directory-picker-native/use-this-package/what-an-operator-experiences:
+  en: 142cc3e7b78c0060
+  zh: 26a4499ca84d34f7
+/musenli-arbor-host-directory-picker-native/use-this-package/observable-failures:
+  en: 21567c250f7598ad
+  zh: 289ae1ce2bacb3cc
+/musenli-arbor-host-directory-picker-native/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: 4ed0861911abaf5d
+/musenli-arbor-host-directory-picker-native/understand-the-implementation/design-concept:
+  en: 7f3f8f288ab1cb98
+  zh: 103bcf4ed4587027
+/musenli-arbor-host-directory-picker-native/understand-the-implementation/platform-mechanics:
+  en: 7c637e3e9d30a1bd
+  zh: 488841dc6e737b43
+/musenli-arbor-host-directory-picker-native/understand-the-implementation/source-map:
+  en: 22ecabd6b74d6ecb
+  zh: af59381cf2957b68
+/musenli-arbor-host-directory-picker-native/further-exploration:
+  en: 4bf5c8286ecba1b5
+  zh: 2ee065b7da75d422
+/musenli-arbor-host-directory-picker-native/model-experience:
+  en: cdbb9c75fbb91bb5
+  zh: 35047dda1956f0ac
+/musenli-arbor-host-directory-picker-native/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/musenli-arbor-host-directory-picker-native/known-limitations-and-deferred-work:
+  en: fc511afb34a48243
+  zh: 86874eb5a723c748
+/musenli-arbor-host-directory-picker-native/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

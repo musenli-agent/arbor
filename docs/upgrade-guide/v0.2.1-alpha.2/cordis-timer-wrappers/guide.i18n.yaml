@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-alpha.2/cordis-timer-wrappers/guide.md
+/:
+  en: a1e092dfacd2aed8
+  zh: 838448e5bf0f9d93
+/timer-wrapper-return-types-and-disposal:
+  en: eed3818618bf31b8
+  zh: 7655db71968f1154
+/timer-wrapper-return-types-and-disposal/change:
+  en: 0993be096e70b158
+  zh: eab6f8e45634189a
+/timer-wrapper-return-types-and-disposal/migration:
+  en: 156c5a938e2c1d54
+  zh: 827f733f0dd8d6e5

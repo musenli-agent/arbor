@@ -1,0 +1,9 @@
+- insert:
+    - id: demo
+      name: '@musenli/arbor-mcp-client'
+      disabled: true
+      config:
+        serverName: demo
+        transport: streamable-http
+        url: !!js process.env.ARBOR_MCP_DEMO_URL
+        failOnStartupError: true

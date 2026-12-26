@@ -1,0 +1,121 @@
+{
+  "name": "@musenli/arbor-client-ui-conversation",
+  "description": "Target-neutral Conversation assembly, shell, composer, queue, and view navigation",
+  "version": "0.4.0-alpha.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/musenli/arbor.git",
+    "directory": "packages/client/ui-conversation"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "arbor": {
+    "client": {
+      "inject": [
+        "@musenli/arbor-api-session-controller",
+        "@musenli/arbor-client-file-upload",
+        "@musenli/arbor-client-locale",
+        "@musenli/arbor-client-ui-layout",
+        "@musenli/arbor-client-ui-renderer",
+        "@musenli/arbor-client-ui-session",
+        "@musenli/arbor-client-ui-session-status",
+        "@musenli/arbor-client-ui-settings",
+        "@musenli/arbor-client-ui-workspace",
+        "@musenli/arbor-client-ui-context-menu",
+        "@musenli/arbor-client-ui-responsive"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "bundle": "tsdown",
+    "watch": "tsdown --watch"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@musenli/arbor-schemastery": "workspace:~"
+  },
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-api-remotes": "workspace:*",
+    "@musenli/arbor-api-session-controller": "workspace:*",
+    "@musenli/arbor-api-workspace-controller": "workspace:*",
+    "@musenli/arbor-attachment": "workspace:*",
+    "@musenli/arbor-client-locale": "workspace:*",
+    "@musenli/arbor-client-file-upload": "workspace:*",
+    "@musenli/arbor-client-store": "workspace:*",
+    "@musenli/arbor-client-test-runtime": "workspace:*",
+    "@musenli/arbor-client-ui-layout": "workspace:*",
+    "@musenli/arbor-client-ui-primitives": "workspace:*",
+    "@musenli/arbor-client-ui-renderer": "workspace:*",
+    "@musenli/arbor-client-ui-session": "workspace:*",
+    "@musenli/arbor-client-ui-session-status": "workspace:*",
+    "@musenli/arbor-client-ui-settings": "workspace:*",
+    "@musenli/arbor-client-ui-workspace": "workspace:*",
+    "@musenli/arbor-client-ui-slots": "workspace:*",
+    "@musenli/arbor-commands": "workspace:*",
+    "@musenli/arbor-goal": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-llm-retry": "workspace:*",
+    "@musenli/arbor-plan-mode": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*",
+    "@musenli/arbor-token-meter": "workspace:*",
+    "@musenli/arbor-tool-todo": "workspace:*",
+    "@musenli/arbor-util-crypto": "workspace:*",
+    "@musenli/arbor-workspace": "workspace:*",
+    "@musenli/arbor-file-reference": "workspace:*",
+    "@musenli/arbor-util-workspace-path": "workspace:*",
+    "react": "^19.3.1",
+    "@lexical/headless": "^0.49.0",
+    "react-dom": "^19.3.1",
+    "lexical": "^0.49.0",
+    "clsx": "^2.0.0",
+    "@lexical/utils": "^0.49.0",
+    "@lexical/text": "^0.49.0",
+    "@lexical/plain-text": "^0.49.0",
+    "@lexical/history": "^0.49.0",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-settings": "workspace:*",
+    "@musenli/arbor-client-shortcuts": "workspace:*",
+    "@musenli/arbor-client-product-analytics": "workspace:*",
+    "@musenli/arbor-message-quotes": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-brand": "workspace:*",
+    "zod": "4.6.6",
+    "@musenli/arbor-client-ui-context-menu": "workspace:*",
+    "@musenli/arbor-client-config": "workspace:*",
+    "@musenli/arbor-client-ui-responsive": "workspace:*",
+    "@musenli/arbor-session-data-persisted": "workspace:*"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ]
+}

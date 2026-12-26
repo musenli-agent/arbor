@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/test-support/session-snapshot/README.md
+/:
+  en: 35f64a68381efbd0
+  zh: dd2c508ba263d788
+/musenli-arbor-session-snapshot:
+  en: 33be1a9ede3c4326
+  zh: 69c2649d2c9510ba
+/musenli-arbor-session-snapshot/summary:
+  en: f8f9bb311e363ee2
+  zh: 40b152ff3d70bb06
+/musenli-arbor-session-snapshot/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-session-snapshot/use-this-package:
+  en: 594ad1f3e6f02054
+  zh: 7ca4f565976704be
+/musenli-arbor-session-snapshot/use-this-package/writing-a-snapshot-suite:
+  en: 6b6df4ad802e0bd2
+  zh: 6034e75be43dd38b
+/musenli-arbor-session-snapshot/use-this-package/record-replay-and-refresh:
+  en: 166bbd2043be91c8
+  zh: 95badc5b949db183
+/musenli-arbor-session-snapshot/use-this-package/pinning-request-headers-and-system-prompts:
+  en: eae154c981e8c83b
+  zh: 9a4581df14a09aab
+/musenli-arbor-session-snapshot/use-this-package/platform-and-composition-variants:
+  en: d9a1dd6ee73707a2
+  zh: 4084bc7d9aa16005
+/musenli-arbor-session-snapshot/use-this-package/what-can-go-wrong:
+  en: e03e946694a03949
+  zh: bfada13ca5680294
+/musenli-arbor-session-snapshot/understand-the-implementation:
+  en: 18ff76b440fe40da
+  zh: 4dbf2eb5f9ee98a2
+/musenli-arbor-session-snapshot/understand-the-implementation/design:
+  en: 8771607f15c4f4e1
+  zh: 7c2cf395f704717c
+/musenli-arbor-session-snapshot/understand-the-implementation/source-map:
+  en: 1510b3b09c3bd553
+  zh: 1931fba0891f7d65
+/musenli-arbor-session-snapshot/understand-the-implementation/data-flow:
+  en: a71c8ab2e78798c5
+  zh: 419cebed1c023fbf
+/musenli-arbor-session-snapshot/further-exploration:
+  en: 6d76118bd8a1d3cf
+  zh: d0476ff1228b3b2b
+/musenli-arbor-session-snapshot/model-experience:
+  en: 9f12d94ab5e31ade
+  zh: 7c75a17565caca1c
+/musenli-arbor-session-snapshot/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: f57cc48a1b5cbfa9
+/musenli-arbor-session-snapshot/known-limitations-and-deferred-work:
+  en: ad22be134bf91214
+  zh: f0072f82041a8655
+/musenli-arbor-session-snapshot/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

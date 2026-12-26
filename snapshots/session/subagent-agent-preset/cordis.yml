@@ -1,0 +1,51 @@
+- insert:
+    - id: subagent-model-selection-settings
+      name: '@musenli/arbor-tool-subagent/model-selection-settings'
+    - id: agent-preset-registry
+      name: '@musenli/arbor-agent-preset-registry'
+      config:
+        default: parent
+    - id: preset-parent
+      name: '@musenli/arbor-agent-preset'
+      config:
+        id: parent
+        name: Parent
+        description: Headless parent tools.
+        plugins:
+          - id: tool-fs
+            name: '@musenli/arbor-tool-fs'
+    - id: preset-reviewer
+      name: '@musenli/arbor-agent-preset'
+      config:
+        id: reviewer
+        name: Reviewer
+        description: File review.
+        plugins:
+          - id: persona
+            name: '@musenli/arbor-persona'
+            config:
+              prefix: You are a file reviewer. Inspect the requested files and report your findings.
+          - id: tool-fs
+            name: '@musenli/arbor-tool-fs'
+          - id: tool-subagent
+            name: '@musenli/arbor-tool-subagent'
+            config:
+              provider: spawn
+              toolName: reviewer_delegate
+              allowedAgentPresets: [reviewer]
+    - id: parent-agent-preset
+      name: '../../../packages/test-support/session-snapshot/tests/fixtures/parent-agent-preset.ts'
+      config:
+        presets: [parent, reviewer, parent, reviewer, parent]
+
+- id: tool-subagent
+  name: '@musenli/arbor-tool-subagent'
+  inject: [agentPresets]
+  config:
+    provider: spawn
+    toolName: subagent
+    maxDepth: 1
+    allowedAgentPresets: [reviewer]
+
+- id: tool-fs
+  disabled: true

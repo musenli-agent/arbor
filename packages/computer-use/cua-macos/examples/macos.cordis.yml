@@ -1,0 +1,9 @@
+- insert:
+    - id: cua-provider-registry
+      name: '../../computer-use/src/index.ts'
+    - id: cua-macos
+      name: '../src/index.ts'
+      config:
+        agentPreset: false
+        # ARBOR_CUA_HELPER must name Arbor Computer Use.app/Contents/MacOS/arbor-cua-native.
+        helperPath: !!js process.env.ARBOR_CUA_HELPER

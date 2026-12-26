@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.2.1-alpha.1/plugin-option-placement/guide.md
+/:
+  en: 0db39ab07d7a3278
+  zh: 85b27640a9e3e75f
+/arbor-plugin-option-placement:
+  en: 5e98cc05cbdea2c2
+  zh: fda22f4e0d445ee1
+/arbor-plugin-option-placement/change:
+  en: c6cbe9386d5b6b97
+  zh: 585e5a327c7cdfe5
+/arbor-plugin-option-placement/migration:
+  en: f224cbcb72d8cee6
+  zh: f5ba4ca2321000e4

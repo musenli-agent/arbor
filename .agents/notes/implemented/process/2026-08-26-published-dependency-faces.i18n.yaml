@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for 2026-08-26-published-dependency-faces.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/process/2026-08-26-published-dependency-faces.md
+/agent-note-published-dependency-faces-and-bounded-peer-relays:
+  en: 8400d945ec880665
+  zh: d48e811f9f7e4121
+/agent-note-published-dependency-faces-and-bounded-peer-relays/problem:
+  en: a8357e7e0735ad71
+  zh: 5217d99a4ef921c7
+/agent-note-published-dependency-faces-and-bounded-peer-relays/decision:
+  en: a15c7c13f167e5ac
+  zh: 63bcc2ef60c2f344
+/agent-note-published-dependency-faces-and-bounded-peer-relays/decision/package-selection:
+  en: aaf4d55281045faa
+  zh: c8b4b58b6746e589
+/agent-note-published-dependency-faces-and-bounded-peer-relays/decision/dependency-sections:
+  en: 73b7af1023a65a48
+  zh: a07ddd96ff82bcaa
+/agent-note-published-dependency-faces-and-bounded-peer-relays/decision/maintainer-workflow:
+  en: 4c0c9fb6748f7908
+  zh: f917710d7f535a85
+/agent-note-published-dependency-faces-and-bounded-peer-relays/decision/performance-verification:
+  en: f303591fdf07706a
+  zh: aa2ef7a59db82c35
+/agent-note-published-dependency-faces-and-bounded-peer-relays/alternatives-considered:
+  en: 2b06e78da3e27793
+  zh: a93ea24a23e75727
+/agent-note-published-dependency-faces-and-bounded-peer-relays/consequences:
+  en: 70e475315e0898e2
+  zh: bcb54a35da49fc99

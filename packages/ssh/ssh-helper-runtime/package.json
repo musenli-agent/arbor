@@ -1,0 +1,67 @@
+{
+  "name": "@musenli/arbor-ssh-helper-runtime",
+  "description": "Private executable carrier for the POSIX SSH helper and managed workers",
+  "version": "0.4.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@musenli/arbor-cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-app-boot": "workspace:*",
+    "@musenli/arbor-fs-ssh": "workspace:*",
+    "@musenli/arbor-subprocess-ssh": "workspace:*",
+    "@musenli/arbor-sandbox-ssh": "workspace:*"
+  },
+  "dependencies": {
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor-cosmokit": "workspace:~",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-fs": "workspace:*",
+    "@musenli/arbor-fs-local": "workspace:*",
+    "@musenli/arbor-fs-sandbox": "workspace:*",
+    "@musenli/arbor-http-proxy": "workspace:*",
+    "@musenli/arbor-lazy-require": "workspace:*",
+    "@musenli/arbor-llm": "workspace:*",
+    "@musenli/arbor-ptc-runtime": "workspace:*",
+    "@musenli/arbor-ptc-runtime-node": "workspace:*",
+    "@musenli/arbor-sandbox": "workspace:*",
+    "@musenli/arbor-sandbox-local": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-sandbox-windows-acl": "workspace:*",
+    "@musenli/arbor-scope": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-projection": "workspace:*",
+    "@musenli/arbor-skill": "workspace:*",
+    "@musenli/arbor-ssh": "workspace:*",
+    "@musenli/arbor-subprocess": "workspace:*",
+    "@musenli/arbor-subprocess-local": "workspace:*",
+    "@musenli/arbor-system-prompt": "workspace:*",
+    "@musenli/arbor-timeout": "workspace:*",
+    "@musenli/arbor-typert-protocol": "workspace:*",
+    "@musenli/arbor-util-crypto": "workspace:*",
+    "@musenli/arbor-util-values": "workspace:*",
+    "@musenli/arbor-win32-process": "workspace:*",
+    "@musenli/arbor-node-addon-system": "workspace:~",
+    "@musenli/arbor-schemastery": "workspace:~"
+  }
+}

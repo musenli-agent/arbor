@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-08-24-browser-token-authentication.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/architecture/2026-08-24-browser-token-authentication.md
+/agent-note-browser-launch-token-authentication:
+  en: 71909dc785d04c46
+  zh: 7a9465352ca81d35
+/agent-note-browser-launch-token-authentication/problem:
+  en: 01293500639c9d79
+  zh: 6d19e4843955c811
+/agent-note-browser-launch-token-authentication/decision:
+  en: b57cd393454935ad
+  zh: e4a6594021b8f799
+/agent-note-browser-launch-token-authentication/verification:
+  en: ada5a941bf6d884b
+  zh: 8f7e4a0c5b63d022
+/agent-note-browser-launch-token-authentication/alternatives-considered:
+  en: e69ad4dadc5e1f20
+  zh: a20846ef880ecf25
+/agent-note-browser-launch-token-authentication/consequences:
+  en: 074aa54c6c635602
+  zh: 129d757c47c2d157

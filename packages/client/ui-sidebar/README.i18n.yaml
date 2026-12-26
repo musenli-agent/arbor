@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-sidebar/README.md
+/:
+  en: 8ebfbf612b9e03bc
+  zh: 54c73559e908659a
+/musenli-arbor-client-ui-sidebar:
+  en: aace14f93131526c
+  zh: 319d20f96e9b9df3
+/musenli-arbor-client-ui-sidebar/summary:
+  en: 42c894cbbdc497bc
+  zh: 79154f305de80b92
+/musenli-arbor-client-ui-sidebar/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-sidebar/use-this-package:
+  en: bbd3b8e6b9d87124
+  zh: 9d387d1925599c13
+/musenli-arbor-client-ui-sidebar/use-this-package/brand-and-new-session:
+  en: 50176a0a6b77a003
+  zh: 3d42d2c466462245
+/musenli-arbor-client-ui-sidebar/use-this-package/global-panel-entries:
+  en: c0434112ae12b04a
+  zh: 20da5afa27de5177
+/musenli-arbor-client-ui-sidebar/use-this-package/collapse-behavior:
+  en: 5148c258c375453d
+  zh: 3f8aa4a35a313786
+/musenli-arbor-client-ui-sidebar/use-this-package/macos-desktop:
+  en: f241f31dac3e4802
+  zh: 365b5b3c1d1b8c63
+/musenli-arbor-client-ui-sidebar/use-this-package/scrollbars:
+  en: dd59917acefeab78
+  zh: 28d70c963795c0a0
+/musenli-arbor-client-ui-sidebar/use-this-package/click-analytics:
+  en: 3e84ffdf6c7c1731
+  zh: 3f7b19cac6d6674f
+/musenli-arbor-client-ui-sidebar/understand-the-implementation:
+  en: b0088d6d0c290064
+  zh: 7fe328f246942fbe
+/musenli-arbor-client-ui-sidebar/understand-the-implementation/slot-discipline:
+  en: 6eefc5c45abe8a8f
+  zh: 20b651e48a0ea903
+/musenli-arbor-client-ui-sidebar/further-exploration:
+  en: c7eecacc21cafa1b
+  zh: ae9ca3ebe357670c
+/musenli-arbor-client-ui-sidebar/model-experience:
+  en: 3120df665299c634
+  zh: 1d9f365d091d0d2a
+/musenli-arbor-client-ui-sidebar/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: de54f3467ef3b9be
+/musenli-arbor-client-ui-sidebar/known-limitations-and-deferred-work:
+  en: f31345fa08c77f91
+  zh: e2639d597353207f
+/musenli-arbor-client-ui-sidebar/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

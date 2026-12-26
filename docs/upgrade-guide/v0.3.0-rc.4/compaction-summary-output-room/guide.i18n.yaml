@@ -1,0 +1,16 @@
+# Bilingual-pair consistency record for guide.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/upgrade-guide/v0.3.0-rc.4/compaction-summary-output-room/guide.md
+/:
+  en: a038590962aaa5d8
+  zh: 81ff31176924e09e
+/musenli-arbor-compaction-basic-checks-a-summary-request-against-the-summary-model-s-context-window:
+  en: efec1a57331ed7bf
+  zh: e7d948a56fda0dfc
+/musenli-arbor-compaction-basic-checks-a-summary-request-against-the-summary-model-s-context-window/change:
+  en: c8b2b476ffdfaff5
+  zh: 49e34c9270f14d0f
+/musenli-arbor-compaction-basic-checks-a-summary-request-against-the-summary-model-s-context-window/migration:
+  en: a20299b0ea8c559a
+  zh: 94a4a46e68a32706

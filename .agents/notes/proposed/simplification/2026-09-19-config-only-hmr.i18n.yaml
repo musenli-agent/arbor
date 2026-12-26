@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for 2026-09-19-config-only-hmr.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/simplification/2026-09-19-config-only-hmr.md
+/agent-note-limit-arbor-hmr-to-live-profile-configuration:
+  en: 947419c0050b174b
+  zh: bc7f33d7e29d3348
+/agent-note-limit-arbor-hmr-to-live-profile-configuration/problem:
+  en: 6e428ef62b2c00ee
+  zh: 3e0351e9b50d104d
+/agent-note-limit-arbor-hmr-to-live-profile-configuration/proposal:
+  en: 2296a40f8c222861
+  zh: e3e1aa74556395cf
+/agent-note-limit-arbor-hmr-to-live-profile-configuration/alternatives-considered:
+  en: 8690a784303220c6
+  zh: a3780367bc3ad6a6
+/agent-note-limit-arbor-hmr-to-live-profile-configuration/acceptance-criteria:
+  en: ea1dbf4681f60fcf
+  zh: fa7b9f7888bfc24f
+/agent-note-limit-arbor-hmr-to-live-profile-configuration/risks:
+  en: de00ca4e66cff7d0
+  zh: fb82e77bd554c1f6

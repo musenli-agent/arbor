@@ -1,0 +1,58 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/computer-use/cua-animations/README.md
+/:
+  en: 6ebc12c6abd55d20
+  zh: 373178478ecb91e7
+/musenli-arbor-cua-animations:
+  en: 00f353bb5aa30155
+  zh: ca4caa5410930cf8
+/musenli-arbor-cua-animations/summary:
+  en: 52b18b43b08953d0
+  zh: 2825ef2443615910
+/musenli-arbor-cua-animations/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 1db86285abf6c499
+/musenli-arbor-cua-animations/use-this-package:
+  en: 91b0754e526ba270
+  zh: 6f0ec8f62961212d
+/musenli-arbor-cua-animations/use-this-package/what-appears:
+  en: 73484bbcfe9b22fa
+  zh: 159bd252f7754863
+/musenli-arbor-cua-animations/use-this-package/configuration:
+  en: 9f421d88953d3624
+  zh: b063862602aa84e2
+/musenli-arbor-cua-animations/use-this-package/failures:
+  en: 5e1ca76049361d3f
+  zh: 5a95a186c8813ed8
+/musenli-arbor-cua-animations/understand-the-implementation:
+  en: 42b15ac6321706aa
+  zh: 7ae097f3abcc5d9c
+/musenli-arbor-cua-animations/understand-the-implementation/design-concept:
+  en: ffac63da670a02fd
+  zh: d3345da9a1ca9be4
+/musenli-arbor-cua-animations/understand-the-implementation/window-tracking-and-expiry:
+  en: f4313d4e2fa488fa
+  zh: 01fed327fc04b69b
+/musenli-arbor-cua-animations/understand-the-implementation/animator-protocol:
+  en: 8c1beca7e20e2d37
+  zh: 28b0451344aab95c
+/musenli-arbor-cua-animations/understand-the-implementation/source-map:
+  en: 19005b446bcfa138
+  zh: 66250850d24a364d
+/musenli-arbor-cua-animations/further-exploration:
+  en: 0cb8b3bf10566636
+  zh: 9aaf58ab5ff2b462
+/musenli-arbor-cua-animations/model-experience:
+  en: 05df9e7ee1d59fd0
+  zh: c6769b1a49e3f1f2
+/musenli-arbor-cua-animations/model-experience/kv-cache-effect:
+  en: 4f0eadf94828e66e
+  zh: 97d3eb3e79199354
+/musenli-arbor-cua-animations/known-limitations-and-deferred-work:
+  en: 85a8926f1fe5ea56
+  zh: 653f2ef04bfedc98
+/musenli-arbor-cua-animations/known-limitations-and-deferred-work/dev-note:
+  en: 33ef06b0a9a7aba5
+  zh: 34ae035f7202197d

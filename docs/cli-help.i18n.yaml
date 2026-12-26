@@ -1,0 +1,40 @@
+# Bilingual-pair consistency record for cli-help.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cli-help.md
+/:
+  en: d11ca88bdc409249
+  zh: d11ca88bdc409249
+/arbor-cli-help:
+  en: ec122c92b136a7f1
+  zh: 0dde723e2a8a26e1
+/arbor-cli-help/contents:
+  en: 41f35640df29a080
+  zh: 5fb53279567a187a
+/arbor-cli-help/arbor:
+  en: 67b6ccc6c3f575cd
+  zh: 94c75f1e4ed48f95
+/arbor-cli-help/arbor-plugin:
+  en: 4019404937edad59
+  zh: 5420ca06b27ab496
+/arbor-cli-help/arbor-acp:
+  en: 772bfba67c78d89e
+  zh: 3f0a639acdfbd50e
+/arbor-cli-help/arbor-cua-mcp:
+  en: 1eaf04c39bdf7f1d
+  zh: f240ba2e9e1f374f
+/arbor-cli-help/arbor-headless:
+  en: 01603129795c0a68
+  zh: d4c52d111505e52f
+/arbor-cli-help/arbor-sdk:
+  en: 725ba3147d22167b
+  zh: 9c12a1aa23e8e745
+/arbor-cli-help/arbor-sdk-minimal:
+  en: 4ee2efd09de15d17
+  zh: e66b130316b470ef
+/arbor-cli-help/arbor-sdk-preset:
+  en: da69323cad299049
+  zh: e055575abe933800
+/arbor-cli-help/arbor-web:
+  en: bad7015eb251acb9
+  zh: a46e2e54b8f88c6d

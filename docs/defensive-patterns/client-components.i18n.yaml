@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for client-components.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/defensive-patterns/client-components.md
+/client-component-rules:
+  en: dd343a5a2ec775cd
+  zh: 4483b87417edf4b1
+/client-component-rules/state-arrives-through-injection:
+  en: 5219b03440f0f7df
+  zh: f8e3e666c69ea6b4
+/client-component-rules/props-carry-data-and-callbacks-not-react-nodes:
+  en: a1832de92841d183
+  zh: 27461b9ac4ce870a
+/client-component-rules/a-slot-registration-is-a-stable-function-component:
+  en: 784d3a4bba02f8a4
+  zh: 0ccfcc1a504b135c
+/client-component-rules/components-never-receive-a-cordis-context:
+  en: 8bb102b178615c03
+  zh: 93cb177a578a1373
+/client-component-rules/context-comes-from-the-current-scope:
+  en: 652ec94d13ee51c9
+  zh: b47c39e96c53cfac
+/client-component-rules/resource-consumers-go-through-useresource:
+  en: 42d044a1d6392624
+  zh: 02f3b1cbd20eb98b
+/client-component-rules/store-usage-is-narrow-and-explicit:
+  en: 58712e6c2b01305a
+  zh: 373896787e4e1f8f
+/client-component-rules/identity-and-initial-state-are-deliberate:
+  en: 2dec01395fee1745
+  zh: dace8183cbe54a46
+/client-component-rules/uselayouteffect-is-not-a-default:
+  en: f53f17846a8a89b2
+  zh: d483601afb9d6124
+/client-component-rules/effects-never-push-render-derived-data-to-a-parent:
+  en: 580441bd6cce9ee9
+  zh: a5f093d8e7dec2ee
+/client-component-rules/build-and-style-follow-their-owners:
+  en: 8894cd2d126d625c
+  zh: 4b393f953ae0c55a
+/client-component-rules/selectors-match-through-a-class-or-attribute-not-not-empty-or-has:
+  en: 941da3106eb32b5b
+  zh: f8ba9e4a6fee6b2b
+/client-component-rules/a-key-states-what-it-identifies:
+  en: 1d6f9bdc2b267fef
+  zh: cf4d579ca877c422
+/client-component-rules/each-shared-layer-keeps-its-own-isolation-level:
+  en: 1a8bd92473124674
+  zh: bac7f9fbed22d767

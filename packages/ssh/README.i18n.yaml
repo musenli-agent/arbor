@@ -1,0 +1,25 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/ssh/README.md
+/:
+  en: cc733bef2f8faa24
+  zh: 5af0a04d349066ce
+/ssh-posix-remote-execution-providers:
+  en: 6403358532288114
+  zh: 9dddabe47ae721e4
+/ssh-posix-remote-execution-providers/summary:
+  en: 0f6b92200d01f322
+  zh: f6da6f842ccd7f9e
+/ssh-posix-remote-execution-providers/table-of-contents:
+  en: 09848f4d056e4fc1
+  zh: 8df6139cff0288f6
+/ssh-posix-remote-execution-providers/packages:
+  en: f9ae3a4c82b5c841
+  zh: 8dd2ac831c37e47b
+/ssh-posix-remote-execution-providers/related-documentation:
+  en: f9d99e180b1ca26b
+  zh: 8c2c9f7c562507cc
+/ssh-posix-remote-execution-providers/dev-note:
+  en: 1c6c2e1fc4a5c914
+  zh: 16223cd641384c0e

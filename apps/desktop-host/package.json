@@ -1,0 +1,61 @@
+{
+  "name": "@musenli/arbor-desktop-host",
+  "description": "Private Node-mode host process for the Electron desktop application",
+  "version": "0.4.0-alpha.1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./types": {
+      "types": "./lib/types/types.d.ts"
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/cli.js",
+    "cordis.patch.yml"
+  ],
+  "dependencies": {
+    "koffi": "3.1.1",
+    "@musenli/arbor-cordis": "workspace:~",
+    "@musenli/arbor": "workspace:*",
+    "@musenli/arbor-agent": "workspace:*",
+    "@musenli/arbor-app-boot": "workspace:*",
+    "@musenli/arbor-client-connection": "workspace:*",
+    "@musenli/arbor-host-webserver": "workspace:*",
+    "@musenli/arbor-host-authentication-desktop": "workspace:*",
+    "@musenli/arbor-jobs": "workspace:*",
+    "@musenli/arbor-schedule": "workspace:*",
+    "@musenli/arbor-deepseek-account": "workspace:*",
+    "@musenli/arbor-workspace": "workspace:*",
+    "@musenli/arbor-plugin-manager": "workspace:*",
+    "@musenli/arbor-shared-texture": "workspace:*",
+    "@musenli/arbor-remote-config": "workspace:*",
+    "@musenli/arbor-credentials-local": "workspace:*"
+  },
+  "devDependencies": {
+    "ws": "^8.21.3",
+    "@types/ws": "^8.18.1",
+    "@musenli/arbor-api-gateway": "workspace:*",
+    "@musenli/arbor-api-remote-access": "workspace:*",
+    "@musenli/arbor-typert-registry": "workspace:*",
+    "@musenli/arbor-fs": "workspace:*",
+    "@musenli/arbor-fs-local": "workspace:*",
+    "@musenli/arbor-session": "workspace:*",
+    "@musenli/arbor-session-store": "workspace:*",
+    "@musenli/arbor-session-persistence": "workspace:*",
+    "@musenli/arbor-sandbox-policy": "workspace:*",
+    "@musenli/arbor-util-workspace-path": "workspace:*",
+    "@musenli/arbor-brand": "workspace:*",
+    "@musenli/arbor-tool-registry-native": "workspace:*",
+    "@musenli/arbor-api-workspace-files": "workspace:*",
+    "@musenli/arbor-agent-loop-testkit": "workspace:*"
+  },
+  "arbor": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

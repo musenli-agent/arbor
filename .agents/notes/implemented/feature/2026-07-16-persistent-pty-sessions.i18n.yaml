@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for 2026-07-16-persistent-pty-sessions.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-07-16-persistent-pty-sessions.md
+/agent-note-persistent-pty-sessions:
+  en: 828d629afb140ee9
+  zh: 9230b1e170b7e87a
+/agent-note-persistent-pty-sessions/problem:
+  en: ba8141d373fce6ff
+  zh: 45ff524aa3cbed4d
+/agent-note-persistent-pty-sessions/decision:
+  en: ebb37f3c3d6d3c86
+  zh: 362de0cc3ffb9a7d
+/agent-note-persistent-pty-sessions/decision/package-topology:
+  en: e33249f9779482bb
+  zh: 54915820b6a84cca
+/agent-note-persistent-pty-sessions/decision/agent-ownership-and-identity:
+  en: aee210ce43408a1b
+  zh: 832af955307ee39a
+/agent-note-persistent-pty-sessions/decision/security-and-process-boundary:
+  en: bdd911c08182dd1a
+  zh: 36c82551164f7aa8
+/agent-note-persistent-pty-sessions/decision/six-model-facing-tools:
+  en: bccf1b297f675293
+  zh: 4c94651a1c2accf1
+/agent-note-persistent-pty-sessions/decision/local-readiness-detection:
+  en: 06ecf3605e0b736a
+  zh: a78c99abbb396065
+/agent-note-persistent-pty-sessions/decision/model-visible-output-and-durability:
+  en: 1b504ab41b47216d
+  zh: 8fb3d360b3a4e6a1
+/agent-note-persistent-pty-sessions/decision/process-tree-teardown:
+  en: e96a972845bc3513
+  zh: d76d7dfb80985e9d
+/agent-note-persistent-pty-sessions/decision/composition-and-rollout:
+  en: c60af0f250bf4dc8
+  zh: 3c76c9e9a1fe1140
+/agent-note-persistent-pty-sessions/decision/deferred-work:
+  en: c0ae6d86dd5c0635
+  zh: 737bd3fda903d5e3
+/agent-note-persistent-pty-sessions/alternatives-considered:
+  en: 6b8245fe274a64f3
+  zh: fb7abcfcca1d8ff1
+/agent-note-persistent-pty-sessions/verification:
+  en: 08cd5f0369ee69e9
+  zh: 3e9b13ba1f8b6bff
+/agent-note-persistent-pty-sessions/consequences:
+  en: a087e4b22b68849c
+  zh: 7c1bdd334efaee34

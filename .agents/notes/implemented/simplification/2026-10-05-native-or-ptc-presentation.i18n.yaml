@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for 2026-10-05-native-or-ptc-presentation.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/simplification/2026-10-05-native-or-ptc-presentation.md
+/agent-note-one-tool-invocation-form-per-agent:
+  en: 23a111918e66d78b
+  zh: 7eb0df2652200db2
+/agent-note-one-tool-invocation-form-per-agent/problem:
+  en: 48453beebfb1bbb2
+  zh: fce57ddf12aab517
+/agent-note-one-tool-invocation-form-per-agent/decision:
+  en: 303cbe767992bac1
+  zh: 0c65730d3ad6cd9a
+/agent-note-one-tool-invocation-form-per-agent/alternatives-considered:
+  en: 89795eb8524d1163
+  zh: df5cb8b3340246cc
+/agent-note-one-tool-invocation-form-per-agent/consequences:
+  en: a08a45bec640e3f6
+  zh: 9f61a47d8133f3ee

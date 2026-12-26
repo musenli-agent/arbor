@@ -1,0 +1,85 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/compaction/compaction/README.md
+/:
+  en: 5c47c9629036f119
+  zh: 7730d7468a38b38d
+/musenli-arbor-compaction:
+  en: d09f65155b73f5f4
+  zh: 1089b71dbf1caaa0
+/musenli-arbor-compaction/summary:
+  en: be7dd839a95a46a4
+  zh: de3bbccdf3bf889b
+/musenli-arbor-compaction/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-compaction/use-this-package:
+  en: 7d1dad97626dbd2e
+  zh: 075fef4e1844ad12
+/musenli-arbor-compaction/use-this-package/when-to-choose-it:
+  en: 564b4e19d2e2eb35
+  zh: 353b8ad7f0876fbc
+/musenli-arbor-compaction/use-this-package/what-condensation-looks-like:
+  en: 0abbee3a3b929a90
+  zh: 334736dffe93488d
+/musenli-arbor-compaction/use-this-package/turning-condensation-on:
+  en: dd426e7ea9ce89c7
+  zh: c585ef737baf24cb
+/musenli-arbor-compaction/use-this-package/implementing-a-backend:
+  en: a4c6ad3cdc694c88
+  zh: 08f72bcdf57924da
+/musenli-arbor-compaction/use-this-package/recognizing-condensed-history:
+  en: 36ef3a9d8db13e23
+  zh: 492545e15db246b4
+/musenli-arbor-compaction/understand-the-implementation:
+  en: 321c3dc665ea03ff
+  zh: f0fa408cde7b0454
+/musenli-arbor-compaction/understand-the-implementation/design-philosophy:
+  en: 5dc483443cd868cd
+  zh: daa5b9f0bcca07a5
+/musenli-arbor-compaction/understand-the-implementation/service-api:
+  en: 104e5e881e6069bf
+  zh: 96f72994acff382a
+/musenli-arbor-compaction/understand-the-implementation/manual-failure-taxonomy:
+  en: ba341e8e19610282
+  zh: 116aa54d85fc64a6
+/musenli-arbor-compaction/understand-the-implementation/tool-pairing-boundaries:
+  en: 15dad68a04d6c86b
+  zh: 3b95acf1b7e503bf
+/musenli-arbor-compaction/understand-the-implementation/the-surface-contract:
+  en: 793c05d0b0267c40
+  zh: f59f96bd26e30e85
+/musenli-arbor-compaction/understand-the-implementation/source-map:
+  en: ce5fc60e413b7bb2
+  zh: ce2cc7bc35be8a54
+/musenli-arbor-compaction/understand-the-implementation/locking-and-serialization:
+  en: 68caa51bed28bada
+  zh: 3f8261f9dcba95ed
+/musenli-arbor-compaction/understand-the-implementation/events:
+  en: 43759d507838478a
+  zh: 699f555c3626a4b3
+/musenli-arbor-compaction/further-exploration:
+  en: d143aa64fa3f400d
+  zh: e122ba786a01a6c4
+/musenli-arbor-compaction/model-experience:
+  en: 215e7ba838619b7b
+  zh: a311da3843709f90
+/musenli-arbor-compaction/model-experience/conversation-history-when-a-backend-is-invoked:
+  en: 94de97ed1e85db85
+  zh: c8e37d8050609e63
+/musenli-arbor-compaction/model-experience/conversation-history-when-a-backend-is-invoked/what-the-model-sees:
+  en: a9b01787258ddeed
+  zh: ffab47444b0c0e6a
+/musenli-arbor-compaction/model-experience/conversation-history-when-a-backend-is-invoked/token-effect:
+  en: 2ecff025cf01c7c2
+  zh: f85a48c7ce828714
+/musenli-arbor-compaction/model-experience/conversation-history-when-a-backend-is-invoked/kv-cache-effect:
+  en: 40ba838a2309c44a
+  zh: c609fc1587a0d666
+/musenli-arbor-compaction/known-limitations-and-deferred-work:
+  en: fc4c3c601aa8602b
+  zh: f3b83a3529ac3bd4
+/musenli-arbor-compaction/known-limitations-and-deferred-work/dev-note:
+  en: 98c4b3642dafbadd
+  zh: 0733519dfdf5ca49

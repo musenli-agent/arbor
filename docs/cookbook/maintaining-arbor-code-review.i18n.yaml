@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for maintaining-arbor-code-review.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/cookbook/maintaining-arbor-code-review.md
+/maintaining-the-arbor-code-review-skill:
+  en: 40f4d97b3bbd63c3
+  zh: c93a71df66626a83
+/maintaining-the-arbor-code-review-skill/what-the-maintainer-receives:
+  en: dbcbd642ee4ea154
+  zh: 3f66a0eeea8aef3e
+/maintaining-the-arbor-code-review-skill/what-the-operator-does-with-a-candidate-diff:
+  en: 5b5d2006986427a2
+  zh: db54cece1f4b8e65
+/maintaining-the-arbor-code-review-skill/when-a-run-produces-no-candidate:
+  en: feb6d261939d6c19
+  zh: 044d8238cd6537d3
+/maintaining-the-arbor-code-review-skill/interruptions-and-handoff:
+  en: b490a5708a73ab2e
+  zh: 87f23614aa9bd14f
+/maintaining-the-arbor-code-review-skill/where-the-operator-s-private-setup-lives:
+  en: ae06145764738c16
+  zh: d527b944db8c52be

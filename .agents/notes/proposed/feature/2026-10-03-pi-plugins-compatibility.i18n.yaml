@@ -1,0 +1,46 @@
+# Bilingual-pair consistency record for 2026-10-03-pi-plugins-compatibility.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/proposed/feature/2026-10-03-pi-plugins-compatibility.md
+/agent-note-pi-plugins-compatibility-levels-of-support:
+  en: 69998a87957b46d0
+  zh: 08c47b5f0b05544a
+/agent-note-pi-plugins-compatibility-levels-of-support/problem:
+  en: 7b52b5c465ce2929
+  zh: d815e51dd71e2a94
+/agent-note-pi-plugins-compatibility-levels-of-support/proposal:
+  en: 6a7530d9fe6ad9fb
+  zh: 457e4cbce0a29d91
+/agent-note-pi-plugins-compatibility-levels-of-support/what-a-pi-plugin-is:
+  en: fd37c3aa5d6c092b
+  zh: e39a84ef9aabaa48
+/agent-note-pi-plugins-compatibility-levels-of-support/level-1-session-facets:
+  en: fd574bbcd06ecaee
+  zh: 20ad342f67cb3c72
+/agent-note-pi-plugins-compatibility-levels-of-support/level-2-presentation-facets-on-the-host:
+  en: 3586371b4b6acf77
+  zh: 860170a1421225f8
+/agent-note-pi-plugins-compatibility-levels-of-support/level-3-transcript-and-stored-selection:
+  en: 3aab202eff6cc864
+  zh: bfa80dd8c12f22cb
+/agent-note-pi-plugins-compatibility-levels-of-support/level-4-presentation-facets-in-the-browser:
+  en: ed1d8e4628ae9d0b
+  zh: 13f9307e4d5e8083
+/agent-note-pi-plugins-compatibility-levels-of-support/level-5-parity:
+  en: ab503d6871a9c9df
+  zh: 2f72281b42a1707d
+/agent-note-pi-plugins-compatibility-levels-of-support/runtime-differences-the-plugin-model-exposes:
+  en: 0992f5ca6787c884
+  zh: e164456aebcb7441
+/agent-note-pi-plugins-compatibility-levels-of-support/chord-mechanisms-to-evaluate-for-arbor:
+  en: 204ef907a4c05b13
+  zh: 67257f4c09f917ca
+/agent-note-pi-plugins-compatibility-levels-of-support/alternatives-considered:
+  en: c7a290acd6daf672
+  zh: d6bc2267f4a53801
+/agent-note-pi-plugins-compatibility-levels-of-support/acceptance-criteria:
+  en: 386ae81c30ec7cfc
+  zh: 6f8bc4257fa8898c
+/agent-note-pi-plugins-compatibility-levels-of-support/risks:
+  en: b6410c36a55acc47
+  zh: e7de4e26be7a3c58

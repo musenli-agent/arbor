@@ -1,0 +1,61 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/client/ui-settings-models/README.md
+/:
+  en: 5eb91d72554fac6c
+  zh: 6560dcf050f02f49
+/musenli-arbor-client-ui-settings-models:
+  en: c7ed3e200c899d19
+  zh: 6bc4e1c63bb35b9b
+/musenli-arbor-client-ui-settings-models/summary:
+  en: a7183a39737701ff
+  zh: 858bb99f2970e9ad
+/musenli-arbor-client-ui-settings-models/table-of-contents:
+  en: d152484eb41ac6b4
+  zh: 09388d293f9be9cb
+/musenli-arbor-client-ui-settings-models/use-this-package:
+  en: 44fe9ace341c4e96
+  zh: 339fc6eaec1f82ac
+/musenli-arbor-client-ui-settings-models/use-this-package/api-keys:
+  en: 65817b8d93092244
+  zh: 2e4b43f234b2f974
+/musenli-arbor-client-ui-settings-models/use-this-package/editing-a-provider:
+  en: a85c4677cc4bc79f
+  zh: a64a546dd106d074
+/musenli-arbor-client-ui-settings-models/use-this-package/adding-and-deleting-providers:
+  en: c5f9d20f0e469951
+  zh: 2d25b6d0ad1fd925
+/musenli-arbor-client-ui-settings-models/use-this-package/first-run-dialogs:
+  en: 589397a35f82244e
+  zh: 342fbceee2c173a2
+/musenli-arbor-client-ui-settings-models/use-this-package/extension-slots:
+  en: 0f3dcff70af2b688
+  zh: ebb2b533823c2c83
+/musenli-arbor-client-ui-settings-models/understand-the-implementation:
+  en: 67733ee2be01bc6c
+  zh: c25299102c1b77ef
+/musenli-arbor-client-ui-settings-models/understand-the-implementation/validation:
+  en: fbfd5cb1999779cc
+  zh: 573b0bf47040c5f6
+/musenli-arbor-client-ui-settings-models/understand-the-implementation/concurrency-and-credentials:
+  en: 61c6ce7bb5df5964
+  zh: 30bb2558df4755b7
+/musenli-arbor-client-ui-settings-models/understand-the-implementation/onboarding-coordinator:
+  en: dc515a31212e477a
+  zh: 770ba77cd9a69f73
+/musenli-arbor-client-ui-settings-models/further-exploration:
+  en: 2d298f89b5488ae3
+  zh: 04addcbe2a9e1048
+/musenli-arbor-client-ui-settings-models/model-experience:
+  en: 3120df665299c634
+  zh: 1d9f365d091d0d2a
+/musenli-arbor-client-ui-settings-models/model-experience/kv-cache-effect:
+  en: ca75c51c89c2c9b0
+  zh: 9779c98fff4c949a
+/musenli-arbor-client-ui-settings-models/known-limitations-and-deferred-work:
+  en: 7299ff86a4b2d235
+  zh: d69ff67f2c1e14d4
+/musenli-arbor-client-ui-settings-models/known-limitations-and-deferred-work/dev-note:
+  en: e67f633dc6fe7773
+  zh: 3bb0c20c93f16f98

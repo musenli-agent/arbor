@@ -1,0 +1,49 @@
+# Bilingual-pair consistency record for 2026-06-15-ptc.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-06-15-ptc.md
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry:
+  en: 2f4275476987727c
+  zh: da5868697ca37aeb
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/problem:
+  en: bf805720a4743ea7
+  zh: 53f47743764b101e
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/decision:
+  en: f4c1edf08e1badc9
+  zh: 1ea2360ae55d4197
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/decision/per-program-execution-controls:
+  en: c574bdccb2776d59
+  zh: 3a0bb0a87e60ee46
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/decision/root-selection:
+  en: d2bb6e248a961c41
+  zh: 325203305e5c68a1
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/decision/the-run-code-tool-and-the-dispatch-bridge:
+  en: 396582d828e2e9d2
+  zh: 49361a2d29b04d2f
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/decision/observability-tool-ptc-dispatch:
+  en: c0eb53b6a92e860c
+  zh: e59445325e4566a5
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/decision/the-ptc-runtime-seam:
+  en: 00aa127db18a8e1c
+  zh: c94d9a72f5607680
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/decision/the-node-process-runtime:
+  en: 0bd2c6237582192c
+  zh: 4bcb04e767efdada
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/decision/trust-posture:
+  en: 4988cc89757f95ea
+  zh: c0d3ae68b36765ba
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/decision/what-the-model-sees:
+  en: e49585967dea8dcc
+  zh: 6f8e4b6d1e00aa17
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/consequences:
+  en: 97f1f6594bf0d551
+  zh: 3fae7122bad02851
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/testing:
+  en: 018327016bee955c
+  zh: a0387b9da0a49fdb
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/alternatives-considered:
+  en: a16e4e185623bc52
+  zh: 309591af617e1cb8
+/agent-note-ptc-the-model-writes-typescript-against-the-tool-registry/risks:
+  en: 1a1fa26447306fa9
+  zh: c81c8294d3386424

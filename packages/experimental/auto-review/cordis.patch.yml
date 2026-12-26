@@ -1,0 +1,3 @@
+- insert:
+    - id: auto-review
+      name: '@musenli/arbor-experimental-auto-review'
