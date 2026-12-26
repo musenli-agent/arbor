@@ -133,7 +133,7 @@ describe('Desktop local packaging configuration', () => {
     const local = localUnsignedPackageEnvironment(parent)
     expect(local).toEqual({
       PATH: parent.PATH, HTTPS_PROXY: parent.HTTPS_PROXY, ARBOR_DESKTOP_NPM_REGISTRY: parent.ARBOR_DESKTOP_NPM_REGISTRY,
-      ARBOR_DESKTOP_APP_ID: 'com.musenli.harness', ARBOR_DESKTOP_UNSIGNED: '1',
+      ARBOR_DESKTOP_APP_ID: 'com.musenli.arbor', ARBOR_DESKTOP_UNSIGNED: '1',
     })
     expect(() => { validateDesktopPackageEnvironment(local, MACOS, { unsigned: true }) }).not.toThrow()
     expect(parent.ARBOR_DESKTOP_UNSIGNED).toBe('0')

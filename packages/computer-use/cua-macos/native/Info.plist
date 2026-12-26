@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleIdentifier</key>
-    <string>com.musenli.harness.computer-use</string>
+    <string>com.musenli.arbor.computer-use</string>
     <key>CFBundleExecutable</key>
     <string>arbor-cua-native</string>
     <key>CFBundleName</key>

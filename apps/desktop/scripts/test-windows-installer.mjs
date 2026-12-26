@@ -49,7 +49,7 @@ const sign = process.argv.includes('--signed') ? createWindowsTokenSigner({
 let succeeded = false
 try {
   Object.assign(process.env, {
-    ARBOR_DESKTOP_APP_ID: `com.musenli.harness.installertest.n${id}`,
+    ARBOR_DESKTOP_APP_ID: `com.musenli.arbor.installertest.n${id}`,
     ARBOR_DESKTOP_TARGET_PLATFORM: 'win32', ARBOR_DESKTOP_TARGET_ARCH: arch,
     ARBOR_DESKTOP_UNSIGNED: '1', CSC_IDENTITY_AUTO_DISCOVERY: 'false', ELECTRON_BUILDER_7Z_FILTER: 'BCJ',
     ARBOR_DESKTOP_MANDATORY_UPDATE_TEST_ORIGIN: signingEnvironment.ARBOR_DESKTOP_MANDATORY_UPDATE_TEST_ORIGIN

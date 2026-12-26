@@ -74,6 +74,7 @@ const ALLOWED_RESIDUE = [
   /dsh_session_log/g,
   /dsh-plugin-packages/g,
   /dsh-session-log/g,
+  /DSH_DESKTOP_/g,
   /DeepSeek Harness/g,
   /(?<![A-Za-z0-9_-])DSH(?![A-Za-z0-9_-])/g,
 ]

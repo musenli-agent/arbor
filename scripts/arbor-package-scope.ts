@@ -2,10 +2,9 @@
  * Package namespace classification for the Arbor personal fork.
  *
  * In the upstream monorepo, vendored Cordis packages and native addon packages
- * were distinguishable from harness packages by their `@deepseek-ai/` vs
- * `@deepseek-ai/dsh-` names. The Arbor rebrand places all of them under
- * `@musenli/arbor-*`, so these gates use an explicit inventory instead of a
- * prefix heuristic.
+ * were distinguishable from harness packages by different scope prefixes.
+ * The Arbor rebrand places all of them under `@musenli/arbor-*`, so these gates
+ * use an explicit inventory instead of a prefix heuristic.
  */
 
 /** Vendored Cordis framework packages released on their own version sequence. */
